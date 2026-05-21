@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+proprietà da più persone fisiche. La detrazione si applica anche alle spese sostenute dalle persone fisiche per gli interventi effettuati sulle
+singole unità immobiliari all’interno dello stesso condominio o dello stesso edificio, nonché quelli effettuati su edifici oggetto di demolizione
+e di ricostruzione di cui all’articolo 3, comma 1, lettera d), del testo unico delle disposizioni legislative e regolamentari in materia edilizia,
+di cui al decreto del Presidente della Repubblica 6 giugno 2001, n.380 (T.U. edilizia). La detrazione spetta ai medesimi soggetti nella mi-
+sura del 70 per cento per le spese sostenute nell’anno 2024 e del 65 per cento per quelle sostenute nell’anno 2025.
+Si applica nella misura del 90 per cento anche alle spese sostenute entro il 31 dicembre 2023 relative agli interventi avviati dal 1° gen-
+naio 2023, a condizione che il contribuente sia titolare del diritto di proprietà o di diritto reale di godimento sull’unità immobiliare, che la
+stessa sia adibita ad abitazione principale e che il contribuente abbia un reddito di riferimento non superiore a 15.000 euro (per la deter-
+minazione del reddito di riferimento v. la voce d’appendice “Superbonus – reddito di riferimento”)
+La detrazione del 110 per cento continua ad applicarsi fino al 31 dicembre 2023 nei seguenti casi:
+ interventi diversi da quelli effettuati dai condomìni, per i quali la comunicazione di inizio lavori asseverata (CILA) risulti presentata alla
+  data del 25 novembre 2022;
+ interventi effettuati dai condomìni per i quali la CILA risulti presentata alla data del 31 dicembre 2022 e la delibera assembleare che ha
+  approvato l’esecuzione dei lavori risulti adottata in data antecedente al 18 novembre 2022. La data della delibera assembleare deve
+  essere attestata con apposita dichiarazione sostitutiva dell’atto di notorietà rilasciata dall’amministratore di condominio, ovvero dal con-
+  domino che ha presieduto l’assemblea, nel caso dei c.d. mini condomìni nei quali non vi sia l’obbligo di nominare l’amministratore e i
+  condòmini non vi abbiano provveduto;
+ interventi effettuati dai condomìni per i quali la CILA risulti presentata alla data del 25 novembre 2022 e la delibera assembleare che
+  ha approvato l’esecuzione dei lavori risulti adottata tra il 19 novembre 2022 e il 24 novembre 2022. La data della delibera assembleare
+  deve essere attestata con apposita dichiarazione sostitutiva dell’atto di notorietà rilasciata dall’amministratore di condominio, ovvero
+  dal condomino che ha presieduto l’assemblea, nel caso dei c.d. mini condomìni nei quali non vi sia l’obbligo di nominare l’amministra-
+  tore e i condòmini non vi abbiano provveduto;
+ interventi che comportano la demolizione e la ricostruzione degli edifici per i quali al 31 dicembre 2022 risulti presentata l’istanza per
+  l’acquisizione del titolo abilitativo.
+La mancata presentazione della CILA nei termini sopra indicati preclude di poter fruire della detrazione secondo le disposizioni previgenti
+con percentuale del 110 per cento sino al 31 dicembre 2023. Le ipotesi di deroga sopra elencate sono tassative ed escludono pertanto
+casi non riconducibili a quelli elencati.
+Il Superbonus continua ad applicarsi nella misura del 110 per cento per le spese sostenute entro il 31 dicembre 2023 per gli interventi
+effettuati dalle persone fisiche, al di fuori dell’esercizio di attività d’impresa arti e professioni, su edifici residenziali unifamiliari e relative
+pertinenze e su unità immobiliari residenziali funzionalmente indipendenti e con uno o più accessi autonomi dall’esterno, site all’interno
+di edifici plurifamiliari e relative pertinenze, a condizione che alla data del 30 settembre 2022 siano stati effettuati lavori per almeno il 30
+per cento dell’intervento complessivo.
+Si continua ad applicare la percentuale di detrazione del 110 per cento delle spese sostenute per interventi effettuati su edifici residenziali
+o a prevalente destinazione residenziale, ivi compresi gli edifici unifamiliari, situati in uno dei Comuni di cui alle Regioni interessate da
+eventi sismici verificatisi a far data dal 1° aprile 2009, per le quali è stato dichiarato lo stato di emergenza.
+Dal 1° gennaio 2025, l’agevolazione Superbonus è prevista solo a favore dei condomini, delle persone fisiche che realizzano interventi
+su edifici composti da due a quattro unità, anche se posseduti da un unico proprietario. L’agevolazione spetta solo per gli interventi che,
+entro il 15 ottobre 2024, presentano i seguenti requisiti:
+ è stata presentata la prevista comunicazione di inizio lavori asseverata (CILA), se gli interventi sono diversi da quelli effettuati dai con-
+  domini;
+ è stata adottata la delibera dell’assemblea che ha approvato l’esecuzione dei lavori e presentata la prevista comunicazione di inizio la-
+  vori (CILA);
+ è stata presentata l’istanza per acquisire il titolo abilitativo, se gli interventi comportano la demolizione e la ricostruzione degli edifici.
+
+         Per altre informazioni sull’agevolazione, vedere in appendice le voci “Superbonus”.
+
+
+Dal 2025 non sono più detraibili le spese per gli interventi di sostituzione (o di nuova installazione) degli impianti di climatizza-
+zione invernale con caldaie uniche alimentate a combustibili fossili. Tali interventi sono quelli che riguardano le caldaie a con-
+densazione e i generatori d’aria calda a condensazione, alimentati a combustibili fossili.
+Restano agevolabili, invece: gli interventi riguardanti i micro-cogeneratori, anche quando sono alimentati da combustibili fos-
+sili; i generatori a biomassa; le pompe di calore ad assorbimento a gas; i sistemi ibridi costituiti da una pompa di calore inte-
+grata con una caldaia a condensazione.
+Righi da E61 a E62
+Per indicare più di due codici, occorre compilare un ulteriore modulo, secondo le istruzioni fornite nel paragrafo “Modelli aggiuntivi”, parte
+II, capitolo 7.
+L’elenco dei codici è riportato nelle tabelle presenti in Appendice.
+Colonna 1 (Tipo intervento): indicare il codice che individua il tipo di intervento effettuato:
+‘1’ Interventi di riqualificazione energetica di edifici esistenti. Sono gli interventi diretti alla riduzione del fabbisogno di energia pri-
+    maria necessaria per soddisfare i bisogni connessi a un uso standard dell’edificio, che permettono di conseguire un indice di pre-
+    stazione energetica per la climatizzazione invernale non superiore ai valori definiti dal decreto del Ministro dello Sviluppo economico
+    dell’11 marzo 2008 - Allegato A. Rientrano in questo tipo di intervento la sostituzione o l’installazione di climatizzatori invernali anche
+
+
+                                                                         95
+

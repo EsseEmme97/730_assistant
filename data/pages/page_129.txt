@@ -1,0 +1,71 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Nel rigo T23 colonna 2 (Imposta sostitutiva versata) indicare l’imposta sostitutiva versata anche mediante un intermediario (imposta
+sostitutiva a credito) ai sensi dell’art. 5, comma 4, del decreto legislativo n. 461 del 1997, con riferimento a plusvalenze relative a parte-
+cipazioni di natura qualificata.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, va com-
+          pilato un rigo per ogni singola cessione.
+
+CESSIONI DAL 1° GENNAIO 2009 AL 31 DICEMBRE 2017
+Nel rigo T24 colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi delle cessioni di partecipazioni qualificate poste in es-
+sere tra il 1° gennaio 2009 ed il 31 dicembre 2017 ad eccezione delle cessioni aventi ad oggetto partecipazioni il cui costo sia stato ride-
+terminato ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive modificazioni, e in
+colonna 2 (Totale dei costi o dei valori di acquisto) il relativo costo di acquisto.
+Nel rigo T25, colonna 1 (Corrispettivo), indicare l’importo del corrispettivo derivante dalla singola cessione di partecipazioni qualificate,
+dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi nel caso in cui un soggetto abbia
+provveduto alla rideterminazione del costo delle partecipazioni ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-
+legge n. 282 del 2002 e successive modificazioni e nel rigo T25, colonna 2 (Costo o valore di acquisto rideterminato), il relativo costo
+fiscalmente riconosciuto.
+Nel rigo T26 colonna 1 (Eccedenza minusvalenze anni precedenti) possono essere riportate le minusvalenze indicate nel rigo T103
+del quadro T del Modello 730 2025 o nel rigo RT103 del quadro RT del Modello Redditi 2025 Persone fisiche, da portare in compensa-
+zione con le plusvalenze derivanti da partecipazioni qualificate della presente sezione.
+Nel rigo T26 colonna 2 (Imposta sostitutiva versata) indicare l’imposta sostitutiva versata anche mediante un intermediario (imposta
+sostitutiva a credito) ai sensi dell’art. 5, comma 4, del decreto legislativo n. 461 del 1997, con riferimento a plusvalenze relative a parte-
+cipazioni di natura qualificata.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, va com-
+          pilato un rigo per ogni singola cessione.
+
+CESSIONI DAL 1° GENNAIO AL 31 DICEMBRE 2018
+Nel rigo T27 colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi delle cessioni di partecipazioni qualificate poste in es-
+sere tra il 1° gennaio al 31 dicembre 2018 ad eccezione delle cessioni aventi ad oggetto partecipazioni il cui costo sia stato rideterminato
+ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive modificazioni, e in colonna 2
+(Totale dei costi o dei valori di acquisto) il relativo costo di acquisto.
+Nel rigo T28, colonna 1 (Corrispettivo), indicare l’importo del corrispettivo derivante dalla singola cessione di partecipazioni qualificate,
+dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi nel caso in cui un soggetto abbia
+provveduto alla rideterminazione del costo delle partecipazioni ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-
+legge n. 282 del 2002 e successive modificazioni e nel rigo T28, colonna 2 (Costo o valore di acquisto rideterminato), il relativo costo
+fiscalmente riconosciuto.
+Nel rigo T29 colonna 1 (Eccedenza minusvalenze anni precedenti) possono essere riportate le minusvalenze indicate nel rigo T103
+del quadro T del Modello 730 2025 o nel rigo RT103 del quadro RT del Modello Redditi 2025 Persone fisiche, da portare in compensa-
+zione con le plusvalenze derivanti da partecipazioni qualificate della presente sezione.
+Nel rigo T29 colonna 2 (Imposta sostitutiva versata) indicare l’imposta sostitutiva versata anche mediante un intermediario (imposta
+sostitutiva a credito) ai sensi dell’art. 5, comma 4, del decreto legislativo n. 461 del 1997, con riferimento a plusvalenze relative a parte-
+cipazioni di natura qualificata.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, va com-
+          pilato un rigo per ogni singola cessione.
+
+          L’importo indicato nel rigo T103 del quadro T del Modello 730 2025 o nel rigo RT103 del Modello REDDITI 2025 Persone
+          fisiche non può essere superiore alla somma dei righi T23 colonna 1, T26 colonna 1 e T29 colonna 1.
+
+Nel rigo T30 (Plusvalenze da cessione di partecipazioni in paesi a regime fiscale privilegiato) indicare l’ammontare delle plusvalenze
+di cui alla lett. c) del comma 1 dell’art. 67 del Tuir realizzate mediante la cessione di partecipazioni al capitale o al patrimonio, titoli e stru-
+menti finanziari di cui all’art. 44, comma 2, lett. a), del Tuir e contratti di cui all’art. 109, comma 9, lett. b), del medesimo testo unico emessi
+o stipulati da imprese o enti residenti in Stati o territori a regime fiscale privilegiato, individuati in base ai criteri di cui al comma 1 dell’articolo
+47-bis del Tuir qualora il contribuente intenda far valere la sussistenza della condizione indicata nella lett. b) del comma 2 dell’art. 47-bis
+del Tuir (per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000, qualora non abbiano presentato l’istanza di interpello proba-
+torio prevista dal comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta favorevole).
+
+SEZIONE IV - Plusvalenze derivanti dalla cessione di partecipazioni in Paesi a regime fiscale privilegiato
+             o di OICR immobiliari esteri
+La sezione va compilata dalle persone fisiche residenti in Italia per dichiarare le plusvalenze ed i proventi indicati nell’art. 67, comma 1, let-
+tera c) e c) bis, del Tuir derivanti da partecipazioni in imprese o enti residenti o localizzati in Stati o territori a regime fiscale privilegiato, in-
+dividuati in base ai criteri di cui al comma 1 dell’articolo 47-bis del Tuir, le quali concorrono alla formazione del reddito complessivo nella
+misura del 100 per cento del loro ammontare. Tale regime impositivo si applica anche alle plusvalenze derivanti da contratti di associazione
+in partecipazione e cointeressenza e da strumenti finanziari similari alle azioni stipulati o emessi da tali imprese o enti.
+
+
+                                                                          129
+

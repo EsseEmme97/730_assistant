@@ -1,0 +1,67 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Se si è in possesso della Certificazione Unica 2026 e il periodo di locazione si è interamente concluso nel 2025, riportare l’importo del
+corrispettivo indicato nel punto 19 del quadro Certificazione Redditi – Locazioni brevi della Certificazione Unica 2026 qualora nella casella
+4 è indicato l’anno “2025” e non risulta barrata la casella del punto 21 (locatore non proprietario). Se la casella del punto 4 risulta compilata
+ed è indicato l’anno “2026”, l’importo indicato al punto 19, non deve essere riportato nella presente dichiarazione, ma in quella relativa ai
+redditi 2026 da presentarsi nel 2027. Se invece risulta barrata la casella di col. 21, l’importo va riportato nel rigo D4 del quadro D con il
+codice 10 (si rimanda alle istruzioni del quadro D) della presente dichiarazione.
+Per le locazioni avvenute nel 2025, l’importo della locazione breve va indicato anche se il corrispettivo lordo non è stato riscosso nel corso
+del 2025 e anche se non è presente nel quadro Certificazione Redditi – Locazioni brevi della Certificazione Unica 2026.
+Se il periodo di locazione è a cavallo di due anni (ad esempio dal 24 dicembre 2025 al 7 gennaio 2026 o dal 28 dicembre 2024 al 7 gennaio
+2025), riportare solo l’importo del corrispettivo lordo indicato nel quadro Certificazione Redditi – Locazioni brevi della Certificazione Unica
+2026 relativo alle sole locazioni effettuate nel 2025.
+
+ESEMPIO
+Il 30 ottobre 2025 è stipulato un contratto di locazione breve con periodo di soggiorno dal 24 dicembre 2025 al 7 gennaio 2026 ed opzione
+in sede di dichiarazione per la cedolare secca. L’ammontare totale del corrispettivo lordo è 980 euro.
+Giorni totali di locazione: 14
+Giorni di locazione nel 2025: 8
+Nella colonna 6 va indicato il risultato della seguente operazione: (980:14) x 8 = 560.
+Nel caso di più importi per locazioni brevi certificati nella “Certificazione redditi – locazione brevi” ovvero nel caso di più certificazioni, è
+necessario aggregare i dati con riferimento a ciascun immobile sommando gli importi presenti nel punto “importo corrispettivo” della CU
+(punti 19, 119, 219, 319 e 419) per i quali le relative caselle “locatore non proprietario” (punti 21, 121, 221, 321 e 421) non risultano barrate
+e nella casella “Anno” (punti, 4, 104, 204, 304 e 404) è indicato l’anno “2025”. In alternativa, se risulta più agevole, è comunque possibile
+esporre i dati nel quadro B analiticamente per singolo contratto.
+
+Se l’immobile è posseduto in comproprietà ma è dato in locazione da uno o più comproprietari per la propria quota (es.: immobile posse-
+duto da tre comproprietari locato dagli altri due al terzo) il contribuente deve indicare soltanto la propria quota annua di locazione e nella
+colonna 7 “Casi particolari” deve essere indicato il codice “5”.
+Se l’importo del canone di locazione è stato rinegoziato, nella colonna 7 “Casi particolari” va indicato il codice 8.
+Si ricorda che i canoni non percepiti relativi a contratti di locazione di abitazioni non devono essere dichiarati se il procedimento giurisdi-
+zionale di convalida di sfratto per morosità dell’inquilino si è concluso entro il termine di presentazione della dichiarazione dei redditi o,
+per i canoni non percepiti dal 1° gennaio 2020, se la mancata percezione è comprovata dall’intimazione di sfratto per morosità o dall’in-
+giunzione di pagamento effettuata entro il termine di presentazione della dichiarazione dei redditi. In tali casi la rendita catastale viene
+comunque assoggettata a tassazione.
+Se il canone di locazione si riferisce, oltre che all’abitazione, anche alle sue pertinenze (box, cantina, ecc.) iscritte in catasto con
+autonoma rendita, in questa colonna per ciascuna unità immobiliare (abitazione e pertinenza) va indicata la relativa quota del canone;
+quest’ultima va determinata ripartendo il canone stesso in misura proporzionale alla rendita catastale di ciascuna unità immobiliare.
+Solo in caso di stipula di contratti di “locazione breve”, aventi ad oggetto oltre all’abitazione anche le sue pertinenze (box, cantina, ecc.),
+il canone di locazione, da indicare in colonna “6”, è da imputare per il suo intero ammontare all’abitazione, con indicazione del codice 3
+o del codice 11 in colonna 2, mentre per la pertinenza si utilizzerà il codice “9” in quest’ultima colonna, senza valorizzare la colonna 6.
+Per ottenere la quota proporzionale del canone di locazione applicare la formula:
+
+Quota proporzionale del canone = canone totale x singola rendita
+                                      totale delle rendite
+ESEMPIO
+Rendita catastale dell’abitazione rivalutata del 5%:                   450
+Rendita catastale della pertinenza rivalutata del 5%:                   50
+Canone di locazione totale:                                         10.000
+Quota del canone relativo all’abitazione:            10.000 x 450 = 9.000
+                                                      (450 + 50)
+Quota del canone relativo alla pertinenza:           10.000 x 50 = 1.000
+                                                      (450 + 50)
+
+Colonna 7 (Casi particolari), indicare uno dei seguenti codici relativi a situazioni particolari:
+‘1’ se l’immobile è distrutto o inagibile a seguito di eventi sismici o altri eventi calamitosi ed è stato escluso da imposizione a seguito di
+    certificazione da parte del Comune attestante la distruzione o l’inagibilità (vedi in Appendice la voce “Immobili inagibili”). Questo caso
+    va indicato il codice “9” nella colonna 2 “Utilizzo”;
+‘3’ se l’immobile è inagibile per altre cause ed è stata chiesta la revisione della rendita (vedi in Appendice la voce “Immobili inagibili”). In
+    questo caso va indicato il codice “9” nella colonna 2 “Utilizzo”;
+‘4’ se l’immobile ad uso abitativo è concesso in locazione e non sono stati percepiti, in tutto o in parte, i canoni di locazione previsti dal
+    contratto e il procedimento di convalida di sfratto per morosità si è concluso entro il termine di presentazione della dichiarazione dei
+    redditi o, per i canoni non percepiti dal 1° gennaio 2020, se entro il termine di presentazione della dichiarazione dei redditi è stata ef-
+
+
+                                                                       31
+

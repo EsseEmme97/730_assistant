@@ -1,0 +1,73 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+      Se i compensi hanno fruito del regime agevolato, nella Certificazione Unica 2026 sono riportati sia i compensi esclusi dalla tassazione
+      (quota esente, punto 496) sia quelli assoggettati a tassazione (quota imponibile, punto 497) nonché le ritenute dell’Irpef (punto 498)
+      e dell’addizionale regionale (punto 499) trattenute dal datore di lavoro.
+      In questo caso indicare:
+      – nella colonna 3 dei righi da C1 a C3, la somma dei due importi (quota esente + quota imponibile);
+      – nella colonna 7 del rigo F2 del quadro F (e non nel rigo C9 del quadro C), l’importo delle ritenute Irpef;
+      – nella colonna 8 del rigo F2 del quadro F (e non nel rigo C10 del quadro C) l’importo delle ritenute addizionale regionale.
+      Se i compensi non hanno fruito del regime agevolato e pertanto sono stati assoggettati a regime ordinario, i compensi percepiti per
+      lavori socialmente utili sono stati indicati nel punto 1 (tempo indeterminato) e/o 2 (tempo determinato) della Certificazione Unica 2026
+      e le ritenute Irpef e l’addizionale regionale rispettivamente nei punti 21 e 22 della stessa Certificazione Unica.
+      In questo caso l’importo dei compensi indicati nel punto 1 e/o 2 dovrà essere riportato nella colonna 3 di uno dei righi da C1 a C3, ri-
+      portando nella relativa casella di colonna 1 il codice 2, mentre le ritenute Irpef e l’addizionale regionale trattenuta dovranno essere ri-
+      portate rispettivamente nei righi C9 e C10 del quadro C.
+      Se il reddito complessivo del lavoratore, al netto della deduzione per l’abitazione principale e le relative pertinenze, risulta superiore
+      a 9.296,22 euro, i compensi erogati per lavori socialmente utili saranno assoggettati a Irpef e all’addizionale regionale e comunale
+      all’Irpef anche se hanno fruito del regime agevolato risultante dalla Certificazione Unica (codice 3 indicato nella colonna 1 dei righi
+      da C1 a C3);
+‘4’ redditi di lavoro dipendente prestato, in via continuativa e come oggetto esclusivo del rapporto, all’estero in zone di frontiera ed
+      in altri Paesi limitrofi da persone residenti nel territorio dello Stato;
+‘7’ redditi di pensione in favore dei superstiti corrisposti agli orfani;
+‘8’ redditi di lavoro dipendente o assimilati percepiti dai lavoratori sportivi operanti nel settore del dilettantismo;
+‘9’ redditi di lavoro dipendente degli atleti e delle atlete operanti nel settore professionistico, di età inferiore a 23 anni. Per gli atleti che
+      praticano sport di squadra questo codice va utilizzato se i compensi sono corrisposti da società sportive professionistiche il cui fattu-
+      rato nella stagione sportiva precedente a quella di applicazione della presente disposizione non sia stato superiore a 5 milioni di euro
+      e se è compilato il relativo punto 782 o 785 della Certificazione Unica.
+Colonna 2 (Indeterminato/Determinato): nel caso di reddito di lavoro dipendente, compensi per lavori socialmente utili o redditi prodotti
+in zone di frontiera, riportare il codice ‘1’ contratto a tempo indeterminato se nella Certificazione Unica risulta compilato il punto 1, riportare
+il codice ‘2’ contratto a tempo determinato se nella Certificazione Unica risulta compilato il punto 2. Nel caso di reddito di lavoro sportivo
+(codice ‘8’ o ‘9’ in colonna 1) riportare il codice ‘1’ contratto a tempo indeterminato se nella Certificazione Unica risultano compilati uno o
+più dei punti da 781 a 783, riportare il codice ‘2’ contratto a tempo determinato se nella Certificazione Unica risultano compilati uno o più
+dei punti da 784 a 786.
+Colonna 3 (Reddito): riportare l’importo dei redditi percepiti indicato nel punto 1 (lavoro dipendente e assimilati a tempo indetermi-
+nato), nel punto 2 (lavoro dipendente e assimilati a tempo determinato) o nel punto 3 (pensione) della Certificazione Unica 2026.
+ Se nella colonna 1 è stato indicato il codice 3 (compensi per lavori socialmente utili) per la compilazione si rinvia al precedente pa-
+   ragrafo “Compensi per lavori socialmente utili”.
+ Se nella colonna 1 è stato indicato il codice 4 (redditi prodotti in zone di frontiera), riportare l’intero ammontare dei redditi percepiti,
+   comprensivo della quota esente.
+    In particolare:
+    – se è compilato il punto 455 della Certificazione Unica 2026, riportare nella colonna 2 il codice 1 (tempo indeterminato) e nella colonna
+       3 l’importo indicato nel punto 455;
+    – se è compilato il punto 456 della Certificazione Unica 2026, riportare nella colonna 2 il codice 2 (tempo determinato) e nella colonna
+       3 l’importo indicato nel punto 456.
+    Chi presta l’assistenza fiscale terrà conto della sola parte di reddito eccedente 10.000 euro.
+ Se nella colonna 1 è stato indicato il codice 7 (redditi di pensione in favore dei superstiti corrisposte agli orfani) riportare nella co-
+   lonna 3 l’importo indicato nel punto 457. Chi presta assistenza fiscale terrà conto della sola parte di reddito eccedente i 1.000 euro.
+ Se nella colonna 1 è stato indicato il codice ‘8’ (redditi degli sportivi dilettanti), riportare l’intero ammontare dei redditi percepiti, com-
+   prensivo della quota esente.
+    In particolare:
+    – se è compilato il punto 781 della Certificazione Unica 2026, riportare nella colonna 2 il codice 1 (tempo indeterminato) e nella colonna
+       3 l’importo indicato nel punto 781;
+    – se è compilato il punto 784 della Certificazione Unica 2026, riportare nella colonna 2 il codice 2 (tempo determinato) e nella colonna
+       3 l’importo indicato nel punto 784.
+    Chi presta l’assistenza fiscale terrà conto della sola parte di reddito eccedente 15.000 euro.
+ Se nella colonna 1 è stato indicato il codice ‘9’ (redditi degli sportivi professionisti under 23), riportare l’intero ammontare dei redditi
+   percepiti, comprensivo della quota esente.
+    In particolare:
+    – se è compilato il punto 782 della Certificazione Unica 2026, riportare nella colonna 2 il codice 1 (tempo indeterminato) e nella colonna
+       3 l’importo indicato nel punto 782;
+    – se è compilato il punto 785 della Certificazione Unica 2026, riportare nella colonna 2 il codice 2 (tempo determinato) e nella colonna
+       3 l’importo indicato nel punto 785.
+    Chi presta l’assistenza fiscale terrà conto della sola parte di reddito eccedente 15.000 euro.
+ Se nella colonna 1 è stato indicato il codice ‘8’ (redditi degli sportivi dilettanti), e nella Certificazione Unica è stato compilato anche
+   il punto 783 e/o il punto 786 occorre compilare distinti righi. In particolare, nel primo rigo:
+    – se è compilato il punto 781 della Certificazione Unica 2026, riportare nella colonna 2 il codice 1 (tempo indeterminato) e nella colonna
+       3 l’importo indicato nel punto 781;
+    – se è compilato il punto 784 della Certificazione Unica 2026, riportare nella colonna 2 il codice 2 (tempo determinato) e nella colonna
+       3 l’importo indicato nel punto 784.
+
+
+                                                                       38
+

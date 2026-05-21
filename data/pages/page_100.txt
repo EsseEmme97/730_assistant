@@ -1,0 +1,67 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Se il contribuente, nel corso del periodo di spettanza della detrazione, cessa di essere lavoratore dipendente, perde il diritto alla detra-
+zione a partire dall’anno d’imposta successivo a quello nel quale non sussiste più tale qualifica.
+Colonna 1 (n. giorni): indicare il numero dei giorni nei quali l’unità immobiliare locata è stata adibita ad abitazione principale.
+Colonna 2 (percentuale): indicare la percentuale di detrazione spettante. Ad esempio, due contribuenti cointestatari del contratto di locazione
+dell’abitazione principale devono indicare ‘50’. Se il contratto di locazione è stato stipulato da una sola persona va, invece, indicato ‘100’.
+
+SEZIONE VI - Dati per fruire di altre detrazioni d’imposta
+Rigo E81 - Detrazione per le spese di mantenimento dei cani guida: barrare la casella per usufruire della detrazione forfetaria di 1.100
+euro. La detrazione spetta esclusivamente al cieco (e non anche alle persone di cui questi risulti fiscalmente a carico) a prescindere dalla
+documentazione della spesa effettivamente sostenuta. Dall’anno d’imposta 2020 la fruizione di questa detrazione varia in base all’importo
+del reddito complessivo. In particolare essa spetta per intero ai titolari di reddito complessivo fino a 120.000 euro. In caso di superamento
+del predetto limite, il credito decresce fino ad azzerarsi al raggiungimento di un reddito complessivo pari a 240.000 euro. Per la verifica
+del limite reddituale si tiene conto anche dei redditi assoggettati a cedolare secca.
+Rigo E83 - Altre detrazioni: indicare le altre detrazioni diverse da quelle riportate nei precedenti righi contraddistinte dal relativo codice.
+In particolare:
+ con il codice 1 deve essere indicato l’importo della borsa di studio assegnata dalle regioni o dalle province autonome di Trento e Bol-
+  zano, a sostegno delle famiglie per le spese di istruzione. Possono fruire di questo beneficio le persone che al momento della richiesta
+  hanno scelto di avvalersi della detrazione fiscale, secondo quanto previsto dal decreto del Presidente del Consiglio dei Ministri 14 feb-
+  braio 2001, n. 106;
+ con il codice 2 deve essere indicato l’importo delle donazioni effettuate all’ente ospedaliero “Ospedali Galliera” di Genova finalizzate
+  all’attività del Registro nazionale dei donatori di midollo osseo. Chi presta l’assistenza fiscale riconoscerà questa detrazione nei limiti
+  del 30 per cento dell’imposta lorda.
+
+10. QUADRO F - Acconti, ritenute, eccedenze e altri dati
+Nel quadro F vanno indicati:
+ i versamenti di acconto e i saldi relativi all’Irpef, alle addizionali regionale e comunale e alla cedolare secca sulle locazioni;
+ le eventuali eccedenze che risultano dalle precedenti dichiarazioni, nonché i crediti non rimborsati dal datore di lavoro per l’Irpef e per
+  le addizionali regionale e comunale e il credito d’imposta sostitutiva sui redditi diversi di natura finanziaria;
+ le ritenute e gli acconti che sono stati sospesi a causa di eventi eccezionali;
+ gli importi dell’acconto Irpef, dell’addizionale comunale all’Irpef e della cedolare secca sulle locazioni per il 2025, che il contribuente
+  può chiedere di trattenere in misura inferiore rispetto a quanto risulta dalla liquidazione della dichiarazione, e il numero di rate per la
+  rateizzazione dei versamenti delle imposte risultanti dalla liquidazione della dichiarazione;
+ i dati da indicare nel modello integrativo;
+ le soglie di esenzione dell’addizionale comunale fissate da alcuni comuni;
+ altri dati (es. eccedenze relative al versamento di imposte sostitutive o l’importo esente imputato per trasparenza al socio IAP);
+ le ritenute del 21 per cento, applicate sull’importo del canone o corrispettivo lordo indicato nel contratto, relative ai contratti di locazione
+  breve conclusi con l’intervento di soggetti che esercitano attività di intermediazione immobiliare, anche attraverso la gestione di portali
+  on-line, se tali soggetti intervengono anche nel pagamento o incassano i canoni o i corrispettivi derivanti dai contratti di locazione breve.
+
+SEZIONE I - Acconti IRPEF, Addizionale comunale e Cedolare secca relativi al 2025
+Rigo F1: indicare l’importo dei versamenti di acconto relativi all’anno 2025, senza considerare le maggiorazioni dovute per la rateazione
+o il ritardato pagamento.
+
+          Dichiarazione congiunta: i contribuenti che presentano la dichiarazione congiunta devono compilare ciascuno nel pro-
+          prio modello il rigo F1, indicando l’importo degli acconti versati con riferimento alla propria Irpef e alla propria addi-
+          zionale comunale all’Irpef e alla propria cedolare secca.
+          Se anche la precedente dichiarazione è stata presentata in forma congiunta è possibile ricavare dalla Certificazione
+          Unica 2026 gli importi degli acconti dovuti dal dichiarante e dal coniuge.
+
+Colonna 1 (Prima rata di acconto Irpef 2025)
+Se nell’anno 2025 è stato presentato il modello 730/2025, riportare l’importo indicato nel punto 121 (321 per il coniuge) della Certificazio-
+ne Unica 2026 (acconto trattenuto con il modello 730/2025).
+Se nell’anno 2025 il versamento di acconto è stato eseguito autonomamente, ad esempio perché è stato presentato il modello REDDITI
+PF 2025, riportare l’importo indicato nel modello di pagamento F24 con il codice tributo 4033 e l’anno 2025.
+Casi particolari
+ Se nell’anno 2025 è stato presentato un modello 730/2025 senza sostituto riportare l’importo indicato nel rigo 141 del modello 730-3/2025
+  aumentato dell’importo eventualmente versato con il modello F24 con il codice tributo 4033 e l’anno 2025.
+  Se risulta compilato il rigo 114 del prospetto di liquidazione modello 730-3/2025, il versamento effettuato con il Mod. F24 va imputato
+  tra i due coniugi in misura proporzionale agli importi indicati nei righi 94 e 114 del prospetto di liquidazione modello 730-3/2025.
+ Se il rimborso risultante dal modello 730/2025 invece che dal sostituto è stato erogato dall’Agenzia delle Entrate, riportare l’importo in-
+  dicato nel rigo 94 (114 per il coniuge) del prospetto di liquidazione modello 730-3/2025.
+
+
+                                                                      100
+

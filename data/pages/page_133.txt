@@ -1,0 +1,67 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Nei casi in cui l’amministratore di condominio sia esonerato dalla presentazione della propria dichiarazione dei redditi, la comunicazione
+deve essere presentata utilizzando il quadro AC che deve essere presentato unitamente al frontespizio del Mod. REDDITI 2026 con le
+modalità e i termini previsti per la presentazione di quest’ultimo modello.
+SEZIONE I - Dati identificativi del condominio
+Nel rigo K1 devono essere indicati, relativamente a ciascun condominio:
+ nel campo 1, il codice fiscale;
+ nel campo 2, l’eventuale denominazione.
+SEZIONE II - Dati catastali del condominio (interventi di recupero del patrimonio edilizio)
+In questa sezione vanno indicati i dati catastali identificativi del condominio al fine di fruire della detrazione d’imposta prevista per le spese
+sostenute per l’esecuzione degli interventi di ristrutturazione edilizia sulle parti comuni condominiali, con riferimento agli interventi di re-
+cupero del patrimonio edilizio per i quali è stato eliminato l’obbligo della comunicazione al Centro operativo di Pescara (decreto-legge n.
+70 del 13 maggio 2011, entrato in vigore il 14 maggio 2011).
+Se l’immobile non è ancora stato censito al momento di presentazione della dichiarazione devono essere riportati gli estremi della do-
+manda di accatastamento.
+Rigo K2 - Dati catastali del condominio
+Colonna 1 (Codice Comune): indicare il codice catastale del comune dove è situato il condominio. Il codice Comune può essere a se-
+conda dei casi di quattro o cinque caratteri come indicato nel documento catastale.
+Colonna 2 (Terreni/Urbano): indicare: ‘T’ se l’immobile è censito nel catasto terreni; ‘U’ se l’immobile è censito nel catasto edilizio urbano.
+Colonna 4 (Sezione Urbana/Comune Catastale): riportare le lettere o i numeri indicati nel documento catastale, se presenti. Per gli im-
+mobili siti nelle zone in cui vige il sistema tavolare indicare il codice “Comune catastale”.
+Colonna 5 (Foglio): riportare il numero di foglio indicato nel documento catastale.
+Colonna 6 (Particella): riportare il numero di particella, indicato nel documento catastale, che può essere composto da due parti, rispet-
+tivamente di cinque e quattro cifre, separato da una barra spaziatrice. Se la particella è composta da una sola serie di cifre, quest’ultima
+va riportata nella parte a sinistra della barra spaziatrice.
+Colonna 7 (Subalterno): riportare, se presente, il numero di subalterno indicato nel documento catastale.
+Rigo K3 - Domanda di accatastamento
+Colonna 1 (Data): indicare la data di presentazione della domanda di accatastamento.
+Colonna 2 (Numero): indicare il numero della domanda di accatastamento.
+Colonna 3 (Provincia Ufficio Agenzia Entrate): indicare la sigla della Provincia in cui è situato l’Ufficio Provinciale dell’Agenzia delle
+Entrate presso il quale è stata presentata la domanda.
+SEZIONE III - Dati relativi ai fornitori e agli acquisti di beni e servizi
+Nella presente sezione devono essere indicati, per ciascun fornitore, i dati identificativi e l’ammontare complessivo degli acquisti di beni
+e servizi effettuati dal condominio nell’anno solare.
+Tale obbligo sussiste anche se la carica di amministratore è stata conferita nell’ambito di un condominio con non più di otto condomini.
+Tra i fornitori del condominio sono da ricomprendere anche gli altri condomìni, super condomini, consorzi o enti di pari natura, ai quali il
+condominio amministrato abbia corrisposto somme superiori a euro 258,23 annue, a qualsiasi titolo.
+Non devono essere comunicati i dati relativi:
+ alle forniture di acqua, energia elettrica e gas;
+ agli acquisti di beni e servizi effettuati nell’anno solare che risultano, al lordo dell’IVA gravante sull’acquisto, non superiori complessi-
+  vamente a euro 258,23 per singolo fornitore;
+ alle forniture di servizi che hanno comportato da parte del condominio il pagamento di somme soggette alle ritenute alla fonte, le quali
+  somme e ritenute operate sugli stessi devono essere esposte nella dichiarazione dei sostituti d’imposta che il condominio è obbligato
+  a presentare nel periodo di imposta di rifermento.
+Ai fini della determinazione del momento di effettuazione degli acquisti si applicano le disposizioni dell’art. 6 del D.P.R. 26 ottobre 1972,
+n. 633. Pertanto, in via generale, le cessioni dei beni si intendono effettuate al momento della stipulazione del contratto, se riguardano
+beni immobili, e al momento della consegna o spedizione, nel caso di beni mobili. Le prestazioni di servizi si considerano effettuate all’atto
+del pagamento del corrispettivo; qualora, tuttavia, sia stata emessa fattura anteriormente al pagamento del corrispettivo o quest’ultimo
+sia stato pagato parzialmente, l’operazione si considera effettuata rispettivamente alla data di emissione della fattura o a quella del pa-
+gamento parziale, relativamente all’importo fatturato o pagato.
+Nei righi da K4 a K9, devono essere indicati:
+ nel campo 1, il codice fiscale, o la partita Iva, del fornitore;
+ nel campo 2, il cognome, se il fornitore è persona fisica, ovvero la denominazione o ragione sociale, se soggetto diverso da persona fisica;
+ nei campi da 3 a 7, che devono essere compilati esclusivamente se il fornitore è persona fisica, rispettivamente, il nome e gli altri dati
+  anagrafici (sesso, data, comune e provincia di nascita);
+ nel campo 8, deve essere indicato l’ammontare complessivo degli acquisti di beni e servizi effettuati dal condominio nell’anno solare;
+ nel campo 9, deve essere indicato il codice stato estero.
+
+          La presente sezione può non essere compilata da parte dell’amministratore nelle ipotesi in cui sia stata operata dalle
+          banche una ritenuta alla fonte sulle somme pagate dal condominio all’impresa che ha effettuato gli interventi di recu-
+          pero del patrimonio edilizio (cfr. Risoluzione dell’Agenzia delle entrate n. 67 del 20 settembre 2018).
+
+
+
+                                                                      133
+

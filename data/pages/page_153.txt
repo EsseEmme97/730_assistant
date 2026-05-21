@@ -1,0 +1,110 @@
+                                              MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+         TABELLA 13 - INTERVENTI SUPERBONUS (110% - 65%) - RISPARMIO ENERGETICO - NUMERO RATE 10 (DAL 1/1/2024)
+
+                                                                                 INTERVENTI TRAINANTI
+                                                                        LIMITE DI DETRAZIONE                                               LIMITE DI SPESA
+CODICE                 TIPOLOGIA INTERVENTO
+                                                                               (in euro)                                                       (in euro)
+                                                                                                                                                                 CASELLA
+                                                                                                                      SUPERBONUS
+                                                                                                                                                        MAGGIORAZIONE SISMA BARRATA
+
+          Interventi di isolamento termico che interessano
+          l’involucro dell’edificio con un’incidenza superiore al
+  30                                                                                                                       50.000                                       75.000
+          25% effettuati sugli edifici unifamiliari o per le unità
+          immobiliari in edifici plurifamiliari
+
+
+
+                                                                                                          Quota parte di (euro 40.000 moltiplicati     Quota parte di (euro 60.000 moltiplicati
+                                                                                                          per il numero delle unità immobiliari che    per il numero delle unità immobiliari
+          Interventi di isolamento termico che interessano                                                compongono l'edificio per gli edifici        che compongono l'edificio per gli edifici
+          l’involucro dell’edificio con un’incidenza superiore al                                         composti da due a otto unità immobiliari);   composti da due a otto unità immobiliari);
+  31                                                                                                                          +                                           +
+          25% effettuati su unità immobiliari facenti parte di
+          condomini                                                                                       Quota parte di (euro 30.000 moltiplicati     Quota parte di (euro 45.000 moltiplicati
+                                                                                                          per il numero delle unità immobiliari        per il numero delle unità immobiliari
+                                                                                                          che compongono l'edificio per gli edifici    che compongono l'edificio per gli edifici
+                                                                                                          composti da più di otto unità immobiliari)   composti da più di otto unità immobiliari)
+
+
+
+
+                                                                                                          Quota parte di (euro 20.000 moltiplicati     Quota parte di (euro 30.000 moltiplicati
+                                                                                                          per il numero delle unità immobiliari        per il numero delle unità immobiliari
+                                                                                                          che compongono l'edificio per gli edifici    che compongono l'edificio per gli edifici
+          Interventi sulle parti comuni degli edifici per la sosti-                                       composti fino a otto unità immobiliari);     composti fino a otto unità immobiliari);
+  32      tuzione degli impianti di climatizzazione invernale                                                                +                                            +
+          esistenti                                                                                       Quota parte di (euro 15.000 moltiplicati     Quota parte di (euro 22.500 moltiplicati
+                                                                                                          per il numero delle unità immobiliari        per il numero delle unità immobiliari
+                                                                                                          che compongono l'edificio per gli edifici    che compongono l'edificio per gli edifici
+                                                                                                          composti da più di otto unità immobiliari)   composti da più di otto unità immobiliari)
+
+
+                                                                                   INTERVENTI TRAINATI
+          Interventi sugli edifici unifamiliari o sulle unità im-
+  33      mobiliari in edifici plurifamiliari per la sostituzione       LIMITE DI DETRAZIONE                               30.000          LIMITE DI SPESA              45.000
+CODICE                TIPOLOGIA
+          degli impianti             INTERVENTO
+                         di climatizzazione    invernale esistenti             (in euro)                                                       (in euro)
+                                                                                                                                                                 CASELLA
+                                                                                                                      SUPERBONUS
+                                                                                                                                                        MAGGIORAZIONE SISMA BARRATA
+
+                                                                                    60.000
+          Intervento su involucro di edificio esistente (dal 1°         (alla formazione di tale limite                • 65%: 92.308                                • 65%: 138.462
+  2       gennaio 2018 tranne acquisto e posa in opera di fi-           concorrono anche le spese
+          nestre comprensive di infissi)                                indicate con il codice 12 e ri-                • 110%: 54.545                               • 110%: 81.817
+                                                                        ferite allo stesso immobile)
+
+          Intervento di installazione di pannelli solari – collettori                                                  • 65%: 92.308                                • 65%: 138.462
+  3                                                                                60.000
+          solari                                                                                                       • 110%: 54.545                               • 110%: 81.817
+
+                                                                                    30.000
+                                                                        (alla formazione di tale limite                • 65%: 46.154                                • 65%: 69.231
+  4       Sostituzione di impianti di climatizzazione invernale         concorrono anche le spese
+                                                                        indicate con il codice 13 e ri-                • 110%: 27.273                               • 110%: 40.909
+                                                                        ferite allo stesso immobile)
+
+
+          Acquisto e posa in opera di schermature solari di                                                            • 65%: 92.308                                • 65%: 138.462
+  5                                                                                60.000
+          cui all’allegato M del d. lgs. 311/2006                                                                      • 110%: 54.545                               • 110%: 81.817
+
+          Acquisto e posa in opera di impianti di climatizza-                                                          • 65%: 46.154                                • 65%: 69.231
+  6                                                                                30.000
+          zione invernale a biomasse                                                                                   • 110%: 27.273                               • 110%: 40.909
+
+          Acquisto, installazione e messa in opera di dispositivi
+  7
+          multimediali per controllo da remoto
+
+                                                                                   60.000
+          Acquisto e posa in opera di finestre comprensive di           (alla formazione concorrono                    • 65%: 92.308                                • 65%: 138.462
+  12                                                                    anche le spese indicate con
+          infissi                                                                                                      • 110%: 54.545                               • 110%: 81.817
+                                                                        il codice 2 e riferite allo
+                                                                        stesso immobile)
+
+          Sostituzione di impianti di climatizzazione invernale                    30.000
+          con caldaie a condensazione almeno pari alla classe A         (alla formazione concorrono                    • 65%: 46.154                                • 65%: 69.231
+  13                                                                    anche le spese indicate con
+          ad esclusione delle caldaie uniche alimentate a com-                                                         • 110%: 27.273                               • 110%: 40.909
+                                                                        il codice 4 e riferite allo
+          bustibili fossili                                             stesso immobile)
+
+                                                                                                                       • 65%: 153.846                               • 65%: 230.769
+  14      Acquisto e posa in opera di micro-cogeneratori                          100.000
+                                                                                                                       • 110%: 90.909                               • 110%: 136.363
+
+          Acquisto, installazione e messa in opera di dispositivi                                                      • 65%: 23.077                                • 65%: 34.616
+  16                                                                               15.000
+          multimediali per controllo da remoto con limite spesa                                                        • 110%: 13.636                               • 110%: 20.454
+
+
+
+                                                                                                 153
+

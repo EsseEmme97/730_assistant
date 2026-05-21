@@ -1,0 +1,72 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+In particolare, destinatari del beneficio fiscale sono:
+ coloro che prestano servizio in strutture sanitarie, socio-sanitarie e socio-assistenziali di montagna o effettuano il servizio di medico del ruo-
+  lo unico di assistenza primaria, pediatra di libera scelta, specialista ambulatoriale interno, veterinario e altra professionalità sanitaria am-
+  bulatoriale convenzionata con il Servizio sanitario nazionale nell'ambito degli accordi collettivi nazionali (art. 6 “Sanità di Montagna”);
+ il personale scolastico che presta servizio nelle scuole di montagna di ogni ordine e grado (art. 7 “Scuole di Montagna”).
+È inoltre previsto un credito di imposta per le persone fisiche che non hanno compiuto il quarantunesimo anno di età nell’anno in cui hanno
+acceso un finanziamento ipotecario o fondiario, comunque denominato, per l'acquisto o la ristrutturazione edilizia dell'unità immobiliare da
+adibire ad abitazione principale, ivi compresi i fabbricati rurali ad uso abitativo, situata in uno dei “Comuni di montagna” (art. 27 “Agevolazione
+per l'acquisto e la ristrutturazione di abitazioni principali in montagna”).
+
+Rigo G10
+Nella colonna 1 (codice) indicare uno dei seguenti codici:
+‘1’ credito d’imposta Sanità di montagna (art. 6, comma 2, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente
+    ai dipendenti di strutture sanitarie che prestano servizio in un Comune di Montagna e prendono in locazione un immobile ad uso abi-
+    tativo per fini di servizio nel medesimo comune o in un comune limitrofo. È utilizzabile nella dichiarazione dei redditi ed è pari al minor
+    importo tra il 60 per cento del canone annuo di locazione dell'immobile e l'ammontare di euro 2.500;
+‘2’ credito d’imposta Sanità di montagna (art. 6, comma 3, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente
+    ai dipendenti di strutture sanitarie che prestano servizio in un Comune di Montagna e acquistano, con accensione di un finanziamento
+    ipotecario o fondiario, un immobile ad uso abitativo per fini di servizio nel medesimo comune o in un comune limitrofo. È utilizzabile
+    nella dichiarazione dei redditi ed è pari al minor importo tra il 60 per cento dell'ammontare annuale del finanziamento e l'ammontare
+    di euro 2.500;
+‘3’ credito d’imposta Sanità di montagna (art. 6, comma 4, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente
+    ai dipendenti di strutture sanitarie che prestano servizio in un Comune di Montagna e prendono in locazione oppure acquistano, con
+    accensione di un finanziamento ipotecario o fondiario, un immobile ad uso abitativo per fini di servizio nel medesimo comune o in un
+    comune limitrofo che ha una popolazione non superiore a 5.000 abitanti ed in esso insiste una delle minoranze linguistiche storiche
+    di cui alla legge 15 dicembre 1999, n. 482, i cui appartenenti rappresentino almeno il 15 per cento dei residenti. È utilizzabile nella di-
+    chiarazione dei redditi ed è pari al minor importo tra il 75 per cento del canone annuo di locazione oppure dell'ammontare annuale
+    del finanziamento e l'importo di euro 3.500.
+    Con decreto del Ministro della salute, di concerto con il Ministro dell’economia e delle finanze e il Ministro per gli affari regionali e le
+    autonomie, in corso di emanazione, sono definiti i criteri, ivi inclusi quelli per l’individuazione dei comuni limitrofi, e le modalità di con-
+    cessione del credito d’imposta di cui ai codici 1, 2 e 3;
+‘4’ credito d’imposta Scuole di montagna (art. 7, comma 5, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente
+    agli appartenenti al personale scolastico che prestano servizio in un Comune di Montagna e prendono in locazione un immobile ad
+    uso abitativo per fini di servizio nel medesimo comune o in un comune limitrofo.
+    Il credito è utilizzabile nella dichiarazione dei redditi ed è pari al minor importo tra il 60 per cento del canone annuo di locazione del-
+    l'immobile e l'ammontare di euro 2.500;
+‘5’ credito d’imposta Scuole di montagna (art. 7, comma 6, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente agli
+    appartenenti al personale scolastico che prestano servizio in un Comune di Montagna e acquistano, stipulando un finanziamento ipotecario
+    o fondiario, comunque denominato, un immobile ad uso abitativo per fini di servizio nel medesimo comune o in un comune limitrofo.
+    Il credito è utilizzabile nella dichiarazione dei redditi ed è pari al minor importo tra il 60 per cento dell'ammontare annuale del finan-
+    ziamento e l'ammontare di euro 2.500;
+‘6’ credito d’imposta Scuole di montagna (art. 7, comma 7, legge 12 settembre 2025, n. 131). È il credito riconosciuto annualmente
+    agli appartenenti al personale scolastico che prestano servizio in un Comune di Montagna e prendono in locazione oppure acquista-
+    no, con accensione di un finanziamento ipotecario o fondiario, un immobile ad uso abitativo per fini di servizio nel medesimo comune
+    o in un comune limitrofo che ha una popolazione non superiore a 5.000 abitanti ed in esso insiste una delle minoranze linguistiche
+    storiche di cui alla legge 15 dicembre 1999, n. 482, i cui appartenenti rappresentino almeno il 15 per cento dei residenti.
+    Il credito è utilizzabile nella dichiarazione dei redditi ed è pari al minor importo tra il 75 per cento del canone annuo di locazione oppure
+    dell'ammontare annuale del finanziamento e l'importo di euro 3.500.
+    Con decreto del Ministro dell’istruzione e del merito, di concerto con il Ministro dell’economia e delle finanze e con il Ministro per gli
+    affari regionali e le autonomie, in corso di emanazione, sono definiti i criteri, ivi inclusi quelli per l’individuazione dei comuni limitrofi,
+    e le modalità di concessione del credito d’imposta di cui ai codici 4, 5 e 6;
+‘7’ credito d’imposta Agevolazione per l'acquisto e la ristrutturazione di abitazioni principali in montagna (art. 27 della legge 12
+    settembre 2025, n. 131). È il credito d’imposta riconosciuto alle persone fisiche che stipulano dopo il 20 settembre 2025 un finan-
+    ziamento ipotecario o fondiario, comunque denominato, per l'acquisto o la ristrutturazione edilizia dell'unità immobiliare da adibire ad
+    abitazione principale, ivi compresi i fabbricati rurali ad uso abitativo, situata in uno dei Comuni di Montagna.
+    Il credito è utilizzabile nella dichiarazione dei redditi ed è commisurato all'ammontare degli interessi passivi dovuti sul finanziamento
+    stesso ed ai fini della sua fruizione è necessario che il contribuente non abbia compiuto il quarantunesimo anno di età nell'anno in
+    cui è acceso il mutuo e che l’immobile acquistato rientri in una categoria catastale diversa da A/1, A/8 e A/9.
+    Il credito è concesso per il periodo d'imposta nel corso del quale è acceso il finanziamento e per i quattro successivi.
+    Con decreto del Ministro per gli affari regionali e le autonomie, di concerto con il Ministro dell’economia e delle finanze, in corso di
+    emanazione, sono definiti i criteri e le modalità di concessione del credito d’imposta.
+          I crediti di questa Sezione non sono cumulabili con le detrazioni spettanti per interessi per mutui ipotecari (art. 15, com-
+          ma 1, lettera b)) e per detrazioni per canoni di locazione (art. 16 del Tuir).
+
+          Il credito di cui al codice ‘7’ non è cumulabile con i crediti d’imposta di cui ai codici da ‘1’ a ‘6’.
+
+
+
+                                                                       111
+

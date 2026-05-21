@@ -1,0 +1,62 @@
+    SCADENZE*                                                         SOSTITUTO DI IMPOSTA
+
+                                 Invia all’Agenzia delle Entrate le CU rilasciate.
+   ENTRO IL 16 MARZO
+                                 Consegna al contribuente la Certificazione Unica dei redditi percepiti e delle ritenute subite.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente entro il 31 maggio.
+                                 Controlla la regolarità formale della dichiarazione presentata dai contribuenti ed effettua il calcolo delle imposte.
+   ENTRO IL 15 GIUGNO            Trasmette telematicamente all’Agenzia delle Entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni per le dichiarazioni presentate dal contribuente entro il 31 maggio.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate entro il 31 maggio.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 1° al 20 giugno.
+                                 Controlla la regolarità formale della dichiarazione presentata dai contribuenti ed effettua il calcolo delle imposte.
+   ENTRO IL 29 GIUGNO            Trasmette telematicamente all’Agenzia delle Entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal contribuente dal 1° al 20 giugno.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 1° al 20 giugno.
+
+                                 Trattiene le somme dovute per le imposte o effettua i rimborsi. In caso di rateizzazione dei versamenti di saldo e
+                                 degli eventuali acconti trattiene la prima rata. Le ulteriori rate, maggiorate dell’interesse dello 0,33 per cento mensile,
+  A PARTIRE DA LUGLIO
+                                 le tratterrà dalle retribuzioni nei mesi successivi. Se la retribuzione è insufficiente per il pagamento delle imposte
+  ED ENTRO NOVEMBRE
+                                 (ovvero degli importi rateizzati) trattiene la parte residua, maggiorata dell’interesse nella misura dello 0,4 per cento
+                                 mensile, dalle retribuzioni dei mesi successivi.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 21 giugno al 15 luglio.
+                                 Controlla la regolarità formale della dichiarazione presentata dai contribuenti ed effettua il calcolo delle imposte.
+   ENTRO IL 23 LUGLIO            Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 21 giugno al 15 luglio.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 21 giugno al 15 luglio.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 16 luglio al 31 agosto.
+                                 Controlla la regolarità formale della dichiarazione presentata dai contribuenti ed effettua il calcolo delle imposte.
+ENTRO IL 15 SETTEMBRE
+                                 Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 16 luglio al 31 agosto.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 16 luglio al 31 agosto.
+
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 1° al 30 settembre.
+                                 Controlla la regolarità formale della dichiarazione presentata dai contribuenti ed effettua il calcolo delle imposte.
+ENTRO IL 30 SETTEMBRE            Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 1° al 30 settembre.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 1° al 30 settembre.
+
+                                 Aggiunge alle ritenute le somme dovute a titolo di acconto per l’Irpef.
+ENTRO IL 10 NOVEMBRE             Se la retribuzione è insufficiente per il pagamento delle imposte trattiene la parte residua, maggiorata dell’interesse
+                                 nella misura dello 0,4 per cento mensile, dalla retribuzione del mese di dicembre.
+
+* I termini che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.
+

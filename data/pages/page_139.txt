@@ -1,0 +1,89 @@
+                                            MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+A tal fine, si considera il dato riferito al Comune in questione come risultante              in relazione alla frequenza di un particolare corso, spetta per il periodo di
+dalla “Rilevazione comunale annuale del movimento e calcolo della popo-                       frequenza obbligatoria prevista.
+lazione” pubblicata sul sito dell’Istituto Nazionale di Statistica (ISTAT) riferito           Per l’indennità speciale in agricoltura i giorni da indicare nel rigo C5 colonna
+al 1° gennaio dell’anno antecedente al primo anno di validità dell’opzione.                   1 sono quelli risultanti dalla relativa certificazione e per i quali il contribuente
+L’opzione rimane efficace, anche qualora a partire dal secondo periodo di                     ha percepito l’indennità di disoccupazione.
+imposta di validità dell’opzione, il contribuente trasferisca la residenza, ai                Si ricorda che tra i giorni relativi ad anni precedenti, per i quali spetta il diritto
+sensi dell’articolo 2, comma 2 del Tuir, in un altro Comune delle regioni su                  alle detrazioni, non vanno considerati quelli compresi in periodi di lavoro
+citate. Per detto Comune, ai fini della individuazione del dato della popola-                 per i quali già si è fruito in precedenza delle deduzioni o delle detrazioni.
+zione, si fa riferimento al criterio sopra indicato riferito al 1° gennaio del-
+l’anno antecedente a quello di trasferimento della residenza.
+Tali soggetti possono optare per l’assoggettamento dei redditi di qualunque                    Plusvalenze: criteri di determinazione della base
+                                                                                                 imponibile (art. 68 Tuir)
+categoria, prodotti all’estero, a un’imposta sostitutiva, con aliquota del 7
+per cento, per ciascuno dei periodi di imposta di validità dell’opzione purché                Plusvalenze assoggettate ad imposta sostitutiva del 20%
+non siano stati fiscalmente residenti in Italia nei cinque periodi d’imposta                  Nel caso di acquisto per successione si assume come costo di acquisto il
+antecedenti a quello in cui l’opzione diviene efficace e che trasferiscano la                 valore definito o, in mancanza, quello dichiarato agli effetti dell’imposta di
+residenza da Paesi con i quali sono in vigore accordi di cooperazione am-                     successione. Per i titoli esenti da tale imposta si assume come costo il valore
+ministrativa, ossia i Paesi europei e, più in generale, quelli con cui l’Italia               normale alla data di apertura della successione. Per le successioni aperte
+ha siglato una Convenzione per evitare le doppie imposizioni, un TIEA (Tax                    dopo il 25 ottobre 2001 e fino al 2 ottobre 2006 si assume come costo quello
+Information Exchange Agreement), ovvero che aderiscono alla Convenzio-                        sostenuto dal de cuius. Nel caso di acquisto per donazione il contribuente
+ne OCSE - Consiglio d’Europa sulla mutua assistenza amministrativa in                         assume il costo del donante cioè quello che il donante avrebbe assunto co-
+materia fiscale - (https://www.finanze.gov.it/opencms /it/fiscalita-comunitaria-              me costo o valore di acquisto se, invece di donare l’attività finanziaria in suo
+e-internazionale/convenzioni-e-accordi/).                                                     possesso, l’avesse ceduta a titolo oneroso. Il costo di acquisto dei titoli par-
+Detta imposta sostitutiva si applica ai redditi prodotti all’estero individuati               tecipativi è comprensivo anche dei conferimenti, in denaro o in natura, a
+dall’articolo 165, comma 2, del medesimo Tuir.                                                fondo perduto o in conto capitale e della rinuncia ai crediti vantati nei con-
+Le persone fisiche che intendono esercitare l’opzione indicano la giurisdi-                   fronti della società da parte dei soci o partecipanti. Per le partecipazioni
+zione o le giurisdizioni in cui hanno avuto l’ultima residenza fiscale prima                  nelle società indicate dall’art. 5 del Tuir, il costo è aumentato o diminuito dei
+dell’esercizio di validità dell’opzione.                                                      redditi e delle perdite imputate al socio, scomputando gli utili distribuiti al
+Tale opzione è esercitata nella dichiarazione dei redditi relativa al periodo                 socio fino a concorrenza dei redditi già imputati. In caso di rideterminazione
+d’imposta in cui viene trasferita la residenza in Italia ed è efficace a decorrere            del valore delle partecipazioni, il contribuente può utilizzare quest’ultimo in
+da tale periodo d’imposta e per i primi nove periodi d’imposta successivi.                    luogo del costo o del valore di acquisto.
+Le persone fisiche che possono optare per l’imposta sostitutiva possono                       Per le plusvalenze derivanti dalla cessione a termine di valute, si assume
+manifestare la facoltà di non avvalersene, dandone specifica indicazione in                   come costo il valore della valuta calcolato in base al cambio a pronti vigente
+dichiarazione ovvero con successiva modifica della stessa. Soltanto in tal                    alla data di stipula del contratto di cessione. Nel caso, invece, di cessione
+caso, per detti redditi si applica il regime ordinario e compete il credito d’im-             a pronti di valute estere prelevate da depositi e conti correnti, la base impo-
+posta per i redditi prodotti all’estero.                                                      nibile è pari alla differenza tra il corrispettivo della cessione ed il costo della
+Il contribuente che ha esercitato l’opzione può revocarla in uno dei periodi                  valuta, rappresentato dal cambio storico calcolato secondo il criterio
+d’imposta successivi a quello in cui è stata esercitata, comunicandolo nella                  “L.I.F.O.”, costo che va documentato dal contribuente. Qualora non sia pos-
+dichiarazione dei redditi relativa all’ultimo periodo di imposta di validità del-             sibile determinare il costo per mancanza di documentazione, si fa riferimento
+l’opzione, anche nell’ipotesi di trasferimento della residenza fiscale all’estero             al minore dei cambi mensili determinati con l’apposito decreto ministeriale
+o in un Comune italiano diverso da quelli per cui è valida l’opzione, anche                   nel periodo d’imposta in cui la plusvalenza è stata conseguita.
+qualora abbia già versato l’imposta sostitutiva relativa al medesimo periodo                  In caso di cessione a titolo oneroso di titoli diversi da quelli partecipativi, la
+d’imposta.                                                                                    base imponibile è determinata per differenza tra il prezzo di cessione ed il
+In tale ipotesi, l’imposta già versata, ma non dovuta, potrà essere utilizzata                costo di acquisto, calcolato secondo il criterio “L.I.F.O.” ed incrementato
+in compensazione o richiesta a rimborso. Nel caso di revoca da parte del                      degli oneri strettamente inerenti.
+contribuente sono fatti salvi gli effetti prodotti nei periodi d’imposta precedenti.          In caso di cessione derivante dall’esercizio in forma specifica di una “opzio-
+Il soggetto che esercita l’opzione decade dal regime nei seguenti casi:                       ne”, la plusvalenza è determinata tenendo conto del premio pagato o incas-
+a) se vengono meno i requisiti di cui all’articolo 24-ter, commi 1 e 2;                       sato, il cui importo va, quindi, dedotto o aggiunto al corrispettivo percepito.
+b) in caso di omesso o parziale versamento dell’imposta sostitutiva entro la                  Per la determinazione delle plusvalenze o minusvalenze realizzate mediante
+    data prevista per il pagamento del saldo delle imposte sui redditi, con ef-               la cessione a titolo oneroso o il rimborso delle quote o azioni di OICVM, pos-
+    fetto dal periodo d’imposta rispetto al quale doveva essere eseguito tale                 sedute al 30 giugno 2011, il costo o il valore di acquisto è aumentato o dimi-
+    versamento, salvo che il versamento dell’imposta sostitutiva venga effet-                 nuito di un ammontare pari, rispettivamente, alla differenza positiva o
+    tuato entro la data di scadenza del pagamento del saldo relativo al pe-                   negativa fra il valore delle quote e azioni medesime rilevato dai prospetti pe-
+    riodo d’imposta successivo a quello a cui l’omissione si riferisce;                       riodici alla predetta data e quello rilevato alla data di sottoscrizione o acquisto.
+c) in caso di trasferimento della residenza fiscale in un Comune italiano di-                 Per quanto riguarda gli OICR, si ricorda che non essendo più prevista, dal
+    verso da quelli previsti dall’art. 24-ter comma 1, con effetto dal periodo                1° luglio 2011, l’applicazione dell’imposta sostitutiva del 12,50 per cento sul
+    d’imposta in cui varia la residenza;                                                      risultato di gestione conseguito annualmente dagli organismi di diritto ita-
+d) in caso di trasferimento della residenza fiscale all’estero.                               liano, in caso di risultato di gestione negativo, detto risultato è imputato di-
+La revoca dell’opzione e la decadenza dal regime precludono l’esercizio di                    rettamente al partecipante sotto forma di minusvalenza. Pertanto, nel caso
+una nuova opzione. Gli effetti del regime di imposizione sostitutiva dei redditi              in cui si determini una differenza negativa tra corrispettivo percepito e costo
+prodotti all’estero cessano, in ogni caso, decorsi i nove anni successivi al                  di acquisto, anche nel caso in cui questa derivi dal risultato di gestione del-
+periodo d’imposta in cui è esercitata l’opzione.                                              l’OICR e non da negoziazione, la stessa rappresenta una minusvalenza
+                                                                                              compensabile, secondo le modalità indicate nel predetto art. 68 del Tuir,
+ Periodo di lavoro - Casi particolari                                                        con le eventuali plusvalenze realizzate (circolare 15 luglio 2011, n. 33/E).
+Nei casi di contratti di lavoro dipendente a tempo determinato che preve-                     In caso di esercizio dell’opzione di cui all’art. 2, comma 29, del decreto-
+dono prestazioni “a giornata” (ad es. per i lavoratori edili e i braccianti agri-             legge 13 agosto 2011, n. 138, per la determinazione delle plusvalenze e
+coli) le festività, i giorni di riposo settimanale e i giorni non lavorativi compresi         minusvalenze di cui all’art. 67, comma 1, lettere da c-bis) a c-quinquies),
+nel periodo che intercorre tra la data di inizio e quella di fine di tali rapporti            del Tuir, in luogo del costo o valore di acquisto, o del valore determinato ai
+di lavoro devono essere determinati proporzionalmente al rapporto esistente                   sensi dell’art. 14, commi 6 e seguenti, del decreto legislativo n. 461 del
+tra le giornate effettivamente lavorate e quelle previste come lavorative dai                 1997, può essere assunto il valore dei titoli, quote, diritti, valute estere, me-
+contratti collettivi nazionali di lavoro e dai contratti integrativi territoriali ap-         talli preziosi allo stato grezzo o monetato, strumenti finanziari, rapporti e
+plicabili per i contratti a tempo indeterminato delle medesime categorie. Il                  crediti al 31 dicembre 2011.
+risultato del rapporto, se decimale, va arrotondato all’unità successiva.                     In seguito alla modifica dell’art. 5, comma 2, del decreto legislativo n. 461
+In caso di indennità o somme erogate dall’INPS o da altri Enti le detrazioni                  del 1997, i redditi diversi derivanti dalle obbligazioni e dagli altri titoli di
+per lavoro dipendente spettano nell’anno in cui si dichiarano i relativi redditi.             cui all’art. 31 del D.P.R. n. 601 del 1973 ed equiparati e dalle obbligazioni
+In tali casi nel rigo C5 colonna 1 vanno indicati i giorni (la cui somma non                  emesse dagli Stati inclusi nella lista di cui al decreto ministeriale 4 set-
+può essere superiore a 365) che hanno dato diritto a tali indennità, anche                    tembre 1996 e successive modificazioni ed integrazioni, sono computati
+se relativi ad anni precedenti.                                                               nella misura del 62,50 per cento dell’ammontare realizzato (nella formu-
+Per le borse di studio il numero dei giorni da indicare nel rigo C5 colonna 1                 lazione previgente alle modifiche apportate dall’art. 3 del decreto-legge
+è quello compreso nel periodo dedicato allo studio (anche se relativo ad                      n. 66 del 2014).
+anni precedenti) per il quale è stata concessa la borsa di studio. Pertanto,                  Le perdite derivanti dalla partecipazione a OOICR che si considerano rife-
+se la borsa di studio è stata erogata per il rendimento scolastico o accade-                  ribili alle obbligazioni e altri titoli equiparati e alle obbligazioni emesse dagli
+mico, la detrazione spetta per l’intero anno; se, invece, è stata corrisposta                 Stati inclusi nella lista di cui al decreto ministeriale 4 settembre 1996 e suc-
+
+
+                                                                                        139
+

@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+                        TABELLA DI RACCORDO TRA CERTIFICAZIONE UNICA 2026 – LAVORO AUTONOMO
+                                 E RIGHI DA D3 A D5 DEL QUADRO D DEL MODELLO 730/2026
+   “CAUSALE” INDICATA RIGO E CODICE DA INDICARE
+                            NEL QUADRO D                                                          TIPOLOGIA DI REDDITO
+  NEL PUNTO 1 DELLA CU
+                                                                 Proventi che derivano dall’utilizzazione economica di opere dell’ingegno e di invenzio-
+               B                         D3 codice 1             ni industriali da parte dell’autore o inventore
+                                                                 Redditi che derivano dai contratti di associazione in partecipazione e di cointeressenza
+              C                          D3 codice 3             agli utili se l’apporto è costituito esclusivamente dalla prestazione di lavoro
+              D                          D3 codice 3             Utili spettanti ai soci promotori ed ai soci fondatori delle società di capitali
+               E                         D3 codice 2             Redditi che derivano dall’attività di levata dei protesti esercitata dai segretari comunali
+                                                                 Redditi derivanti dall’utilizzazione economica di opere dell’ingegno, di brevetti indu-
+               L                         D4 codice 6             striali, percepiti dagli aventi causa a titolo gratuito (ad esempio eredi e legatari)
+                                                                 Redditi derivanti dall’utilizzazione economica di opere dell’ingegno, di brevetti indu-
+              L1                         D4 codice 6             striali, percepiti da soggetti che abbiano acquistato a titolo oneroso i diritti alla loro uti-
+                                                                 lizzazione
+              M                          D5 codice 2             Redditi derivanti da attività di lavoro autonomo occasionale
+              M1                         D5 codice 3             Redditi derivanti dall’assunzione di obblighi di fare, non fare, permettere
+                                                                Redditi derivanti da prestazioni di lavoro autonomo non esercitate abitualmente per le
+              M2                         D5 codice 2            quali sussiste l’obbligo di iscrizione alla Gestione Separata ENPAPI
+                                        D4 codice 7             Indennità di trasferta, rimborsi forfetari di spesa, premi e compensi erogati ai direttori
+              N                 (o D4 codice 11 per i residenti artistici e ai collaboratori tecnici per prestazioni di natura non professionale da parte
+                                     a Campione d'Italia)       di cori, bande musicali e filodrammatiche che perseguono finalità dilettantistiche
+                                                                Redditi derivanti da attività di lavoro autonomo occasionale, per le quali non sussiste
+              O                         D5 codice 2             l’obbligo di iscrizione alla gestione separata (Cir. INPS n. 104/2001)
+                                                                 Redditi derivanti dall’assunzione di obblighi di fare, non fare, permettere, per le quali non
+              O1                         D5 codice 3             sussiste l’obbligo di iscrizione alla gestione separata (Cir. INPS n. 104/2001)
+              V1                         D5 codice 1             Redditi derivanti da attività commerciali non esercitate abitualmente
+
+Redditi di capitale
+A seguito della riforma della tassazione dei redditi di capitale introdotta con la Legge di bilancio 2018 (legge 27 dicembre 2017, n. 205,
+art. 1, commi da 1003 a 1006), ai fini fiscali, non rileva più la distinzione tra partecipazioni qualificate e non qualificate poiché entrambe
+le tipologie di partecipazioni sono assoggettate allo stesso regime impositivo che prevede l’effettuazione di una ritenuta a titolo d’imposta
+da parte dei soggetti che intervengono nella loro riscossione.
+Si evidenzia che la legge di bilancio 2018 ha previsto un periodo transitorio durante il quale agli utili prodotti fino all’esercizio in corso al 31
+dicembre 2017 e la cui distribuzione è deliberata dal 1° gennaio 2018 al 31 dicembre 2022 continua ad applicarsi la disciplina previgente
+anche se l’effettiva distribuzione avviene successivamente al 31 dicembre 2022.
+A seguito di tale modifica normativa, gli utili e gli altri proventi di natura qualificata o non qualificata formatisi dall’esercizio successivo a
+quello in corso al 31 dicembre 2017 sono assoggettati a ritenuta a titolo d’imposta e pertanto non vanno indicati nel quadro D.
+Sono assoggettati a ritenuta a titolo d’imposta anche gli utili e gli altri proventi equiparati provenienti da imprese o enti residenti o localiz-
+zate in Stati o Territori a fiscalità privilegiata, relativi a partecipazioni non qualificate i cui titoli sono negoziati in mercati regolamentati. Per
+la definizione di mercato regolamentato si rinvia alla circolare n. 32 del 23 dicembre 2020.
+A decorrere dal 1° gennaio 2020, l’art. 32-quater del D.L. n. 124 del 2019 ha modificato la tassazione degli utili distribuiti alle società sem-
+plici in qualsiasi forma e sotto qualsiasi denominazione, anche nei casi di cui all’art. 47, comma 7, del Tuir, dalle società e dagli enti resi-
+denti di cui all’art. 73, comma 1, lett. a), b, c) e d), del medesimo testo unico. In particolare, i dividendi corrisposti alla società semplice si
+intendono percepiti per trasparenza dai rispettivi soci con conseguente applicazione del corrispondente regime fiscale (art. 89 o art. 59
+del Tuir). Detti utili, per la quota imputabile alle persone fisiche residenti in relazione a partecipazioni, qualificate e non qualificate, non
+relative all’impresa ai sensi dell’art. 65 del Tuir, sono soggetti a tassazione con applicazione della ritenuta di cui all’art. 27, comma 1, del
+d.P.R. n. 600 del 1973.
+I righi D1 e D2 devono, pertanto, essere utilizzati per dichiarare i seguenti redditi percepiti nel 2025 indipendentemente dal momento in
+cui è sorto il diritto a percepirli:
+ gli utili derivanti dalla partecipazione al capitale di società ed enti soggetti all’Ires;
+ gli utili distribuiti da società ed enti esteri di ogni tipo provenienti da Paesi a fiscalità privilegiata;
+ tutti gli altri redditi di capitale.
+Tali proventi sono riportati nella certificazione degli utili (CUPE) o sono desumibili da altra documentazione rilasciata dalle società emit-
+tenti, italiane o estere, o dai soggetti intermediari.
+Non devono, invece, essere dichiarati in questi righi i redditi di capitale soggetti a ritenuta alla fonte a titolo d’imposta oppure a imposta
+sostitutiva.
+I redditi di capitale concorrono alla formazione del reddito complessivo:
+ nella misura del 49,72 per cento se derivano da utili prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2007
+   e fino all’esercizio in corso al 31 dicembre 2016;
+ nella misura del 40 per cento se derivanti da utili prodotti sino all’esercizio in corso al 31 dicembre 2007;
+
+
+                                                                           49
+

@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 4 (Terreni/Urbano): indicare: ‘T’ se l’immobile è censito nel catasto terreni; ‘U’ se l’immobile è censito nel catasto edilizio urbano.
+Colonna 5 (Sezione Urbana/Comune Catastale): riportare le lettere o i numeri indicati nel documento catastale, se presenti. Per gli im-
+mobili siti nelle zone in cui vige il sistema tavolare indicare il codice “Comune catastale”.
+Colonna 6 (Foglio): riportare il numero di foglio indicato nel documento catastale.
+Colonna 7 (Particella): riportare il numero di particella, indicato nel documento catastale, che può essere composto da due parti, rispet-
+tivamente di cinque e quattro cifre, separato da una barra spaziatrice. Se la particella è composta da una sola serie di cifre, quest’ultima
+va riportata nella parte a sinistra della barra spaziatrice.
+Colonna 8 (Subalterno): riportare, se presente, il numero di subalterno indicato nel documento catastale.
+
+Rigo E53 - Altri dati (estremi di registrazione del contratto e dati della domanda di accatastamento): se i lavori sono effettuati dal
+conduttore (o comodatario), devono essere indicati, oltre ai dati catastali identificativi dell’immobile (righi E51 e E52) anche gli estremi di
+registrazione del contratto di locazione o di comodato (colonne da 3 a 6 del rigo E53 ovvero colonna 7 se in possesso del codice identi-
+ficativo del contratto).
+Se l’immobile non è ancora stato censito al momento di presentazione della dichiarazione devono essere riportati gli estremi della do-
+manda di accatastamento (colonne da 8 a 10 del rigo E53).
+Colonna 1 (N. d’ordine immobile): riportare il numero progressivo, che identifica l’immobile oggetto degli interventi di ristrutturazione,
+indicato nella colonna 10 della sezione III A del quadro E. Nel caso in cui siano stati effettuati più interventi con riferimento allo stesso im-
+mobile e quindi siano stati compilati più righi della sezione III A indicando lo stesso numero d’ordine nella colonna 10, nella presente se-
+zione deve essere compilato un solo rigo.
+Colonna 2 (Condominio): seguire le istruzioni relative alla colonna 2 dei righi E51 e E52. Se è barrata questa casella non devono essere
+compilate le successive colonne del rigo E53.
+Conduttore - Estremi di registrazione del contratto di locazione o comodato
+Le colonne da 3 a 6 vanno compilate se il contratto di locazione è stato registrato presso l’Ufficio.
+Se il contratto di locazione è stato registrato tramite Siria, Iris, Locazioni web o Contratti online oppure tramite il nuovo modello RLI, in al-
+ternativa può essere compilata la colonna 7 (Codice identificativo del contratto).
+Colonna 3 (Data): indicare la data di registrazione del contratto.
+Colonna 4 (Serie): indicare il codice relativo alla modalità di registrazione:
+‘1T’ registrazione telematica tramite pubblico ufficiale;
+‘3’ registrazione del contratto presso un ufficio dell’Agenzia delle Entrate;
+‘3P’ registrazione telematica tramite Siria e Iris;
+‘3T’ registrazione telematica tramite altre applicazioni (Locazioni Web, Contratti online e modello RLI);
+‘3A’ e ‘3B’ codici di serie in uso in passato presso gli uffici;
+‘3X’ registrazione telematica del comodato/preliminare tramite l’applicazione RAP (Registrazione di Atto Privato).
+Colonna 5 (Numero e sottonumero): indicare il numero e l’eventuale sottonumero di registrazione del contratto.
+Colonna 6 (Codice Ufficio Agenzia Entrate): indicare il codice identificativo dell’Ufficio dell’Agenzia delle Entrate presso il quale è stato
+registrato il contratto. I codici degli uffici dell’Agenzia delle Entrate sono reperibili sul sito www.agenziaentrate.gov.it nella apposita tabella
+presente nella sezione relativa ai contratti di locazione.
+Colonna 7 (Codice identificativo del contratto), indicare il codice identificativo del contratto composto da 16 o 17 caratteri e reperibile
+nella copia del modello di richiesta di registrazione del contratto restituito dall’ufficio o, per i contratti registrati per via telematica, nella ri-
+cevuta di registrazione. Se sono state compilate le colonne da 3 a 6 questa colonna non va compilata.
+Domanda di accatastamento
+Se l’immobile non è ancora stato censito al momento di presentazione della dichiarazione devono essere riportati gli estremi della do-
+manda di accatastamento.
+Colonna 8 (Data): indicare la data di presentazione della domanda di accatastamento.
+Colonna 9 (Numero): indicare il numero della domanda di accatastamento.
+Colonna 10 (Provincia Ufficio Agenzia Entrate): indicare la sigla della Provincia in cui è situato l’ufficio dell’Agenzia delle Entrate pres-
+so il quale è stata presentata la domanda.
+
+SEZIONE III C - Altre spese per le quali spetta la detrazione del 50%, del 65%, del 70%, del 90% e del 110%
+In questa sezione vanno indicate le spese sostenute per le quali spetta la detrazione d’imposta del 50 per cento, del 65 per cento, del 70
+per cento, del 90 per cento e del 110 per cento, in particolare:
+ le spese per il riscatto dei periodi non coperti da contribuzione (c.d. “pace contributiva”) e per l’installazione delle infrastrutture di ricarica
+  dei veicoli elettrici;
+ le spese per l’arredo degli immobili ristrutturati;
+ le spese per arredo dell’abitazione principale delle giovani coppie;
+ l’importo dell’IVA pagata per l’acquisto di unità immobiliari a destinazione residenziale di classe energetica A o B cedute dalle imprese
+  costruttrici.
+Rigo E56 - Pace contributiva o colonnine per ricarica
+Indicare le spese sostenute per il riscatto di periodi non coperti da contribuzione (c.d. “pace contributiva”) e quelle per l’installazione in-
+frastrutture di ricarica dei veicoli elettrici.
+Indicare:
+ nella colonna 1 il codice che identifica la spesa;
+
+
+                                                                         87
+

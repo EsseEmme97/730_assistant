@@ -1,0 +1,71 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 1 (Impresa/professione): barrare la casella se l’immobile locato per il quale è stato riconosciuto il credito è adibito all’esercizio
+d’impresa o della professione.
+Colonna 2 (Codice fiscale): indicare il codice fiscale di chi ha presentato, anche per conto del dichiarante, la domanda per l’accesso al
+contributo. Si rimanda ai chiarimenti forniti con le istruzioni alla colonna 1 del rigo G5.
+Colonna 3 (Numero rata): indicare il numero della rata che il contribuente utilizza per il 2025.
+Colonna 4 (Rateazione): indicare il numero di quote (5 o 10) in cui si è scelto di ripartire il credito d’imposta.
+Colonna 5 (Totale credito): indicare l’importo del credito d’imposta riconosciuto per gli interventi di riparazione o ricostruzione dell’im-
+mobile diverso dall’abitazione principale danneggiato o distrutto.
+Chi presta l’assistenza fiscale riconoscerà la quota di credito che spetta per l’anno d’imposta 2025 nei limiti dell’imposta netta.
+
+SEZIONE VI - Credito d’imposta per l’acquisto della prima casa under 36
+Rigo G8 - Credito d’imposta per l’acquisto della prima casa under 36: fino al 2024, il credito d’imposta era riconosciuto, al ricorrere
+di determinate condizioni, ai contribuenti che avevano acquistato la prima casa assoggettata ad IVA.
+Il relativo credito d'imposta era utilizzabile in compensazione ai sensi del decreto legislativo 9 luglio 1997, n. 241, utilizzando il codice tri-
+buto 6928, ovvero in diminuzione delle imposte sui redditi delle persone fisiche dovute in base alla dichiarazione. Il credito d'imposta in
+ogni caso non dava luogo a rimborsi.
+Colonna 1 (Residuo precedente dichiarazione): riportare il credito d’imposta per l’acquisto della prima casa che non ha trovato ca-
+pienza nell’imposta che risulta dalla precedente dichiarazione, indicato nel rigo 156 del prospetto di liquidazione (Mod. 730-3) del Mod.
+730/2025, o indicato nel rigo RN47, col. 44, del Mod. REDDITI PF 2025.
+Colonna 3 (di cui compensato nel Mod. F24): riportare il credito d’imposta utilizzato in compensazione nel modello F24 fino alla data
+di presentazione del 730/2026.
+
+SEZIONE VII - Credito d’imposta per le erogazioni liberali a sostegno della cultura (art bonus)
+Rigo G9
+Colonna 1 (Spesa 2025): indicare l’ammontare delle erogazioni liberali in denaro effettuate nel corso del 2025:
+ a sostegno di interventi di manutenzione, protezione e restauro di beni culturali pubblici;
+ a sostegno degli istituti e dei luoghi della cultura di appartenenza pubblica, delle fondazioni lirico sinfoniche e dei teatri di tradizione e,
+    dal 27 dicembre 2017, delle istituzioni concertistico-orchestrali, dei teatri nazionali, dei teatri di rilevante interesse culturale, dei festival,
+    delle imprese e dei centri di produzione teatrale e di danza, nonché dei circuiti di distribuzione. Dal 19 maggio 2020 anche per quelle
+    a sostegno dei complessi strumentali, delle società concertistiche e corali, dei circhi e degli spettacoli viaggianti;
+ per la realizzazione di nuove strutture, il restauro e il potenziamento di quelle esistenti di enti o istituzioni pubbliche che, senza scopo
+    di lucro, svolgono esclusivamente attività nello spettacolo.
+Il credito è riconosciuto anche per le erogazioni liberali in denaro effettuate per interventi di manutenzione, protezione e restauro di beni
+culturali pubblici destinate ai soggetti concessionari o affidatari dei beni oggetto di tali interventi (articolo 1 del decreto-legge 31 maggio
+2014, n. 83, convertito, con modificazioni, dalla legge 29 luglio 2014, n. 106).
+Il credito d’imposta spetta anche per le erogazioni liberali effettuate a favore (art. 17 del decreto-legge 17 ottobre 2016, n. 189, convertito
+dalla legge 15 dicembre 2016, n. 229):
+– del Ministero della Cultura per interventi di manutenzione, protezione e restauro di beni culturali di interesse religioso presenti nei Comuni
+   interessati dagli eventi sismici del 2016, anche appartenenti ad enti ed istituzioni della Chiesa cattolica o di altre confessioni religiose;
+– dell’Istituto superiore per la conservazione e il restauro, dell’Opificio delle pietre dure e dell’Istituto centrale per il restauro e la conser-
+   vazione del patrimonio archivistico e librario.
+Colonna 2 (Residuo 2024): indicare il credito d’imposta residuo che è riportato nel rigo 130 del prospetto di liquidazione (Mod. 730-3)
+del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 26, del Mod. REDDITI PF 2025.
+Colonna 3 (Rata credito 2024): indicare l’importo riportato nel rigo 160, colonna 2 (colonna 4 per il coniuge), del prospetto di liquidazione
+(Mod. 730-3) del Mod. 730/2025, o l’ammontare indicato nel rigo RN30, colonna 1, del Mod. REDDITI PF 2025.
+Colonna 4 (Rata credito 2023): indicare l’importo riportato nel rigo 160, colonna 1 (colonna 3 per il coniuge), del prospetto di liquidazione
+(Mod. 730-3) del Mod. 730/2025, o l’ammontare indicato nel rigo CR14, colonna 3, del Mod. REDDITI PF 2025.
+Per le predette erogazioni liberali è riconosciuto un credito d’imposta nella misura del 65 per cento.
+Il credito d’imposta spetta nei limiti del 15 per cento del reddito imponibile ed è utilizzabile in tre quote annuali di pari importo. La parte della
+quota annuale non utilizzata (rigo 130 del Modello 730-3) è fruibile negli anni successivi ed è riportata in avanti nelle dichiarazioni dei redditi.
+Le erogazioni liberali devono essere state effettuate esclusivamente mediante uno dei seguenti sistemi di pagamento:
+ banca;
+ ufficio postale;
+ sistemi di pagamento quali carte di debito, di credito e prepagate, assegni bancari e circolari.
+Per ulteriori approfondimenti consultare la circolare n. 24/E del 31 luglio 2014.
+          Per le liberalità a sostegno della cultura, contraddistinte dai codici 26, 27 e 28 da indicare nei righi da E8 a E10 della
+          sezione I del quadro E, la detrazione dall’imposta lorda spetta solo per le liberalità che non sono ricomprese nel pre-
+          sente credito.
+
+SEZIONE VIII - Bonus casa nei Comuni di montagna (artt. 6, 7 e 27 della legge 12 settembre
+                            2025, n. 131)
+Al fine di incentivare il ripopolamento delle zone montane, la legge 12 settembre 2025, n. 131 riconosce contributi, sotto forma di crediti d’im-
+posta, agli appartenenti al personale sanitario e/o scolastico che per ragioni di servizio prendono in locazione, oppure acquistano, con ac-
+censione di un mutuo ipotecario o fondiario, comunque denominato, un immobile ad uso abitativo in uno dei comuni indicati all’articolo 2,
+comma 2 della medesima legge n. 131 del 2025 (cd. Comuni di montagna).
+
+
+                                                                         110
+

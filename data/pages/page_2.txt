@@ -1,0 +1,72 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+I. INTRODUZIONE
+1. Perché conviene il Modello 730
+I contribuenti in possesso di determinati redditi possono presentare la dichiarazione con il modello 730. Utilizzare il modello 730 è van-
+taggioso, in quanto il contribuente:
+ non deve eseguire calcoli e pertanto la compilazione è più semplice;
+ ottiene il rimborso dell’imposta direttamente nella busta paga o nella rata di pensione, generalmente a partire dal mese di luglio (per i
+   pensionati a partire dal mese di agosto o di settembre);
+ se deve versare delle somme, in presenza di sostituto d’imposta queste vengono trattenute dalla retribuzione o dalla pensione diretta-
+   mente nella busta paga.
+
+2. Modello 730 precompilato
+Per chi viene predisposto
+A partire dal 30 aprile, l’Agenzia delle entrate mette a disposizione la dichiarazione dei redditi precompilata nell’area dedicata del proprio
+sito web www.agenziaentrate.gov.it.
+Nell’area web dedicata, oltre alla modalità di compilazione ordinaria, è resa disponibile al contribuente, una modalità di presentazione sem-
+plificata e guidata della dichiarazione 730 precompilata. Con tale modalità di compilazione, le informazioni a disposizione dell’Agenzia delle
+entrate sono proposte con un linguaggio semplificato al contribuente, che può direttamente confermarle o modificarle attraverso un percor-
+so guidato. I dati così confermati, modificati o integrati sono riportati in maniera automatica nei campi corrispondenti del modello 730.
+
+Quali informazioni contiene
+Per la predisposizione del modello 730 precompilato, l’Agenzia delle entrate utilizza le seguenti informazioni:
+ i dati contenuti nella Certificazione Unica, che viene inviata all’Agenzia delle entrate dai sostituti d’imposta: ad esempio, i dati dei familiari a
+  carico (anche se riportati nel prospetto dei percettori dell’Assegno unico), i redditi di lavoro dipendente o di pensione, le ritenute Irpef, le trat-
+  tenute di addizionale regionale e comunale, il credito d’imposta APE, i compensi di lavoro autonomo occasionale, i dati delle locazioni brevi;
+ gli oneri deducibili o detraibili ed i rimborsi, anche per i familiari a carico individuati in base ai dati a disposizione dell’Agenzia delle entrate:
+  ad esempio, spese sanitarie e relativi rimborsi, interessi passivi sui mutui, premi assicurativi, contributi previdenziali, spese per il riscatto
+  dei periodi non coperti da contribuzione (c.d. “pace contributiva”), contributi versati alle forme di previdenza complementare, contributi
+  versati per i lavoratori domestici, anche tramite lo strumento del Libretto Famiglia, spese per la frequenza di asili nido e relativi rimborsi,
+  spese per l’istruzione scolastica e relativi rimborsi, spese universitarie e relativi rimborsi, spese funebri, erogazioni liberali agli istituti sco-
+  lastici, erogazioni liberali a favore di ONLUS, di associazioni di promozione sociale e di alcune fondazioni e associazioni riconosciute,
+  spese per interventi di recupero del patrimonio edilizio e per misure antisismiche, per l’arredo degli immobili ristrutturati e per interventi
+  finalizzati al risparmio energetico (bonifici per interventi su singole unità abitative e spese per interventi su parti comuni condominiali),
+  spese e relativi rimborsi per l’acquisto di abbonamenti ai servizi di trasporto pubblico;
+ le somme riconosciute dal Gestore dei Servizi Energetici (GSE), derivanti dalla cessione dell’energia prodotta in esubero a seguito di
+  utilizzo di un impianto alimentato da fonti rinnovabili;
+ i dati relativi al contributo per l’acquisto di elettrodomestici ad elevata efficienza energetica riconosciuti dal Ministero delle Imprese e del
+  made in Italy;
+ alcune informazioni contenute nella dichiarazione dei redditi dell’anno precedente: ad esempio, i dati dei terreni e dei fabbricati, gli oneri
+  che danno diritto a una detrazione da ripartire in più rate annuali (come le spese sostenute negli anni precedenti per interventi di recu-
+  pero del patrimonio edilizio, per l’arredo degli immobili ristrutturati e per interventi finalizzati al risparmio energetico e le spese per l’in-
+  stallazione infrastrutture di ricarica dei veicoli elettrici), i crediti d’imposta e le eccedenze riportabili;
+ altri dati presenti nell’Anagrafe tributaria: ad esempio, le informazioni contenute nelle banche dati immobiliari (catasto e atti del registro),
+  i pagamenti e le compensazioni effettuati con il modello F24.
+Le principali fonti utilizzate per precompilare i quadri del modello 730 sono elencate nel seguente prospetto:
+
+      FRONTESPIZIO                                                 Certificazione Unica e Anagrafe tributaria
+
+      PROSPETTO DEI FAMILIARI A CARICO                             Certificazione Unica e dichiarazione anno precedente
+
+      QUADRO A - Redditi dei terreni                               Dichiarazione dei redditi dell’anno precedente e banche dati immobiliari
+
+                                                                   Dichiarazione dei redditi dell’anno precedente e banche dati immobiliari
+      QUADRO B - Redditi dei fabbricati                            e Certificazione Unica - Locazioni brevi
+
+      QUADRO C - Redditi di lavoro dipendente e assimilati         Certificazione Unica
+
+      QUADRO D - Altri redditi                                     Certificazione Unica, Comunicazione da GSE
+
+                                                                   Comunicazioni oneri deducibili e detraibili, dichiarazione dei redditi dell’anno
+      QUADRO E - Oneri e spese                                     precedente e Certificazione Unica
+                                                                   Certificazione Unica, dichiarazione dei redditi dell’anno precedente
+      QUADRO F - Acconti, ritenute, eccedenze e altri dati         e pagamenti e compensazioni con F24
+                                                                   Dichiarazione dei redditi dell’anno precedente e compensazioni con F24
+      QUADRO G - Crediti d’imposta                                 e Certificazione Unica
+      QUADRO M - Redditi soggetti a tassazione separata            Comunicazioni rimborsi oneri deducibili e detraibili anni precedenti
+      e a imposta sostitutiva. Rivalutazione dei terreni           e Certificazione Unica
+
+
+                                                                           2
+

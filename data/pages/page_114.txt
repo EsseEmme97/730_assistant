@@ -1,0 +1,68 @@
+                                   MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+      A decorrere dal 7 agosto 2023 la domanda di attribuzione dei crediti di imposta negoziazione e arbitrato deve essere presentata, a
+      pena di inammissibilità, tramite la piattaforma accessibile dal sito www.giustizia.it entro il 31 marzo dell’anno successivo a quello
+      di conclusione delle relative procedure deflattive.
+      Il Ministero, entro il 30 aprile dell’anno in cui è presentata la domanda di attribuzione dei crediti d’ imposta, comunica al richie-
+      dente l’importo del credito d’ imposta spettante.
+      I crediti di imposta non danno luogo a rimborso e sono utilizzabili anche in compensazione, ai sensi dell’art. 17 del decreto legislativo
+      9 luglio 1997, n. 241, a decorrere dalla data di ricevimento della comunicazione del Ministero della Giustizia tramite modello F24,
+      presentato, a pena di rifiuto dell’operazione di versamento, esclusivamente tramite i servizi telematici messi a disposizione dalla
+      Agenzia delle entrate.
+‘18’ credito d’imposta contributo unificato. Quando è raggiunto l’accordo in caso di mediazione demandata dal giudice, alle parti è ri-
+      conosciuto un credito d’ imposta commisurato al contributo unificato versato dalla parte del giudizio estinto a seguito della conclu-
+      sione di un accordo di conciliazione, nel limite dell’importo versato e fino a concorrenza di cinquecentodiciotto euro.
+      La domanda di attribuzione del credito di imposta contributo unificato deve essere presentata, a pena di inammissibilità, tramite la
+      piattaforma accessibile dal sito www.giustizia.it entro il 31 marzo dell’anno successivo a quello di conclusione delle relative
+      procedure deflattive.
+      Il Ministero, entro il 30 aprile dell’anno in cui è presentata la domanda di attribuzione dei crediti d’imposta, comunica al richie-
+      dente l’importo del credito d’ imposta spettante.
+      Il credito di imposta non dà luogo a rimborso ed è utilizzabile anche in compensazione, ai sensi dell’art. 17 del decreto legislativo 9
+      luglio 1997, n. 241, a decorrere dalla data di ricevimento della comunicazione del Ministero della Giustizia tramite modello F24, pre-
+      sentato, a pena di rifiuto dell’operazione di versamento, esclusivamente tramite i servizi telematici messi a disposizione dall’Agenzia
+      delle entrate.
+Nella colonna 2 (Importo):
+ se in colonna 1 è stato indicato il codice ‘2’ (Ape), indicare l’importo indicato nel punto 381 del modello di Certificazione Unica 2026;
+ se in colonna 1 è stato indicato il codice ‘4’ (bonifica ambientale), se in possesso dell’attestazione rilasciata dal portale gestito dal Mi-
+   nistero dell’Ambiente e della Sicurezza Energetica (ex Ministero della Transizione ecologica), indicare l’importo delle erogazioni liberali
+   effettuate;
+ se in colonna 1 è stato indicato il codice ‘11’ (social bonus) indicare l’importo dell’erogazioni liberali effettuate;
+ se in colonna 1 è stato indicato il codice ‘14’ (fondazioni ITS Academy) o ‘15’ (fondazioni ITS Academy in province con alta disoc-
+   cupazione), indicare l’importo dell’erogazioni liberali effettuate;
+ se in colonna 1 è stato indicato il codice ‘16’ (mediazioni per la conciliazione di controversie civili e commerciali) o ‘17’ (per ne-
+   goziazione e arbitrato) o ‘18’ (contributo unificato), indicare l’importo del credito d’imposta risultante dalla comunicazione del Mi-
+   nistero della giustizia, ricevuta entro il 30 aprile 2026.
+Colonna 3 (Residuo 2024): indicare il credito d’imposta residuo che è riportato nel rigo 157, colonna 1 (colonna 2 per il coniuge) del pro-
+spetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 39, del Mod. REDDITI PF 2025, se in co-
+lonna 1 è indicato il codice ‘3’ (sport bonus).
+Se in colonna 1 è indicato il codice ‘4’ (bonifica ambientale), riportare l’importo che è esposto nel rigo 157, colonna 3 (colonna 4 per il
+coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, col. 40, del quadro RN del Mod.
+REDDITI PF 2025.
+Se in colonna 1 è indicato il codice ‘6’ (incremento dell’occupazione), riportare l’importo che è esposto nel rigo 157, colonna 5 (colonna
+6 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, col. 12, del quadro RN
+del Mod. REDDITI PF 2025.
+Se in colonna 1 è indicato il codice ‘7’ (school bonus), indicare il credito d’imposta residuo che è riportato nel rigo 157, colonna 7 (colonna
+8 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 27, del Mod. RED-
+DITI PF 2025.
+Se in colonna 1 è indicato il codice ‘8’ (videosorveglianza), indicare il credito d’imposta residuo che è riportato nel rigo 157, colonna 9
+(colonna 10 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 28, del
+Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘9’ (sanificazione e acquisto dispositivi di protezione), indicare il credito d’imposta residuo
+che è riportato nel rigo 157, colonna 11 (colonna 12 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello
+indicato nel rigo RN47, colonna 45, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘10’ (depuratori acqua e riduzione consumo di plastica), indicare il credito d’imposta residuo
+che è riportato nel rigo 157, colonna 13 (colonna 14 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello
+indicato nel rigo RN47, colonna 46, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘11’ (social bonus), indicare il credito d’imposta residuo che è riportato nel rigo 157, colonna 15
+(colonna 16 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 48, del
+Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘12’ (attività fisica adattata), indicare il credito d’imposta residuo che è riportato nel rigo 157,
+colonna 17 (colonna 18 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, co-
+lonna 51, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘13’ (installazione di sistemi di accumulo di energia da fonti rinnovabili), indicare il credito
+d’imposta residuo che è riportato nel rigo 157, colonna 19 (colonna 20 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod.
+730/2025, o quello indicato nel rigo RN47, colonna 52, del Mod. REDDITI PF 2025.
+
+
+                                                                     114
+

@@ -1,0 +1,66 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Se la deduzione spetta per l’acquisto o la costruzione di più immobili è necessario compilare un rigo per ciascun immobile utilizzando ul-
+teriori moduli, secondo le istruzioni fornite nella parte II, paragrafo “Modelli aggiuntivi”. L’ammontare complessivo delle spese indicate non
+può comunque essere superiore a 300.000 euro.
+Rigo E33 - Somme restituite al soggetto erogatore in periodi d’imposta diversi da quello in cui sono state assoggettate a tassazione
+A partire dall’anno d’imposta in corso al 31 dicembre 2013, l’ammontare delle somme restituite al soggetto erogatore in un periodo d’im-
+posta diverso da quello in cui sono state assoggettate a tassazione, anche separata, possono essere portate in deduzione dal reddito
+complessivo nell’anno di restituzione o, se in tutto o in parte non dedotto nel periodo d’imposta di restituzione, nei periodi d’imposta suc-
+cessivi; in alternativa, è possibile chiedere il rimborso dell’imposta corrispondente all’importo non dedotto secondo modalità definite con
+decreto del Ministro dell’economia e delle finanze. Può trattarsi, oltre che dei redditi di lavoro dipendente anche di compensi di lavoro au-
+tonomo professionale, di redditi diversi (lavoro autonomo occasionale o altro).
+
+          Non costituiscono oneri deducibili le somme restituite al netto della ritenuta subita al momento dell’erogazione. Non
+          è possibile chiedere il rimborso dell’imposta corrispondente all’importo non dedotto delle somme restituite al netto
+          della ritenuta subita.
+Colonna 1 (Somme restituite nell’anno): indicare l’ammontare residuo indicato al punto 440 della Certificazione Unica o, nel caso in
+cui non si è chiesto al sostituto di effettuare la deduzione, l’importo delle somme restituite nel 2025 al soggetto erogatore. Non vanno in-
+dicate le somme restituite al netto della ritenuta subita.
+Colonna 2 (Residuo precedente dichiarazione): questa colonna va compilata se il sostituto non ha operato la deduzione degli importi
+non dedotti nel 2024. In tal caso indicare l’ammontare riportato nel rigo 149 del prospetto di liquidazione Mod. 730-3/2025 (colonna 1 per
+il dichiarante, colonna 2 per il coniuge) oppure nel rigo RN47, colonna 36, del modello REDDITI Persone fisiche 2025.
+Rigo E36 - Erogazioni liberali in denaro o in natura in favore delle organizzazioni non lucrative di utilità sociale (ONLUS), delle
+organizzazioni di volontariato, delle associazioni di promozione sociale e degli enti del terzo settore (ETS)
+A partire dall’anno d’imposta 2018 le liberalità in denaro o in natura erogate a favore delle organizzazioni non lucrative di utilità sociale
+(ONLUS), delle organizzazioni di volontariato e delle associazioni di promozione sociale sono deducibili dal reddito complessivo netto del
+soggetto erogatore nel limite del 10 per cento del reddito complessivo dichiarato.
+Dal 2022 la stessa agevolazione è prevista anche per le erogazioni in denaro o in natura erogate a favore degli enti del terzo settore
+(ETS) iscritti nel Registro unico del terzo settore (RUNTS).
+È possibile fruire della deduzione a condizione che le liberalità ricevute siano utilizzate dagli ETS per lo svolgimento dell’attività statutaria
+volta al perseguimento di finalità civiche, solidaristiche e di utilità sociale.
+Qualora la deduzione sia di ammontare superiore al reddito complessivo dichiarato l’eccedenza può essere computata in aumento dell’im-
+porto deducibile dal reddito complessivo dei periodi d’imposta successivi, ma non oltre il quarto, fino a concorrenza del suo ammontare.
+Con decreto del Ministro del lavoro e delle politiche sociali 28 novembre 2019, pubblicato nella Gazzetta Ufficiale n. 24 del 30 gennaio
+2020, sono state individuate le tipologie di beni che danno diritto alla detrazione dall’imposta o alla deduzione dalla base imponibile
+ai fini delle imposte sui redditi e sono stabiliti i criteri e le modalità di valorizzazione dei beni che possono formare oggetto delle ero-
+gazioni liberali in natura.
+Colonna 1 (Importo): riportare l’importo delle erogazioni liberali effettuate nel corso del 2025.
+Colonna 2 (Residuo 2024): indicare l’importo riportato nel rigo 153, colonna 4 (8 per il coniuge), del prospetto di liquidazione (Mod. 730-
+3) del Mod. 730/2025 o quello indicato nel rigo RN47, colonna 38, del Mod. REDDITI PF 2025.
+Colonna 3 (Residuo 2023): indicare l’importo riportato nel rigo 153, colonna 3 (7 per il coniuge), del prospetto di liquidazione (Mod. 730-
+3) del Mod. 730/2025 o quello indicato nel rigo RN47, colonna 37, del Mod. REDDITI PF 2025.
+Colonna 4 (Residuo 2022): indicare l’importo riportato nel rigo 153, colonna 2 (6 per il coniuge), del prospetto di liquidazione (Mod. 730-
+3) del Mod. 730/2025 o quello indicato nel rigo RN47, colonna 43, del Mod. REDDITI PF 2025.
+Colonna 5 (Residuo 2021): indicare l’importo riportato nel rigo 153, colonna 1 (5 per il coniuge), del prospetto di liquidazione (Mod. 730-
+3) del Mod. 730/2025 o quello indicato nel rigo RN47, colonna 47, del Mod. REDDITI PF 2025
+
+          Il contribuente che fruisce della deduzione in argomento, non può fruire, sia per le medesime erogazioni che per ero-
+          gazioni analoghe effettuate anche a diversi beneficiari, sempreché ricompresi nell’ambito di applicazione dell’articolo
+          83, comma 2, del codice del Terzo Settore, delle agevolazioni previste per i codici 61, 71 e 76 da indicare nei righi da
+          E8 a E10 e quelle previste per il rigo E26, cod. 7.
+
+SEZIONE III A - Spese per gli interventi di recupero del patrimonio edilizio, per misure antisismiche
+                anche quelle per cui è possibile fruire del superbonus, spese per cui è possibile fruire
+                del bonus facciate e del bonus verde
+In questa sezione vanno indicate le spese sostenute nell’anno 2025 o negli anni precedenti per gli interventi di recupero del patrimonio
+edilizio e in particolare:
+ per la ristrutturazione di immobili;
+ le spese sostenute per gli interventi relativi all’adozione di misure antisismiche e all’esecuzione di opere per la messa in sicurezza sta-
+  tica. È possibile indicare anche le spese sostenute dal 1° luglio 2020 per l’installazione di sistemi monitoraggio strutturale continuo a
+  fini antisismici se l’installazione avviene congiuntamente con l’effettuazione di interventi antisismici per cui è possibile fruire della de-
+  trazione del Superbonus;
+
+
+                                                                       76
+

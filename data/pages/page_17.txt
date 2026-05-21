@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+III - GUIDA ALLA COMPILAZIONE DELLA DICHIARAZIONE
+1. Informazioni relative al contribuente
+La casella “Dichiarante” deve essere barrata dal contribuente che presenta la propria dichiarazione dei redditi.
+Se viene presentata la dichiarazione congiunta, il contribuente che intende far eseguire le operazioni di conguaglio al proprio datore di
+lavoro o ente pensionistico deve barrare entrambe le caselle “Dichiarante” e “Dichiarazione congiunta”, mentre il coniuge deve barrare
+solo la casella “Coniuge dichiarante”.
+Il contribuente che presenta la dichiarazione per conto di persone incapaci (compreso il minore) deve barrare la casella “Rappresentante
+o tutore o erede” e indicare il proprio codice fiscale nella casella “Codice fiscale del rappresentante o tutore o erede”. In tal caso, la
+casella “Dichiarante” non deve essere barrata.
+L’erede che presenta la dichiarazione per conto del contribuente deceduto barra la casella “Rappresentante o tutore o erede” e indica
+il proprio codice fiscale nella casella “Codice fiscale del rappresentante o tutore o erede”. In tal caso, non occorre barrare la casella
+“Dichiarante”. Nel campo “Data carica erede” l’erede indica la data del decesso del soggetto per cui presenta la dichiarazione.
+Nella casella “Codice fiscale” deve essere indicato il codice fiscale del contribuente. Il codice fiscale deve corrispondere a quello indi-
+cato nella tessera sanitaria o, nel caso in cui non sia stata ancora emessa, a quello risultante dall’apposito tesserino rilasciato dall’Am-
+ministrazione finanziaria.
+La casella “Soggetto fiscalmente a carico di altri” deve essere compilata con il codice ‘1’ dal contribuente con reddito complessivo
+uguale o inferiore a 2.840,51 euro al lordo degli oneri deducibili, con il codice ‘2’ dai figli di età non superiore a 24 anni con reddito com-
+plessivo uguale o inferiore a 4.000 euro al lordo degli oneri deducibili (vedi il successivo capitolo “Familiari a carico”); per tali soggetti, il
+requisito dell’età è rispettato purché sussista anche per una sola parte dell’anno, in considerazione del principio di unitarietà del periodo
+d’imposta. La casella va compilata dal figlio con meno di 21 anni anche se il genitore o i genitori di cui è a carico non fruiscono delle de-
+trazioni per figli a carico.
+La casella “730 integrativo” deve essere compilata dal contribuente che presenta una dichiarazione integrativa (vedi, nella parte II, il
+capitolo “Rettifica del modello 730”) indicando:
+ il codice ‘1’ se l’integrazione o la rettifica comportano un maggior credito o un minor debito rispetto alla dichiarazione originaria o un’im-
+   posta pari a quella determinata con il Mod. 730 originario;
+ il codice ‘2’ se l’integrazione o la rettifica riguardano esclusivamente le informazioni da indicare nel riquadro “Dati del sostituto d’imposta
+   che effettuerà il conguaglio”;
+ il codice ‘3’ se l’integrazione o la rettifica riguardano sia le informazioni da indicare nel riquadro “Dati del sostituto d’imposta che effet-
+   tuerà il conguaglio” sia i dati relativi alla determinazione dell’imposta dovuta se dagli stessi scaturiscono un maggior importo a credito,
+   un minor debito o un’imposta pari a quella determinata con il Mod. 730 originario.
+Nel caso di 730 presentato dai lavoratori dipendenti privi di un sostituto d’imposta che possa effettuare il conguaglio o nel caso di 730
+presentato per conto del contribuente deceduto (vedi nella Parte I il paragrafo “Chi può presentare il Mod. 730”) o nel caso di contribuente
+che non vuole avvalersi dell’intermediazione del sostituto d’imposta, va indicata la lettera “A” nella casella “730 senza sostituto”.
+Il contribuente può evidenziare particolari condizioni che riguardano la dichiarazione dei redditi, indicando un apposito codice nella casella
+“Situazioni particolari”. Tale esigenza può emergere con riferimento a fattispecie che si sono definite successivamente alla pubblicazione
+del presente modello di dichiarazione, ad esempio a seguito di chiarimenti forniti dall’Agenzia delle Entrate in relazione a quesiti posti dagli
+utenti e riferiti a specifiche problematiche. Pertanto, questa casella può essere compilata solo se l’Agenzia delle Entrate comunica (ad
+esempio con circolare, risoluzione o comunicato stampa) uno specifico codice da utilizzare per indicare la situazione particolare.
+Dati del contribuente
+Vanno riportati negli appositi spazi il cognome e il nome, il sesso, la data di nascita, il comune di nascita e la sigla della relativa provincia.
+Chi è nato all’estero deve indicare, in luogo del Comune, lo Stato di nascita senza compilare lo spazio relativo alla provincia.
+In caso di dichiarazione presentata per conto di persona incapace, compreso il minore, si rimanda al successivo paragrafo “Dichiarazione
+presentata da soggetto diverso dal contribuente”.
+Se qualcuno dei dati anagrafici indicati nella tessera sanitaria o nel tesserino è errato, il contribuente deve recarsi presso un qualsiasi uf-
+ficio dell’Agenzia delle Entrate per ottenerne la variazione. Fino a quando la variazione non è stata effettuata il contribuente deve utilizzare
+il codice fiscale che gli è stato attribuito, anche se sbagliato.
+Residenza anagrafica
+La residenza anagrafica deve essere indicata solo se il contribuente ha variato la propria residenza nel periodo dal 1° gennaio 2025 alla
+data in cui presenta la dichiarazione.
+Si ricorda che la residenza si considera cambiata anche nel caso di variazione dell’indirizzo nell’ambito dello stesso Comune.
+Se la residenza è stata variata occorre indicare:
+ i dati della nuova residenza alla data di consegna del Mod. 730, avendo cura di riportare negli appositi spazi i dati relativi a: Comune,
+   sigla della provincia, CAP, tipologia (via, viale, piazza, largo ecc.), indirizzo, numero civico, frazione, se presente;
+ il giorno, il mese e l’anno in cui è intervenuta la variazione.
+La residenza anagrafica deve essere indicata anche dai contribuenti che presentano per la prima volta la dichiarazione dei redditi, i quali
+devono barrare la casella “Dichiarazione presentata per la prima volta”.
+L’indicazione del numero di telefono, di cellulare e dell’indirizzo di posta elettronica consente di ricevere dall’Agenzia delle Entrate in-
+formazioni ed aggiornamenti su scadenze, novità, adempimenti e servizi offerti.
+Domicilio fiscale per l’attribuzione dell’addizionale regionale e dell’addizionale comunale
+Il domicilio fiscale coincide generalmente con la residenza anagrafica. In casi particolari l’amministrazione finanziaria può consentire al
+contribuente, che ne faccia motivata istanza, che il suo domicilio fiscale sia stabilito in un comune diverso da quello di residenza.
+Il domicilio fiscale consente di individuare la Regione e il Comune per i quali è dovuta rispettivamente l’addizionale regionale e comunale.
+
+
+                                                                       17
+

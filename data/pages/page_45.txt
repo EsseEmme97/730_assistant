@@ -1,0 +1,71 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+La sezione “Trattamento integrativo, somma che non concorre alla formazione del reddito complessivo e ulteriore detrazione” deve essere com-
+pilata nel caso di attribuzione sia della predetta somma che non concorre alla formazione del reddito complessivo sia dell’ulteriore detrazione.
+Si precisa che ai fini della determinazione del limite del reddito complessivo, rileva anche la quota esente dei redditi agevolati percepiti dai
+docenti e ricercatori e i cd. “impatriati”, nonché dei redditi dei fabbricati assoggettati a cedolare secca e delle mance assoggettate ad im-
+posta sostitutiva. Infine, si precisa altresì che il medesimo reddito complessivo è assunto al netto del reddito dell'unità immobiliare adibita
+ad abitazione principale e di quello delle relative pertinenze.
+
+        Per ulteriori chiarimenti si rimanda alla Circolare n. 4/E del 16 maggio 2025.
+
+
+Rigo C14 - Riduzione pressione fiscale (trattamento integrativo, somma che non concorre alla formazione del reddito complessivo
+e ulteriore detrazione)
+Colonna 1: (Codice)
+Riportare il codice indicato nel punto 390 della Certificazione Unica 2026.
+Nella Certificazione Unica è riportato:
+ il codice 1 se il datore di lavoro ha riconosciuto il trattamento integrativo e lo ha erogato tutto o in parte. In questo caso nella colonna
+   2 del rigo C14 va riportato l’importo del trattamento integrativo erogato dal sostituto d’imposta (punto 391 della Certificazione Unica 2026);
+ il codice 2 se il datore di lavoro non ha riconosciuto il trattamento integrativo ovvero pur avendolo riconosciuto, non ha provveduto
+   ad erogarlo neanche in parte. In questo caso non va compilata la colonna 2 del rigo C14.
+Colonna 2 (Trattamento erogato)
+Riportare l’importo del trattamento integrativo erogato dal sostituto d’imposta, indicato nel punto 391 della Certificazione Unica 2026.
+In nessun caso, invece, deve essere riportato nel modello 730 l’importo del trattamento integrativo riconosciuto ma non erogato, indicato
+nel punto 392 della Certificazione Unica.
+Colonna 3 (Esenzione ricercatori e docenti)
+Riportare l’importo indicato nel punto 463 della Certificazione Unica se nel punto 462 è indicato il codice ‘2’ o ‘15’. Se si fruisce in dichia-
+razione dell’agevolazione prevista per i docenti e ricercatori, riportare l’ammontare indicato nelle annotazioni alla Certificazione Unica
+con il codice BC o CV per docenti e ricercatori. Se nelle annotazioni alla Certificazione Unica non sono presenti tali informazioni riportare
+la quota di reddito da lavoro dipendente che non è stata indicata nei righi da C1 a C3.
+Colonna 4 (Esenzione Impatriati)
+Riportare l’importo indicato nel punto 463 della Certificazione Unica se nel punto 462 è indicato il codice 4, 6, 8, 9, 13, 14, 16 o 17. Se si
+fruisce in dichiarazione dell’agevolazione prevista per gli impatriati, riportare l’ammontare indicato nelle annotazioni alla Certificazione
+Unica con il codice BD o CQ o CR o CS o CT o CU o GA o GB. Se nelle annotazioni alla Certificazione Unica non sono presenti tali in-
+formazioni riportare la quota di reddito da lavoro dipendente che non è stata indicata nei righi da C1 a C3.
+ Colonna 5 (Tipologia): riportare il codice indicato nel punto 718 della Certificazione Unica 2026.
+Nella Certificazione Unica è riportato:
+ il codice 1 se è presente almeno un reddito di cui all’articolo 49 del Tuir, con esclusione di quelli indicati nel comma 2, lettera a), del me-
+   desimo articolo;
+ il codice 2 se non è presente almeno un reddito di cui all’articolo 49 del Tuir, con esclusione di quelli indicati nel comma 2, lettera a), del
+   medesimo articolo. In questo caso non vanno compilate le colonne 6,7,8, 9 e 10 del rigo C14.
+Colonna 6 (Redditi di lavoro dipendente)
+Riportare l’importo indicato nel punto 719 della Certificazione Unica 2026 ove è riportato il reddito di cui all’articolo 49 del Tuir, con esclu-
+sione di quelli indicati nel comma 2, lettera a), del medesimo articolo.
+Colonna 7 (Redditi Lavoro Sportivo Dilettantistico di cui all’articolo 49 del Tuir)
+Riportare l’importo indicato nel punto 720 della Certificazione Unica 2026 ove è riportato il reddito di lavoro dipendente di cui all’articolo
+49 del Tuir percepiti dai lavoratori sportivi operanti nel settore del dilettantismo.
+Colonna 8 (Giorni di lavoro dipendente)
+Riportare il numero di giorni di lavoro dipendente indicati nel punto 721 per i quali il percipiente ha diritto alla detrazione di cui all’articolo
+13, comma 1 del Tuir.
+
+          La compilazione delle colonne 5, 6, 7 e 8 è necessaria per la determinazione della somma erogata ai sensi del comma
+          4 della legge di bilancio 2025 o dell’ulteriore detrazione di cui al comma 6 della legge di bilancio 2025.
+
+Colonna 9: (Codice)
+Riportare il codice indicato nel punto 724 della Certificazione Unica 2026.
+Nella Certificazione Unica è riportato:
+ il codice 1 se il datore di lavoro ha riconosciuto la somma che non concorre alla formazione del reddito complessivo e l’ha erogata tutta
+  o in parte. In questo caso nella colonna 10 del rigo C14 va riportato l’importo della somma erogata dal sostituto d’imposta (punto 725
+  della Certificazione Unica 2026);
+ il codice 2 se il datore di lavoro non ha riconosciuto la somma che non concorre alla formazione del reddito complessivo ovvero pur
+  avendola riconosciuta, non ha provveduto ad erogarla neanche in parte. In questo caso non va compilata la colonna 10 del rigo C14.
+Colonna 10 (Somma che non concorre al reddito)
+Riportare l’importo della somma che non concorre al reddito erogata dal sostituto d’imposta, indicato nel punto 725 della Certificazione
+Unica 2026.
+In nessun caso, invece, deve essere riportato nel modello 730 l’importo della somma che non concorre alla formazione del reddito com-
+plessivo riconosciuto ma non erogato, indicato nel punto 726 della Certificazione Unica.
+
+
+                                                                       45
+

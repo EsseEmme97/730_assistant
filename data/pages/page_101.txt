@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 2 (Seconda o unica rata di acconto Irpef 2025)
+Se nell’anno 2025 è stato presentato il modello 730/2025 riportare l’importo indicato nel punto 122 (322 per il coniuge) della Certificazione
+Unica 2026 (acconto trattenuto con il modello 730/2025).
+Se il rimborso risultante dal modello 730/2025 con sostituto è stato erogato dall’Agenzia delle entrate o se nell’anno 2025 è stato presen-
+tato un modello 730/2025 senza sostituto o è stato presentato un modello REDDITI PF 2025, riportare l’importo indicato nel modello di
+pagamento F24 con il codice tributo 4034 e l’anno 2025 (versamento di acconto eseguito autonomamente).
+Colonna 3 (Acconto addizionale comunale 2025)
+Se nell’anno 2025 è stato presentato il modello 730/2025 riportare l’importo indicato nel punto 124 (324 per il coniuge) della Certificazione
+Unica 2026 (acconto trattenuto con il modello 730/2025).
+Se nell’anno 2025 il versamento di acconto è stato eseguito autonomamente, ad esempio perché è stato presentato il modello REDDITI
+PF 2025, riportare l’importo indicato nel modello di pagamento F24 con il codice tributo 3843 e l’anno 2025.
+Casi particolari
+ Se nell’anno 2025 è stato presentato un modello 730/2025 senza sostituto riportare l’importo indicato nel rigo 142 del modello 730-3/2025
+  aumentato dell’importo eventualmente versato con il modello F24 con il codice tributo 3843 e l’anno 2025.
+  Se risulta compilato il rigo 117 del prospetto di liquidazione modello 730-3/2025, l’eventuale versamento effettuato con il Mod. F24 va
+  imputato tra i due coniugi in misura proporzionale agli importi indicati nei righi 97 e 117 del prospetto di liquidazione modello 730-3/2025.
+  Se risulta compilato anche il rigo 243 (domicilio diverso tra dichiarante e coniuge) del prospetto di liquidazione modello 730-3/2025,
+  ciascun coniuge dovrà indicare l’importo effettivamente versato con il modello F24 per il proprio comune di residenza.
+ Se il rimborso risultante dal modello 730/2025 con sostituto è stato erogato dall’Agenzia delle entrate riportare l’importo indicato nel
+  rigo 97 (117 per il coniuge) del prospetto di liquidazione modello 730-3/2025.
+Colonna 5 (Prima rata di acconto cedolare secca 2025)
+Se nell’anno 2025 è stato presentato il modello 730/2025 riportare l’importo indicato nel punto 126 (326 per il coniuge) della Certificazione
+Unica 2026 (acconto trattenuto con il modello 730/2025).
+Se nell’anno 2025 il versamento di acconto è stato eseguito autonomamente, ad esempio perché è stato presentato il modello REDDITI
+PF 2025, riportare l’importo indicato nel modello di pagamento F24 con il codice tributo 1840 e l’anno 2025.
+Casi particolari
+ Se nell’anno 2025 è stato presentato un modello 730/2025 senza sostituto riportare l’importo indicato nel rigo 143 del modello 730-
+  3/2025 aumentato dell’importo eventualmente versato con il modello F24 con il codice tributo 1840 e l’anno 2025.
+   Se risulta compilato il rigo 120 del prospetto di liquidazione modello 730-3/2025, l’eventuale versamento effettuato con il Mod. F24 va
+   imputato tra i due coniugi in misura proporzionale agli importi indicati nei righi 100 e 120 del prospetto di liquidazione modello 730-3/2025.
+ Se il rimborso risultante dal modello 730/2025 con sostituto è stato erogato dall’Agenzia delle entrate riportare l’importo indicato nel
+  rigo 100 (120 per il coniuge) del prospetto di liquidazione modello 730-3/2025.
+Colonna 6 (Seconda o unica rata di acconto cedolare secca 2025)
+Se nell’anno 2025 è stato presentato il modello 730/2025 riportare l’importo indicato nel punto 127 (327 per il coniuge) della Certificazione
+Unica 2026 (acconto trattenuto con il modello 730/2025).
+Se il rimborso risultante dal modello 730/2025 con sostituto è stato erogato dall’Agenzia delle entrate o se nell’anno 2025 è stato presen-
+tato un modello 730/2025 senza sostituto o è stato presentato un modello REDDITI PF 2025, riportare l’importo indicato nel modello di
+pagamento F24 con il codice tributo 1841 e l’anno 2025.
+Devono essere indicati anche gli acconti dell’Irpef e della cedolare secca che non sono stati versati per effetto delle disposizioni emanate
+a seguito di eventi eccezionali. Al riguardo, vedere in Appendice la voce “Eventi eccezionali”. L’importo di questi acconti sarà versato dal
+contribuente con le modalità e i termini che saranno previsti dall’apposito decreto per la ripresa della riscossione delle somme sospese.
+
+SEZIONE II - Altre ritenute subite
+Rigo F2: indicare le altre ritenute subite.
+Colonna 1: indicare il codice che identifica il tipo di ritenuta subita:
+ il codice 1 per quelle relative ai trattamenti assistenziali erogati dall’Inail;
+ il codice 2 per quelle relative ai contributi erogati dal Ministero dell’Agricoltura, della sovranità alimentare e delle foreste (ex Ministero
+   delle politiche agricole alimentari, forestali e del turismo che ha assunto in materia le competenze dell’ex ASSI e di conseguenza quelle
+   dell’ex UNIRE) agli allevatori come incentivi all’allevamento e altro.
+Colonne 2, 3 e 4: indicare rispettivamente le ritenute Irpef a titolo d’acconto, le addizionali regionali e le addizionali comunali diverse da
+quelle indicate nei quadri C e D di questo modello 730/2026.
+Se gli importi da indicare nelle colonne 2, 3 e 4 sono relativi a più tipologie di ritenute occorre compilare più righi F2 riportando in ognuno
+di essi il codice specifico per ogni tipologia di ritenuta e l’importo delle relative ritenute.
+Colonna 5: indicare il totale dell’addizionale regionale trattenuta che risulta nei punti 12 e 13 della Certificazione Unica – Lavoro autono-
+mo rilasciata da chi ha erogato somme per prestazioni di natura non professionale da parte di cori, bande musicali e filodrammatiche che
+perseguono finalità dilettantistiche. La colonna deve essere compilata se è stato indicato il codice 7 o 11 nella colonna 3 del rigo D4.
+Colonna 6: indicare il totale dell’addizionale comunale trattenuta che risulta nei punti 15 e 16 della Certificazione Unica – Lavoro auto-
+nomo rilasciata da chi ha erogato somme per prestazioni di natura non professionale da parte di cori, bande musicali e filodrammatiche
+che perseguono finalità dilettantistiche. La colonna deve essere compilata se è stato indicato il codice 7 o 11 nella colonna 3 del rigo D4.
+Colonna 7: indicare le ritenute Irpef sui compensi percepiti dai lavoratori socialmente utili in regime agevolato. Queste informazioni si tro-
+vano nel punto 498 della Certificazione Unica. Si rimanda alle indicazioni fornite con riferimento alla colonna 1 dei righi da C1 a C3 per il
+codice 3.
+
+
+                                                                      101
+

@@ -1,0 +1,67 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+2) le plusvalenze realizzate mediante cessione a titolo oneroso di terreni suscettibili di utilizzazione edificatoria secondo gli strumenti urba-
+   nistici vigenti al momento della cessione. Al riguardo si precisa che per i terreni suscettibili di utilizzazione edificatoria si intendono quelli
+   qualificati come edificabili dal piano regolatore generale o, in mancanza, dagli altri strumenti urbanistici vigenti al momento della cessione
+   e che la plusvalenza si realizza anche se il terreno è stato acquisito per successione o donazione ovvero è stato acquistato a titolo one-
+   roso da più di cinque anni (per maggiori chiarimenti vedere in Appendice, voce “Calcolo delle plusvalenze da cessione di terreni”);
+3) le plusvalenze e le altre somme di cui all’art. 11, commi da 5 a 8, della legge 30 dicembre 1991, n. 413, percepite a titolo di indennità
+   di esproprio o ad altro titolo nel corso del procedimento espropriativo. Si ricorda che tale fattispecie interessa i soli contribuenti che
+   hanno percepito somme assoggettate alla ritenuta alla fonte a titolo d’imposta e intendono optare per la tassazione di tali plusvalenze
+   nei modi ordinari (tassazione separata o, per opzione, tassazione ordinaria), scomputando conseguentemente la predetta ritenuta
+   che, in tal caso, si considera a titolo di acconto (per approfondimenti consultare in Appendice la voce “Indennità di esproprio”);
+4) i redditi compresi nelle somme o nel valore normale dei beni attribuiti alla scadenza dei contratti e dei titoli di cui alle lett. a), b), f), g)
+   e g-bis) comma 1, dell’art. 44 del Tuir, quando non sono soggetti a ritenuta alla fonte a titolo di imposta o ad imposta sostitutiva, se il
+   periodo di durata del contratto o del titolo è superiore a cinque anni;
+5) le indennità per la perdita dell’avviamento spettanti al conduttore in caso di cessazione della locazione di immobili urbani adibiti ad
+   usi diversi da quello di abitazione e le indennità di avviamento delle farmacie spettanti al precedente titolare.
+Ciò premesso, indicare:
+ nella colonna 1 (Tipo), il codice corrispondente al tipo di reddito secondo l’elencazione sopra riportata;
+ nella colonna 2 (Anno), l’anno di insorgenza del diritto a percepirli;
+ nella colonna 3 (Reddito), l’ammontare del reddito, della indennità o della plusvalenza;
+ nella colonna 4 (Ritenute), l’importo delle ritenute subite nel 2025 (comprese quelle eventualmente sospese);
+ nella colonna 5 (Opzione tassazione ordinaria), barrare la casella in caso di opzione per la tassazione ordinaria.
+Rigo M3 - Rimborsi di oneri per i quali si è fruito della detrazione dall’imposta
+Nel rigo M3 indicare le somme conseguite a titolo di rimborso di imposte o di oneri per i quali si è fruito della detrazione in periodi di im-
+posta precedenti e che nell’anno 2025 sono state oggetto di sgravio, rimborso o comunque di restituzione (anche sotto forma di credito
+d’imposta) da parte degli uffici finanziari o di terzi. Vanno indicati anche i canoni di locazione non assoggettati a tassazione negli anni pre-
+cedenti che sono stati percepiti nel corso del 2025.
+Non vanno indicate in questa sezione le spese sanitarie deducibili o per le quali spetta la detrazione, rimborsate per effetto di contributi
+o premi di assicurazione versati dal contribuente o da altri e per i quali non spetta la detrazione d’imposta o che non sono deducibili dal
+suo reddito complessivo né dai redditi che concorrono a formarlo.
+Ciò premesso, nel rigo M3 indicare:
+ nella colonna 1 (Tipo):
+  – il codice 1 per somme conseguite a titolo di rimborso di oneri che hanno dato diritto ad una detrazione. Tra questi ad esempio:
+    a) i contributi erogati, non in conto capitale, a fronte di mutui ipotecari, corrisposti in un periodo d’imposta successivo a quello in cui
+        il contribuente ha usufruito della detrazione relativamente agli interessi passivi senza tener conto dei predetti contributi;
+    b) la quota di interessi passivi per i quali il contribuente ha fruito della detrazione in anni precedenti, a fronte di mutui contratti per in-
+        terventi di recupero edilizio o per la costruzione di unità immobiliari da adibire ad abitazione principale, riferito all’importo di mutuo
+        non utilizzato per la relativa spesa alla costruzione;
+    c) le spese sanitarie per le quali spetta la detrazione, rimborsate per effetto di contributi o premi di assicurazione versati dal contri-
+        buente o da altri e per i quali spetta la detrazione d’imposta o che sono deducibili dal suo reddito complessivo o dai redditi che
+        concorrono a formarlo;
+    d) i canoni di locazione non assoggettati a tassazione negli anni precedenti che sono stati percepiti nel corso del 2025;
+
+              Per ulteriori approfondimenti si rinvia alla voce di Appendice “Imposte ed oneri rimborsati - casi particolari”.
+
+
+  – il codice 2 per i contributi erogati per interventi relativi al recupero del patrimonio edilizio e risparmio energetico per i quali il contri-
+    buente ha usufruito della detrazione in anni precedenti a fronte delle spese direttamente sostenute.
+ nella colonna 2 (Anno), l’anno d’imposta in cui in cui si è fruito della detrazione o, nel caso di interventi relativi al recupero del patri-
+  monio edilizio e di risparmio energetico per i quali il contribuente ha usufruito della detrazione, l’anno in cui è stata sostenuta la spesa;
+ nella colonna 3 (Reddito), le somme conseguite a titolo di rimborso di oneri per i quali si è fruito della detrazione dall’imposta; si precisa
+  che va indicato l’importo dell’onere rimborsato e non l’ammontare della detrazione;
+ nella colonna 4 (Opzione tassazione ordinaria), barrare la casella in caso di opzione per la tassazione ordinaria.
+
+Rigo M4 - Rimborsi di oneri dedotti dal reddito complessivo
+Nel rigo M4 indicare:
+ nella colonna 1 (Reddito), le somme conseguite a titolo di rimborso di imposte o di oneri dedotti dal reddito complessivo;
+ nella colonna 2 (Opzione tassazione ordinaria), barrare la casella in caso di opzione per la tassazione ordinaria.
+Deve essere indicato in questo rigo, ad esempio, l’importo del CSSN, dedotto in anni precedenti e restituito nel 2025.
+Rigo M5 - Redditi percepiti in qualità di erede o legatario
+Nel rigo M5 vanno indicati i redditi che gli eredi o i legatari hanno percepito nel 2025 in caso di morte dell’avente diritto, ad esclusione dei
+redditi fondiari, di impresa e derivanti dall’esercizio di arti e professioni. I redditi di cui all’art. 17, comma 1, lett. a), b) e c) del Tuir, erogati
+
+
+                                                                          120
+

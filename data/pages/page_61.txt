@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+seguito a un mutamento della disabilità che comporta per la persona la necessità di acquistare un altro veicolo sul quale effettuare nuovi
+e diversi adattamenti.
+La detrazione può essere ripartita in quattro quote annuali di pari importo: in questo caso indicare nel rigo E4 l’intero importo della spesa
+sostenuta e, nell’apposita casella, il numero 1 per segnalare che si vuol fruire della prima rata.
+Se, invece, la spesa è stata sostenuta nel 2022, nel 2023 o nel 2024 e nella relativa dichiarazione si è scelto di ripartire la detrazione in
+quattro rate annuali di pari importo, indicare:
+ l’intero importo della spesa (identico a quello indicato nel Mod. 730 relativo agli anni 2022, 2023 o 2024);
+ il numero della rata che si utilizza per il 2025 (4, 3 o 2) nell’apposita casella.
+La detrazione spetta anche per le spese di riparazione che non rientrano nell’ordinaria manutenzione, con esclusione, quindi, dei costi di
+esercizio (come, ad esempio, il premio assicurativo, il carburante e il lubrificante). Queste spese devono essere sostenute entro quattro
+anni dall’acquisto e concorrono, insieme al costo di acquisto del veicolo, al raggiungimento del limite massimo consentito di euro 18.075,99.
+Se vengono compilati due righi E4, uno per l’acquisto dell’autoveicolo e l’altro per la manutenzione straordinaria la detrazione può essere
+ripartita in quattro quote annuali solo per l’acquisto e non per la manutenzione straordinaria.
+Altre informazioni sono riportate in Appendice alla voce “Spese sanitarie per persone con disabilità”.
+L’importo da indicare nel rigo E4 deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certifica-
+zione Unica con il codice onere 4.
+Rigo E5 - Spese per l’acquisto di cani guida: indicare la spesa sostenuta dai ciechi per l’acquisto del cane guida.
+La detrazione spetta per l’intero ammontare del costo sostenuto ma con riferimento all’acquisto di un solo cane e una sola volta in un pe-
+riodo di quattro anni, salvo i casi di perdita dell’animale.
+La detrazione può essere ripartita in quattro rate annuali di pari importo, indicando nell’apposita casella del rigo il numero corrispondente
+alla rata di cui si vuole fruire e l’intero importo della spesa sostenuta.
+L’importo da indicare nel rigo E5 deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certifica-
+zione Unica con il codice onere 5.
+Rigo E6 - Spese sanitarie rateizzate in precedenza: questo rigo è riservato ai contribuenti che negli anni 2022 e/o 2023 e/o 2024 hanno
+sostenuto spese sanitarie superiori a 15.493,71 euro ed hanno scelto la rateizzazione nelle precedenti dichiarazioni dei redditi. Se in più
+di una delle precedenti dichiarazioni è stata scelta la rateizzazione, è necessario compilare più righi E6 utilizzando distinti modelli.
+Nella colonna 1 indicare il numero della rata di cui si intende fruire. Il numero delle rate va da 2 a 4.
+Nella colonna 2 indicare l’importo delle spese di cui è stata chiesta la rateizzazione.
+In particolare se nelle precedenti dichiarazioni è stato utilizzato il Mod. 730:
+ per le spese sostenute nel 2024 l’importo da indicare nella colonna 2 è desumibile dal rigo 136 del prospetto 730-3/2025, mentre nella
+   casella delle rate va indicato il numero 2;
+ per le spese sostenute nel 2022 e/o nel 2023 l’importo da indicare nella colonna 2 è desumibile dal rigo E6 del quadro E del Mod.
+   730/2025.
+Se, invece, nelle precedenti dichiarazioni è stato utilizzato il modello REDDITI Persone Fisiche:
+ per le spese sostenute nel 2024 l’importo da indicare nella colonna 2 è desumibile dal rigo RN47, colonna 55, del Mod. REDDITI Per-
+   sone Fisiche 2025 mentre nella casella delle rate va indicato il numero 2;
+ per le spese sostenute nel 2022 e/o nel 2023 l’importo da indicare nella colonna 2 è pari all'importo indicato nel rigo RP6 del quadro
+   RP del Mod. REDDITI Persone Fisiche 2025 moltiplicato per quattro.
+L’importo da indicare nel rigo E6 deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certifica-
+zione Unica con il codice onere 6.
+Interessi passivi - Rigo E7 e codici 8, 9, 10, 11, 46, 47, 55 e 56 nei righi da E8 a E10
+In questi righi vanno indicati gli importi degli interessi passivi, degli oneri accessori e delle quote di rivalutazione pagati nel 2025 per i mu-
+tui, a prescindere dalla scadenza della rata.
+In caso di mutuo ipotecario sovvenzionato con contributi concessi dallo Stato o da enti pubblici, non erogati in conto capitale, gli interessi
+passivi danno diritto alla detrazione solo per l’importo effettivamente rimasto a carico del contribuente.
+Nel caso in cui il contributo venga erogato in un periodo d’imposta successivo a quello in cui il contribuente ha fruito della detrazione per
+l’intero importo degli interessi passivi, l’ammontare del contributo percepito deve essere assoggettato a tassazione separata a titolo di
+“onere rimborsato”.
+Non danno diritto alla detrazione gli interessi derivanti da:
+ mutui stipulati nel 1991 o nel 1992 per motivi diversi dall’acquisto della propria abitazione (ad esempio per la ristrutturazione);
+ mutui stipulati a partire dal 1993 per motivi diversi dall’acquisto dell’abitazione principale (ad esempio per l’acquisto di una residenza
+  secondaria). Sono esclusi da questa limitazione i mutui stipulati nel 1997 per ristrutturare gli immobili e i mutui ipotecari stipulati a partire
+  dal 1998 per la costruzione e la ristrutturazione edilizia dell’abitazione principale.
+Non danno comunque diritto alla detrazione gli interessi pagati a seguito di aperture di credito bancarie, di cessione di stipendio e, in
+generale, gli interessi derivanti da tipi di finanziamento diversi da quelli relativi a contratti di mutuo, anche se con garanzia ipotecaria su
+immobili.
+Se il mutuo eccede il costo sostenuto per l’acquisto dell’immobile, possono essere portati in detrazione gli interessi relativi alla parte
+del mutuo che copre questo costo, aumentato delle spese notarili e degli altri oneri accessori relativi all’acquisto. Per determinare la parte
+di interessi da detrarre può essere utilizzata la seguente formula:
+                                             costo di acquisizione dell’immobile x interessi pagati
+                                                            capitale dato in mutuo
+Se il mutuo è intestato a più persone, ogni cointestatario può fruire della detrazione unicamente per la propria quota di interessi.
+
+
+                                                                       61
+

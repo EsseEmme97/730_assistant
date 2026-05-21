@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Maggiorazione limiti di spesa per gli interventi di ricostruzione riguardanti i fabbricati danneggiati da eventi sismici
+I limiti delle spese ammesse alla fruizione degli incentivi fiscali eco bonus, sostenute entro il 31 dicembre 2025, sono aumentate del 50
+per cento per gli interventi di ricostruzione riguardanti i fabbricati danneggiati dal sisma del 24 agosto 2016 nelle regioni Abruzzo, Lazio,
+Marche e Umbria (i fabbricati devono essere ubicati nei comuni di cui agli elenchi allegati al decreto-legge 17 ottobre 2016, n. 189, con-
+vertito, con modificazioni, dalla legge 15 dicembre 2016, n. 229) e dagli eventi sismici nella regione Abruzzo nel mese di aprile 2009 (i
+fabbricati devono essere ubicati nei comuni di cui agli elenchi allegati al decreto-legge 28 aprile 2009, n. 39, convertito con modificazioni,
+dalla legge 24 giugno 2009, n. 77), nonché, a partire dal 1° gennaio 2021, dai fabbricati situati nei comuni interessati da tutti gli eventi
+sismici verificatisi dopo l’anno 2008 dove sia stato dichiarato lo stato di emergenza. In tal caso, gli incentivi sono alternativi al contributo
+per la ricostruzione e sono fruibili per tutte le spese necessarie al ripristino dei fabbricati danneggiati, comprese le case diverse dalla
+prima abitazione, con esclusione degli immobili destinati alle attività produttive.
+Dal 1° gennaio 2025, l’agevolazione Superbonus è prevista solo a favore dei condomini, delle persone fisiche che realizzano interventi
+su edifici composti da due a quattro unità, anche se posseduti da un unico proprietario. L’agevolazione spetta solo per gli interventi che,
+entro il 15 ottobre 2024, presentano i seguenti requisiti:
+ è stata presentata la prevista comunicazione di inizio lavori asseverata (CILA), se gli interventi sono diversi da quelli effettuati dai con-
+  domini;
+ è stata adottata la delibera dell’assemblea che ha approvato l’esecuzione dei lavori e presentata la prevista comunicazione di inizio la-
+  vori (CILA);
+ è stata presentata l’istanza per acquisire il titolo abilitativo, se gli interventi comportano la demolizione e la ricostruzione degli edifici.
+
+         Per altre informazioni sull’agevolazione, vedere in appendice le voci “Superbonus” e la tabella 12.
+
+
+Dal 2025 non sono più detraibili le spese per gli interventi di sostituzione (o di nuova installazione) degli impianti di climatizza-
+zione invernale con caldaie uniche alimentate a combustibili fossili. Tali interventi sono quelli che riguardano le caldaie a con-
+densazione e i generatori d’aria calda a condensazione, alimentati a combustibili fossili.
+Restano agevolabili, invece: gli interventi riguardanti i micro-cogeneratori, anche quando sono alimentati da combustibili fos-
+sili; i generatori a biomassa; le pompe di calore ad assorbimento a gas; i sistemi ibridi costituiti da una pompa di calore inte-
+grata con una caldaia a condensazione.
+Righi da E41 a E43: per ogni anno e per ogni unità immobiliare oggetto di interventi di recupero del patrimonio edilizio va compilato un
+rigo diverso. Anche per gli interventi di recupero del patrimonio edilizio effettuati sulle parti comuni di edifici residenziali va compilato un
+rigo a parte.
+Se i righi disponibili nel modello non sono sufficienti occorre seguire le istruzioni fornite nella parte II, paragrafo “Modelli aggiuntivi”.
+Colonna 1 (Anno): indicare l’anno in cui sono state sostenute le spese (dal 2016 al 2025) o, nel caso di acquisto di unità immobiliari
+facenti parte di fabbricati interamente ristrutturati, la data di fine lavori, se successiva alla data del rogito.
+Colonna 2 (Tipologia): compilare questa colonna solo nei seguenti casi: spese sostenute per interventi relativi all’adozione di misure an-
+tisismiche dal 2016 al 2025, spese di sistemazione a verde sostenute dal 2018 al 2024, spese per bonus facciate dal 2020 al 2022, spese
+per installazione di impianti fotovoltaici, spese per interventi di eliminazione delle barriere architettoniche, spese per la sostituzione del
+gruppo elettrogeno di emergenza e altri interventi riguardanti il Superbonus.
+Indicare uno dei seguenti codici:
+‘4’ spese sostenute dal 1° gennaio 2016 al 31 dicembre 2016 per interventi relativi all’adozione di misure antisismiche su edifici ricadenti
+     nelle zone sismiche ad alta pericolosità, riferite a costruzioni adibite ad abitazione principale o ad attività produttive (detrazione del 65%);
+‘5’ spese sostenute dal 2021 al 2024 per interventi relativi all’adozione di misure antisismiche su edifici ricadenti nelle zone sismiche
+     ad alta pericolosità (detrazione del 50%) e nella zona sismica 3. A partire dal 1° gennaio 2025, la detrazione del 50% spetta solo per
+     le spese sostenute dai titolari del diritto di proprietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad
+     abitazione principale avendo cura di compilare la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche
+     alla percentuale di detrazione del Superbonus, le spese sostenute dal 2021, sono indicate in un rigo separato avendo cura di com-
+     pilare la casella di colonna 7;
+‘6’ spese sostenute dal 2021 al 2024 per interventi relativi all’adozione di misure antisismiche su edifici ricadenti nelle zone sismiche
+     ad alta pericolosità e nella zona sismica 3, dalla cui adozione derivi una riduzione del rischio sismico che determini il passaggio ad
+     una classe di rischio inferiore (detrazione del 70%). A partire dal 1° gennaio 2025, spetta la detrazione del 50% per le spese so-
+     stenute dai titolari del diritto di proprietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione
+     principale avendo cura di compilare la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche alla per-
+     centuale di detrazione del Superbonus, le spese sostenute dal 2021, sono indicate in un rigo separato avendo cura di compilare la
+     casella di colonna 7;
+‘7’ spese sostenute dal 2021 al 2024 per interventi relativi all’adozione di misure antisismiche su edifici ricadenti nelle zone sismiche
+     ad alta pericolosità e nella zona sismica 3, dalla cui adozione derivi una riduzione del rischio sismico che determini il passaggio a
+     due classi di rischio inferiore (detrazione dell’80%). A partire dal 1° gennaio 2025, spetta la detrazione del 50% per le spese so-
+     stenute dai titolari del diritto di proprietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione
+     principale avendo cura di compilare la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche alla per-
+     centuale di detrazione del Superbonus le spese sostenute dal 2021, sono indicate in un rigo separato avendo cura di compilare la
+     casella di colonna 7;
+ ‘8’ spese sostenute dal 2021 al 2024 per interventi relativi all’adozione di misure antisismiche sulle parti comuni di edifici condo-
+     miniali ricadenti nelle zone sismiche ad alta pericolosità e nella zona sismica 3, dalla cui adozione derivi una riduzione del rischio si-
+
+
+                                                                        83
+

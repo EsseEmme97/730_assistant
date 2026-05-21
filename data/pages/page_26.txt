@@ -1,0 +1,70 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Chi presta l’assistenza fiscale calcolerà il reddito dei fabbricati tenendo conto esclusivamente degli immobili concessi in locazione (codici
+‘3’, ‘4’, ‘8’, ‘11’, ‘12’, ‘14’ e ‘16’ nella colonna 2 dei righi da B1 a B5).
+Sono previste le seguenti eccezioni:
+ per alcune categorie di immobili può essere prevista l’esenzione totale dall’Imu. In questo caso nella colonna 12 “Casi particolari Imu”
+   va indicato il codice 1. Dal 2016, per l’unità immobiliare concessa in comodato ai parenti in linea retta entro il primo grado, che la uti-
+   lizzano come abitazione principale, non deve essere indicato tale codice in quanto è prevista la riduzione al 50 per cento dell’IMU in-
+   vece dell’esenzione totale (legge n. 208 del 28 dicembre 2015, art. 1, comma 10);
+ se gli immobili ad uso abitativo (Categorie catastali da A1 ad A11, escluso A10) non locati e assoggettati all’Imu sono situati nello stesso
+   comune nel quale si trova l’immobile adibito ad abitazione principale (anche se fabbricato rurale) il relativo reddito concorre alla forma-
+   zione della base imponibile dell’Irpef e delle relative addizionali nella misura del 50 per cento. In questo caso nella colonna 12 “Casi
+   particolari Imu” va indicato il codice 3. Si ricorda che per abitazione principale si intende quella nella quale il proprietario (o titolare di
+   altro diritto reale), o i suoi familiari dimorano abitualmente (codice 1 nella colonna 2).
+Locazioni per finalità abitative e immobili classificati nella categoria catastale C/1 – Cedolare secca
+Per le abitazioni e gli immobili classificati nella categoria catastale C/1 (di superficie fino a 600 metri quadrati, escluse le pertinenze, e le
+relative pertinenze locate congiuntamente) concessi in locazione è possibile scegliere il regime di tassazione definito “cedolare secca”
+sugli affitti (art. 3 del decreto legislativo 14 marzo 2011, n. 23) che prevede l’applicazione di un’imposta che sostituisce, oltre che l’Irpef e
+le addizionali regionale e comunale, anche le imposte di registro e di bollo relative al contratto di locazione. L’opzione per la cedolare sec-
+ca può essere esercitata anche per le unità immobiliari abitative locate nei confronti delle cooperative edilizie per la locazione o enti senza
+scopo di lucro, purché sublocate a studenti universitari e date a disposizione dei comuni con rinuncia all’aggiornamento del canone di lo-
+cazione o assegnazione.
+L’opzione per l’applicazione della cedolare secca comporta che i canoni tassati con l’imposta sostitutiva sono esclusi dal reddito com-
+plessivo e, di conseguenza, non rilevano ai fini della progressività delle aliquote Irpef.
+L’opzione per tale regime spetta esclusivamente al locatore titolare del diritto di proprietà o di altro diritto reale di godimento sull’immobile,
+per contratti di locazione aventi ad oggetto immobili ad uso abitativo e relative pertinenze locati per finalità abitative.
+Il regime della cedolare secca è stato esteso ai contratti di locazione stipulati nell’anno 2019, aventi ad oggetto unità immobiliari classi-
+ficate nella categoria catastale C/1 e le relative pertinenze locate congiuntamente. Per fruire della cedolare secca le unità immobiliari
+devono avere una superfice fino a 600 metri quadri. Nel computo dei metri quadri non si tiene conto della superfice delle pertinenze.
+Per i contratti stipulati o prorogati nel 2019 e che rispettavano gli altri requisiti previsti dalla norma, l’opzione per la cedolare secca può
+essere effettuata anche negli anni successivi.
+Il locatore, per beneficiare del regime della cedolare secca, deve comunicare preventivamente al conduttore, tramite lettera raccoman-
+data, la scelta per il regime alternativo di tassazione e la conseguente rinuncia, per il corrispondente periodo di durata dell’opzione, ad
+esercitare la facoltà di chiedere l’aggiornamento del canone a qualsiasi titolo.
+La base imponibile della cedolare secca è costituita dal canone di locazione annuo stabilito dalle parti, al quale si applica un’aliquota
+del 21% per i contratti disciplinati dal codice civile o a canone libero.
+Dal 2014, per le sole locazioni di immobili adibiti ad uso abitativo e relative pertinenze, è prevista un’aliquota agevolata del 10% per i
+contratti di locazione a canone concordato (o concertato) sulla base di appositi accordi tra le organizzazioni della proprietà edilizia e degli
+inquilini (art. 2, comma 3, art. 5, comma 2 e art. 8 della legge n. 431 del 1998) relativi ad abitazioni site nei comuni con carenze di dispo-
+nibilità abitative individuati dall’articolo 1, comma 1, lettere a) e b) del decreto-legge 30 dicembre 1988, n. 551 (Bari, Bologna, Catania,
+Firenze, Genova, Milano, Napoli, Palermo, Roma, Torino e Venezia, nonché i comuni confinanti con gli stessi e gli altri comuni capoluogo
+di provincia) e negli altri comuni ad alta tensione abitativa individuati dal CIPE con apposite delibere (codice 8 o 12 nella colonna “Utilizzo”
+della sezione I del quadro B).
+Si ricorda che al fine di fruire dell’aliquota agevolata del 10% per i contratti di locazione a canone concordato “non assistiti” occorre ac-
+quisire l’attestazione rilasciata dalle organizzazioni firmatarie dell’accordo, con la quale viene confermata la rispondenza del contenuto
+economico e normativo del contratto di locazione all’Accordo Territoriale.
+L’aliquota agevolata si applica anche ai contratti di locazione a canone concordato stipulati nei comuni per i quali è stato deliberato, nei
+cinque anni precedenti la data di entrata in vigore della legge di conversione del decreto (28 maggio 2014), lo stato di emergenza a se-
+guito del verificarsi degli eventi calamitosi di cui all’art. 2, c. 1, lettera c), della legge 24 febbraio 1992, n. 225. Per il 2020 essa si applica
+solo ai contratti di locazione stipulati nei comuni di cui al periodo precedente con popolazione fino a 10.000 abitanti. L’agevolazione si ap-
+plica anche ai contratti di locazione stipulati nei comuni interessati dagli eventi sismici del 2016 (art. 1, c. 1, D.L. n. 189/2016) in cui sia
+stata individuata una zona rossa. In questi casi, deve essere compilata la casella di colonna 13 “Altri dati”.
+L’opzione per il regime della cedolare secca si esprime in sede di registrazione del contratto e produce effetti per l’intera durata del
+contratto, salva la possibilità di revoca. Se il contratto alla scadenza è prorogato, per continuare ad applicare il regime della cedolare sec-
+ca, occorre comunicare all’Agenzia delle entrate la relativa opzione.
+L’opzione viene espressa nella dichiarazione dei redditi solo per i contratti di locazione per i quali non sussiste l’obbligo di registrazione
+(contratti di durata non superiore a trenta giorni complessivi nell’anno), salvo che il contribuente provveda alla registrazione volontaria o
+in caso d’uso del contratto prima della presentazione della dichiarazione dei redditi. In tal caso l’opzione deve essere esercitata in sede
+di registrazione del contratto.
+In entrambi i casi – opzione in sede di registrazione e opzione in dichiarazione – nella sezione I del quadro B vanno indicati i dati del-
+l’immobile concesso in locazione e va inserito nella casella di colonna 11 “Cedolare secca” il relativo codice.
+Si ricorda, infine, che il reddito fondiario assoggettato alla cedolare secca viene aggiunto al reddito complessivo solo per determinare la
+condizione di familiare fiscalmente a carico, per calcolare le detrazioni per carichi di famiglia, le detrazioni per redditi di lavoro dipendente,
+di pensione ed altri redditi, le detrazioni per canoni di locazione e per stabilire la spettanza o la misura di agevolazioni collegate al reddito
+(ad esempio valore I.S.E.E. e assegni per il nucleo familiare).
+
+
+
+                                                                        26
+

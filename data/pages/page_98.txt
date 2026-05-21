@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     ma 2, lettera tt), del decreto legislativo 4 luglio 2014, n. 102. Con questo codice vanno indicate anche le spese sostenute per l’in-
+     stallazione di sonde geotermiche utilizzati per impianti geotermici;
+‘33’ Interventi sugli edifici unifamiliari o sulle unità immobiliari in edifici plurifamiliari per la sostituzione degli impianti di clima-
+      tizzazione invernale esistenti. Sono gli interventi sugli edifici unifamiliari o sulle unità immobiliari situate all’interno di edifici plu-
+      rifamiliari che siano funzionalmente indipendenti e dispongano di uno o più accessi autonomi dall’esterno per la sostituzione degli
+      impianti di climatizzazione invernale esistenti con impianti per il riscaldamento, il raffrescamento o la fornitura di acqua calda sa-
+      nitaria, a condensazione, con efficienza almeno pari alla classe A di prodotto prevista dal regolamento delegato (UE) n. 811/2013
+      della Commissione, del 18 febbraio 2013, a pompa di calore, ivi compresi gli impianti ibridi o geotermici, anche abbinati all’installa-
+      zione di impianti fotovoltaici connessi alla reti elettrica (v. art. 119, comma 5, decreto-legge 19 maggio 2020, n. 34) e relativi sistemi
+      di accumulo (di cui al comma 6 del citato art. 119), ovvero con impianti di microcogenerazione, a collettori solari o, esclusivamente
+      per le aree non metanizzate nei comuni non interessati dalle procedure europee di infrazione n. 2014/2147 del 10 luglio 2014 o n.
+      2015/2043 del 28 maggio 2015 per l’inottemperanza dell’Italia agli obblighi previsti dalla direttiva 2008/50/CE, con caldaie a biomas-
+      sa aventi prestazioni emissive con i valori previsti almeno per la classe 5 stelle individuata ai sensi del regolamento di cui al decreto
+      del Ministro dell’ambiente e della tutela del territorio e del mare 7 novembre 2017, n. 186, nonché, esclusivamente per i comuni mon-
+      tani non interessati dalle procedure europee di infrazione n. 2014/2147 del 10 luglio 2014 o n. 2015/2043 del 28 maggio 2015 per
+      l’inottemperanza dell’Italia agli obblighi previsti dalla direttiva 2008/50/CE, l’allaccio a sistemi di teleriscaldamento efficiente, definiti
+      ai sensi dell’articolo 2, comma 2, lettera tt), del decreto legislativo 4 luglio 2014, n. 102. Con questo codice vanno indicate anche
+      le spese sostenute per l’installazione di sonde geotermiche utilizzati per impianti geotermici.
+Colonna 2 (Anno): indicare l’anno in cui sono state sostenute le spese;
+Colonna 4 (Casi particolari) indicare il codice:
+‘1’ nel caso di spese sostenute per lavori iniziati tra il 2009 e il 2024 e ancora in corso nel 2025;
+‘2’ nel caso in cui le spese sostenute in anni precedenti al 2025 riguardino un immobile ereditato, acquistato o ricevuto in donazione nel 2025;
+‘3’ nel caso in cui siano presenti entrambe le ipotesi descritte dai codici ‘1’ e ‘2’ (lavori che proseguono in più anni ed immobile ereditato,
+    acquistato o ricevuto in donazione).
+Colonna 5 (Periodo 2008 - Rideterminazione rate): i contribuenti che dal 2016 al 2017 hanno acquistato, ricevuto in donazione o ere-
+ditato un immobile, oggetto di lavori nel corso del 2008, se hanno rideterminato il numero delle rate scelte da chi ha sostenuto la spesa,
+indicano in questa colonna il numero delle rate in cui è stata inizialmente ripartita la detrazione.
+Colonna 6 (Percentuale): la casella va compilata, per le spese sostenute dal 2021 se in colonna 1 sono indicati i codici degli interventi
+c.d. trainati individuati dai codici: da ‘2’ a ‘6’, e ‘7’(per gli interventi con data d’inizio di lavori antecedente al 6 ottobre 2020) e da ‘12’ a ‘14’
+e ‘16’ e sempreché tali interventi siano stati eseguiti congiuntamente a uno degli interventi c.d. trainanti, individuati dai codici ‘30’, ‘31’,
+‘32’ e ‘33’, in particolare indicare:
+‘1’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 110 per cento;
+‘2’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 65 per cento; se in colonna 2 (anno) è stato indicato
+    2023 sarà applicata la percentuale di detrazione del 90 per cento; se in colonna 2 (anno) è stato indicato 2024 sarà applicata la per-
+    centuale di detrazione del 70 per cento.
+Dal 2025, se in colonna 1 sono indicati i codici da 1 a 6, da 8 a 14 e 16, indicare:
+‘3’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 50 per cento, spettante ai titolari del diritto di proprie-
+    tà o di un diritto reale di godimento per gli interventi effettuati sull'unità immobiliare adibita ad abitazione principale.
+
+Se l’anno in cui sono state sostenute le spese è compreso tra 2023 e 2025 la casella ‘percentuale’ va compilata anche per gli interventi
+trainanti individuati dai codici ‘30’, ‘31’, ‘32’ e ‘33’.
+Colonna 7 (Numero rata): indicare il numero della rata che il contribuente utilizza nell’anno 2025.
+Ad esempio, indicare 3 per le spese sostenute nel 2023, 2 per le spese del 2024 e 1 per le spese del 2025;
+Per le spese sostenute nel periodo compreso tra il 1° gennaio e il 31 dicembre 2022, era possibile, su opzione del contribuente e a
+condizione che la spesa relativa al periodo d’imposta 2022 non fosse già stata indicata nella dichiarazione 2023, ripartire la spesa in
+10 quote annuali di pari importo. In tal caso indicare ‘3’ in questa colonna e ‘2022’ nella colonna ‘2’ relativa all’anno.
+Colonna 7A (Opzione 2023): Barrare la casella in caso di opzione per la ripartizione in dieci quote annuali di pari importo delle spese
+Superbonus sostenute dal 1° gennaio 2023 al 31 dicembre 2023.
+Tale facoltà poteva essere esercitata – su opzione irrevocabile del contribuente – tramite una dichiarazione dei redditi integrativa di quella
+presentata per il periodo d’imposta 2023, da presentare entro il termine stabilito per la presentazione della dichiarazione dei redditi rela-
+tiva al periodo d’imposta 2024.
+Se dalla dichiarazione integrativa emergeva una maggiore imposta dovuta, quest’ultima è versata, senza applicazione di sanzioni e in-
+teressi, entro il termine per il versamento del saldo delle imposte sui redditi relative al periodo d’imposta 2024;
+Colonna 8 (Importo spesa): indicare l’ammontare delle spese sostenute che, ad eccezione delle spese indicate con il codice “7” e “15”,
+dovranno essere indicate entro determinati limiti per il cui importo si rinvia alle tabelle presenti in Appendice. Se sullo stesso immobile so-
+no stati realizzati interventi:
+ sull’involucro degli edifici esistenti (codice “2”) e di installazione degli infissi (codice 12) l’ammontare della spesa indicato dovrà essere
+   tale che il totale della detrazione spettante non superi i 60.000 euro;
+ per la sostituzione di impianti di climatizzazione invernale (codice “4”) e per la sostituzione di impianti di climatizzazione invernale con
+   caldaie a condensazione almeno pari alla classe A (codice 13) l’ammontare della spesa indicato dovrà essere tale che il totale della
+   detrazione spettante non superi i 30.000 euro.
+Colonna 9 (Maggiorazione sisma): barrare la casella se in colonna 1 sono indicati i codici da 2, 3, 4, 5, 6, 7, 12, 13, 14, 16, 30, 31, 32
+e 33 e si possiedono le condizioni per fruire dell’aumento del limite di spesa del 50 per cento.
+
+
+
+                                                                          98
+

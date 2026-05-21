@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Nel caso di più importi per locazioni brevi certificati nella “Certificazione redditi – Locazioni brevi” ovvero nel caso di più certificazioni, è
+necessario sommare gli importi presenti nel punto “importo corrispettivo” della Certificazione Unica (punti 19, 119, 219, 319 e 419) per i
+quali la relativa casella “locatore non proprietario” (punti 21, 121, 221, 321 e 421) risulta barrata.
+Nella colonna 5 (spese) indicare le spese specificamente inerenti la produzione dei redditi contraddistinti dai codici 1, 2, 3, 10 e 14. Si
+ricorda che non sono deducibili le spese relative alla c.d. indennità di rinuncia.
+Se nella colonna 3 è stato indicato il codice 1 o 2 le spese sono costituite dal prezzo d’acquisto o dal costo di costruzione del bene ceduto,
+aumentato di ogni altro costo inerente. In particolare, per i terreni che costituiscono oggetto di lottizzazione o di opere volte a renderli edi-
+ficabili, se gli stessi sono stati acquistati oltre cinque anni prima dell’inizio delle operazioni, si assume come prezzo il valore normale del
+terreno al quinto anno anteriore. Per i terreni acquisiti a titolo gratuito e per i fabbricati costruiti su terreni acquisiti a titolo gratuito si tiene
+conto del valore normale del terreno alla data di inizio delle operazioni che danno luogo a plusvalenza. Se la percezione dei corrispettivi
+non avviene interamente nello stesso periodo d’imposta, le spese vanno calcolate proporzionalmente ai corrispettivi percepiti nel periodo
+d’imposta, anche se già sostenute, con ulteriore loro scomputo proporzionale in occasione della dichiarazione degli altri importi nei periodi
+d’imposta in cui ha luogo la relativa percezione.
+Se in colonna 3 è indicato il codice 14, nel caso in cui gli interventi agevolati ai sensi dell'articolo 119 del decreto-legge 19 maggio 2020,
+n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77, si siano conclusi da non più di cinque anni all'atto della cessione,
+non si tiene conto delle spese relative a tali interventi, qualora si sia fruito dell'incentivo nella misura del 110 per cento e siano state eser-
+citate le opzioni di cui all'articolo 121, comma 1, lettere a) e b), del citato decreto-legge n. 34 del 2020. Nel caso in cui gli interventi age-
+volati si siano conclusi da più di cinque anni all'atto della cessione, nella determinazione dei costi inerenti al bene si tiene conto del 50
+per cento di tali spese, qualora si sia fruito dell'incentivo nella misura del 110 per cento e siano state esercitate le opzioni di cui al periodo
+precedente. Per i medesimi immobili di cui alla lettera b-bis) del comma 1 dell'articolo 67, acquisiti o costruiti, alla data della cessione, da
+oltre cinque anni, il prezzo di acquisto o il costo di costruzione, determinato ai sensi dei periodi precedenti, è rivalutato in base alla varia-
+zione dell'indice dei prezzi al consumo per le famiglie di operai e impiegati.
+          Le spese e gli oneri da indicare nella colonna 5 non possono superare in ogni caso i relativi corrispettivi e, nell’ambito
+          di ciascun corrispettivo, quelli sostenuti per ognuna delle operazioni eseguite. Il contribuente è tenuto a compilare e a
+          conservare un apposito prospetto nel quale sono indicate, per ciascuno dei redditi contraddistinti dai codici 1, 2 e 3,
+          per ognuna delle operazioni eseguite, l’ammontare lordo dei corrispettivi, l’importo delle spese inerenti a ciascuna del-
+          le operazioni e il reddito conseguito. Questo prospetto, se richiesto, dovrà essere esibito o trasmesso all’ufficio del-
+          l’Agenzia delle Entrate competente. Relativamente ai redditi contraddistinti dai codici 1 e 2 dovrà essere conservata ed
+          eventualmente esibita anche la perizia giurata di stima.
+La colonna 5 non può essere compilata se nella colonna 3 è indicato il codice 10 ed è stata compilata la colonna 2.
+Nella colonna 6 (ritenute) indicare l’importo delle ritenute di acconto subìte.
+Se nella colonna 3 è stato indicato il codice 7 o 11, esporre il totale delle ritenute, mentre il totale dell’addizionale regionale trattenuta
+deve essere riportato nella colonna 5 del rigo F2 del quadro F.
+Se nella colonna 3 è stato indicato il codice 10, non bisogna indicare l’importo delle relative ritenute in quanto le stesse devono essere
+riportate nello specifico rigo F8 della Sezione VII del quadro F.
+Nella colonna 7 (codice CIN) riportare il Codice Identificativo Nazionale assegnato dal Ministero del Turismo solo se nella colonna 3 è
+indicato il codice 10.
+Rigo D5 - Redditi derivanti da attività occasionale (commerciale o di lavoro autonomo) o da obblighi di fare, non fare e permettere
+Nel presente rigo devono essere indicati i redditi derivanti da attività commerciali o da attività di lavoro autonomo non esercitate abitual-
+mente o dalla assunzione di obblighi di fare, non fare o permettere.
+Per i redditi da indicare nel rigo D5 sono previste delle detrazioni dall’imposta lorda che, se spettanti, verranno riconosciute da chi presta
+l’assistenza fiscale. Queste detrazioni, infatti, sono teoriche poiché la loro determinazione dipende dalla situazione reddituale del contri-
+buente (vedere la tabella 8 riportata dopo l’Appendice).
+Nella colonna (Altri dati) indicare il codice ‘5’ che identifica i redditi prodotti in euro dai residenti a Campione d’Italia se si hanno i requisiti
+per fruire di tale agevolazione e se in colonna 1 sono indicati i codici 1, 2 e 3.
+Nella colonna 1 (tipo di reddito) indicare il tipo di reddito contraddistinto dal codice:
+‘1’ per i redditi derivanti da attività commerciali non esercitate abitualmente. Questi redditi sono contraddistinti dal codice “V1” nel punto
+     1 “Causale” della Certificazione Unica 2026 – Lavoro Autonomo, qualora riguardino provvigioni corrisposte per prestazioni occasio-
+     nali, ad esempio ad un agente o rappresentate di commercio o ad un mediatore o procacciatore d’affari;
+‘2’ per i redditi derivanti da attività di lavoro autonomo non esercitate abitualmente. Questi redditi sono contraddistinti dalla lettera “M”
+     o “M2” od “O” nel punto 1 “Causale” della Certificazione Unica 2026 – Lavoro autonomo;
+          Non devono essere dichiarati i compensi percepiti dal coniuge, dai figli, affidati o affiliati, minori di età o permanente-
+          mente inabili al lavoro e dagli ascendenti, per prestazioni di lavoro autonomo non esercitate abitualmente rese nei con-
+          fronti dell’artista o professionista.
+‘3’ per i redditi derivanti dall’assunzione di obblighi di fare, non fare o permettere. Questi redditi sono contraddistinti dalla lettera “M1” od
+    “O1” nel punto 1 “Causale” della Certificazione Unica 2026 – Lavoro autonomo.
+Nella colonna 2 (redditi) indicare il reddito lordo percepito nel 2025.
+Nella colonna 3 (spese) riportare le spese inerenti la produzione dei redditi.
+          Le spese e gli oneri da indicare nella colonna 3 non possono superare in ogni caso i relativi corrispettivi e, nell’ambito
+          di ciascun corrispettivo, quelli sostenuti per ognuna delle operazioni eseguite. Il contribuente è tenuto a compilare e a
+          conservare un apposito prospetto nel quale è indicato, per ciascuno dei redditi per ognuna delle operazioni eseguite,
+          l’importo lordo dei corrispettivi, l’importo delle spese inerenti a ciascuna delle operazioni stesse e il reddito consegui-
+          to. Questo prospetto, se richiesto, dovrà essere esibito o trasmesso all’ufficio dell’Agenzia delle Entrate competente.
+Nella colonna 4 (ritenute) indicare l’importo delle ritenute d’acconto subìte.
+
+
+                                                                          54
+

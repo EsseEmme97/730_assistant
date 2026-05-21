@@ -1,0 +1,117 @@
+COD.                                    COD.                                    COD.                                     COD.                                   COD.
+COM.    COMUNE                  PROV.   COM.    COMUNE                  PROV.   COM.    COMUNE                   PROV.   COM.    COMUNE                 PROV.   COM.    COMUNE                         PROV.
+
+A681   BARUMINI                  SU     A817   BERZO INFERIORE           BS     A977   BONO                       SS     B124   BRAONE                   BS     B280   BURONZO                          VC
+A683   BARZAGO                   LC     A818   BESANA IN BRIANZA         MB     A978   BONORVA                    SS     B126   BREBBIA                  VA     B281   BUSACHI                          OR
+A684   BARZANA                   BG     A819   BESANO                    VA     A979   BONVICINO                  CN     B128   BREDA DI PIAVE           TV     B282   BUSALLA                          GE
+A686   BARZANO'                  LC     A820   BESATE                    MI     A981   BORBONA                    RI     B129   CASTELVERDE              CR     B284   BUSANO                           TO
+A687   BARZIO                    LC     A821   BESENELLO                 TN     A982   BORCA DI CADORE            BL     B131   BREGANO                  VA     B285   BUSCA                            CN
+A689   BASALUZZO                 AL     A823   BESENZONE                 PC     A983   BORDANO                    UD     B132   BREGANZE                 VI     B286   BUSCATE                          MI
+A690   BASCAPE'                  PV     A825   BESNATE                   VA     A984   BORDIGHERA                 IM     B134   BREGNANO                 CO     B287   BUSCEMI                          SR
+A691   BASCHI                    TR     A826   BESOZZO                   VA     A986   BORDOLANO                  CR     B137   BREMBATE                 BG     B288   BUSETO PALIZZOLO                 TP
+A692   BASCIANO                  TE     A827   BESSUDE                   SS     A987   BORE                       PR     B138   BREMBATE DI SOPRA        BG     B289   BUSNAGO                          MB
+A694   BASELGA DI PINE'          TN     A831   BETTOLA                   PC     A988   BORETTO                    RE     B141   BREMBIO                  LO     B292   BUSSERO                          MI
+A696   BASELICE                  BN     A832   BETTONA                   PG     A989   BORGARELLO                 PV     B142   BREME                    PV     B293   BUSSETO                          PR
+A697   BASIANO                   MI     A834   BEURA-CARDEZZA            VB     A990   BORGARO TORINESE           TO     B143   BRENDOLA                 VI     B294   BUSSI SUL TIRINO                 PE
+A698   BASICO'                   ME     A835   BEVAGNA                   PG     A991   BORGETTO                   PA     B144   BRENNA                   CO     B295   BUSSO                            CB
+A699   BASIGLIO                  MI     A836   BEVERINO                  SP     A992   BORGHETTO DI VARA          SP     B145   BRENNERO .BRENNER.       BZ     B296   BUSSOLENGO                       VR
+A700   BASILIANO                 UD     A837   BEVILACQUA                VR     A993   BORGHETTO D'ARROSCIA       IM     B149   BRENO                    BS     B297   BUSSOLENO                        TO
+A701   VASANELLO                 VT     A841   BIANCAVILLA               CT     A995   BORGHETTO LODIGIANO        LO     B150   BRENTA                   VA     B300   BUSTO ARSIZIO                    VA
+A702   BASSANO BRESCIANO         BS     A842   BIANCHI                   CS     A996   BORGO VELINO               RI     B152   BRENTINO BELLUNO         VR     B301   BUSTO GAROLFO                    MI
+A703   BASSANO DEL GRAPPA        VI     A843   BIANCO                    RC     A998   BORGHETTO DI BORBERA       AL     B153   BRENTONICO               TN     B302   BUTERA                           CL
+A704   BASSANO ROMANO            VT     A844   BIANDRATE                 NO     A999   BORGHETTO SANTO SPIRITO    SV     B154   BRENZONE SUL GARDA       VR     B303   BUTI                             PI
+A705   TRONZANO LAGO MAGGIORE    VA     A845   BIANDRONNO                VA     B001   BORGHI                     FC     B156   BRESCELLO                RE     B304   BUTTAPIETRA                      VR
+A706   BASSANO IN TEVERINA       VT     A846   BIANZANO                  BG     B002   BORGIA                     CZ     B157   BRESCIA                  BS     B305   BUTTIGLIERA ALTA                 TO
+A707   BASSIANO                  LT     A847   BIANZE'                   VC     B003   BORGIALLO                  TO     B158   BRESIMO                  TN     B306   BUTTIGLIERA D'ASTI               AT
+A708   BASSIGNANA                AL     A848   BIANZONE                  SO     B005   BORGIO VEREZZI             SV     B159   BRESSANA BOTTARONE       PV     B309   BUTTRIO                          UD
+A709   BASTIA MONDOVI'           CN     A849   BIASSONO                  MB     B006   BORGO VALSUGANA            TN     B160   BRESSANONE .BRIXEN.      BZ     B310   SAN PAOLO D'ARGON                BG
+A710   BASTIA UMBRA              PG     A850   BIBBIANO                  RE     B007   BORGO A MOZZANO            LU     B161   BRESSANVIDO              VI     B311   CABELLA LIGURE                   AL
+A712   BASTIDA PANCARANA         PV     A851   BIBBIENA                  AR     B008   BORGOROSE                  RI     B162   BRESSO                   MI     B312   CASTELLO CABIAGLIO               VA
+A713   BASTIGLIA                 MO     A852   BIBBONA                   LI     B009   BORGO D'ALE                VC     B166   BREZZO DI BEDERO         VA     B313   CABIATE                          CO
+A714   BATTAGLIA TERME           PD     A853   BIBIANA                   TO     B010   BORGO DI TERZO             BG     B167   BRIAGLIA                 CN     B314   CABRAS                           OR
+A716   BATTIFOLLO                CN     A854   BICCARI                   FG     B012   MOTTEGGIANA                MN     B169   BRIATICO                 VV     B315   CACCAMO                          PA
+A717   BATTIPAGLIA               SA     A855   BICINICCO                 UD     B014   SUARDI                     PV     B171   BRICHERASIO              TO     B317   POGGIO SANNITA                   IS
+A718   BATTUDA                   PV     A856   BIDONI'                   OR     B015   BORGOFRANCO D'IVREA        TO     B172   BRIENNO                  CO     B319   CACCURI                          KR
+A719   BAUCINA                   PA     A857   BLERA                     VT     B016   BORGOLAVEZZARO             NO     B173   BRIENZA                  PZ     B326   CADEGLIANO-VICONAGO              VA
+A720   BOVILLE ERNICA            FR     A859   BIELLA                    BI     B017   BORGO SAN GIOVANNI         LO     B175   BRIGA ALTA               CN     B328   CADELBOSCO DI SOPRA              RE
+A721   BAULADU                   OR     A861   BIENNO                    BS     B018   BORGOMALE                  CN     B176   BRIGA NOVARESE           NO     B332   CADEO                            PC
+A722   BAUNEI                    NU     A863   BIENO                     TN     B019   BORGOMANERO                NO     B178   BRIGNANO GERA D'ADDA     BG     B335   CADERZONE TERME                  TN
+A725   BAVENO                    VB     A864   BIENTINA                  PI     B020   BORGOMARO                  IM     B179   BRIGNANO-FRASCATA        AL     B345   CADONEGHE                        PD
+A728   BEDERO VALCUVIA           VA     A870   BINAGO                    CO     B021   BORGOMASINO                TO     B180   BRINDISI                 BR     B346   CADORAGO                         CO
+A729   BEDIZZOLE                 BS     A872   BINASCO                   MI     B024   BORGONE SUSA               TO     B181   BRINDISI MONTAGNA        PZ     B349   CAERANO DI SAN MARCO             TV
+A730   BEDOLLO                   TN     A874   BINETTO                   BA     B025   BORGONOVO VAL TIDONE       PC     B182   BRINZIO                  VA     B350   CAFASSE                          TO
+A731   BEDONIA                   PR     A876   BIOGLIO                   BI     B026   BORGO PACE                 PU     B183   BRIONA                   NO     B351   CAGGIANO                         SA
+A732   BEDULITA                  BG     A877   BIONAZ                    AO     B028   BORGO PRIOLO               PV     B184   BRIONE                   BS     B352   CAGLI                            PU
+A733   BEE                       VB     A878   BIONE                     BS     B029   BORGORATTO ALESSANDRINO    AL     B187   BRIOSCO                  MB     B354   CAGLIARI                         CA
+A734   BEINASCO                  TO     A880   BIRORI                    NU     B030   BORGORATTO MORMOROLO       PV     B188   BRISIGHELLA              RA     B355   CAGLIO                           CO
+A735   BEINETTE                  CN     A881   BISACCIA                  AV     B031   BORGORICCO                 PD     B191   BRISSAGO-VALTRAVAGLIA    VA     B357   CAGNANO VARANO                   FG
+A736   BELCASTRO                 CZ     A882   BISACQUINO                PA     B033   BORGO SAN DALMAZZO         CN     B192   BRISSOGNE                AO     B358   CAGNANO AMITERNO                 AQ
+A737   BELFIORE                  VR     A883   BISCEGLIE                 BT     B034   FIDENZA                    PR     B193   BRITTOLI                 PE     B361   CAIANELLO                        CE
+A738   BELFORTE MONFERRATO       AL     A884   BISEGNA                   AQ     B035   BORGO SAN GIACOMO          BS     B194   BRIVIO                   LC     B362   CAIAZZO                          CE
+A739   BELFORTE DEL CHIENTI      MC     A885   BISENTI                   TE     B036   BORGO SAN LORENZO          FI     B195   BROCCOSTELLA             FR     B364   CAINES .KUENS.                   BZ
+A740   BELFORTE ALL'ISAURO       PU     A887   BISIGNANO                 CS     B037   BORGO SAN MARTINO          AL     B196   BROGLIANO                VI     B365   CAINO                            BS
+A741   BELGIOIOSO                PV     A889   BISTAGNO                  AL     B038   BORGO SAN SIRO             PV     B197   BROGNATURO               VV     B366   CAIOLO                           SO
+A742   BELGIRATE                 VB     A891   BISUSCHIO                 VA     B040   BORGOSATOLLO               BS     B198   BROLO                    ME     B367   CAIRANO                          AV
+A743   BELLA                     PZ     A892   BITETTO                   BA     B041   BORGOSESIA                 VC     B200   BRONDELLO                CN     B368   CAIRATE                          VA
+A745   BELLANO                   LC     A893   BITONTO                   BA     B042   BORGO VAL DI TARO          PR     B201   BRONI                    PV     B369   CAIRO MONTENOTTE                 SV
+A746   BELLANTE                  TE     A894   BITRITTO                  BA     B043   BORGO TICINO               NO     B202   BRONTE                   CT     B371   CAIVANO                          NA
+A747   BELLARIA-IGEA MARINA      RN     A895   BITTI                     NU     B044   BORGO TOSSIGNANO           BO     B203   BRONZOLO .BRANZOLL.      BZ     B374   CALABRITTO                       AV
+A749   BELLEGRA                  RM     A896   BIVONA                    AG     B046   BORGO VERCELLI             VC     B204   BROSSASCO                CN     B375   CALALZO DI CADORE                BL
+A750   BELLINO                   CN     A897   BIVONGI                   RC     B048   BORMIDA                    SV     B205   BROSSO                   TO     B376   CALAMANDRANA                     AT
+A751   BELLINZAGO LOMBARDO       MI     A898   BIZZARONE                 CO     B049   BORMIO                     SO     B207   BROVELLO-CARPUGNINO      VB     B377   CALAMONACI                       AG
+A752   BELLINZAGO NOVARESE       NO     A902   BLEGGIO SUPERIORE         TN     B051   BORNASCO                   PV     B209   BROZOLO                  TO     B378   CALANGIANUS                      SS
+A755   BELLONA                   CE     A903   BLELLO                    BG     B054   BORNO                      BS     B212   BRUGHERIO                MB     B379   CALANNA                          RC
+A756   BELLOSGUARDO              SA     A904   BLESSAGNO                 CO     B055   BORONEDDU                  OR     B213   BRUGINE                  PD     B380   CALASCA-CASTIGLIONE              VB
+A757   BELLUNO                   BL     A905   BLEVIO                    CO     B056   BORORE                     NU     B214   BRUGNATO                 SP     B381   CALASCIBETTA                     EN
+A759   BELLUSCO                  MB     A906   BOARA PISANI              PD     B057   BORRELLO                   CH     B215   BRUGNERA                 PN     B382   CALASCIO                         AQ
+A760   BELMONTE PICENO           FM     A909   BOBBIO                    PC     B058   BORRIANA                   BI     B216   BRUINO                   TO     B383   CALASETTA                        SU
+A761   BELMONTE DEL SANNIO       IS     A910   BOBBIO PELLICE            TO     B061   BORSO DEL GRAPPA           TV     B217   BRUMANO                  BG     B384   CALATABIANO                      CT
+A762   BELMONTE CALABRO          CS     A911   BOCA                      NO     B062   BORTIGALI                  NU     B218   BRUNATE                  CO     B385   CALATAFIMI SEGESTA               TP
+A763   BELMONTE CASTELLO         FR     A912   BOCCHIGLIERO              CS     B063   BORTIGIADAS                SS     B219   BRUNELLO                 VA     B387   LUNGAVILLA                       PV
+A764   BELMONTE MEZZAGNO         PA     A914   BOCCIOLETO                VC     B064   BORUTTA                    SS     B220   BRUNICO .BRUNECK.        BZ     B388   CALCATA                          VT
+A765   BELMONTE IN SABINA        RI     A916   BOCENAGO                  TN     B067   BORZONASCA                 GE     B221   BRUNO                    AT     B389   CALCERANICA AL LAGO              TN
+A766   BELPASSO                  CT     A918   BODIO LOMNAGO             VA     B068   BOSA                       OR     B223   BRUSAPORTO               BG     B390   CALCI                            PI
+A768   BELSITO                   CS     A919   BOFFALORA D'ADDA          LO     B069   BOSARO                     RO     B225   BRUSASCO                 TO     B391   CALCIANO                         MT
+A769   BELVEDERE OSTRENSE        AN     A920   BOFFALORA SOPRA TICINO    MI     B070   BOSCHI SANT'ANNA           VR     B227   BRUSCIANO                NA     B392   CALCINAIA                        PI
+A770   BELVEGLIO                 AT     A922   BOGLIASCO                 GE     B071   BOSCO MARENGO              AL     B228   BRUSIMPIANO              VA     B393   CALCINATE                        BG
+A771   LIZZANO IN BELVEDERE      BO     A925   BOGNANCO                  VB     B073   BOSCO CHIESANUOVA          VR     B229   BRUSNENGO                BI     B394   CALCINATO                        BS
+A772   BELVEDERE DI SPINELLO     KR     A929   BOGOGNO                   NO     B075   BOSCONERO                  TO     B230   BRUSSON                  AO     B395   CALCIO                           BG
+A773   BELVEDERE MARITTIMO       CS     A930   BOJANO                    CB     B076   BOSCOREALE                 NA     B232   BRUZOLO                  TO     B396   CALCO                            LC
+A774   BELVEDERE LANGHE          CN     A931   BOISSANO                  SV     B077   BOSCOTRECASE               NA     B234   BRUZZANO ZEFFIRIO        RC     B397   CALDARO SULLA STRADA DEL VINO
+A776   BELVI'                    NU     A932   BOLANO                    SP     B079   BOSIA                      CN     B235   BUBBIANO                 MI            .KALTERN AN DE.                  BZ
+A777   BEMA                      SO     A937   BOLGARE                   BG     B080   BOSIO                      AL     B236   BUBBIO                   AT     B398   CALDAROLA                        MC
+A778   BENE LARIO                CO     A940   BOLLATE                   MI     B081   BOSISIO PARINI             LC     B237   BUCCHERI                 SR     B399   CALDERARA DI RENO                BO
+A779   BENE VAGIENNA             CN     A941   BOLLENGO                  TO     B082   BOSNASCO                   PV     B238   BUCCHIANICO              CH     B400   CALDES                           TN
+A780   BENESTARE                 RC     A942   NOVA SIRI                 MT     B083   BOSSICO                    BG     B239   BUCCIANO                 BN     B402   CALDIERO                         VR
+A781   BENETUTTI                 SS     A944   BOLOGNA                   BO     B084   BOSSOLASCO                 CN     B240   BUCCINASCO               MI     B403   CALDOGNO                         VI
+A782   BENEVELLO                 CN     A945   BOLOGNANO                 PE     B085   BOTRICELLO                 CZ     B242   BUCCINO                  SA     B404   CALDONAZZO                       TN
+A783   BENEVENTO                 BN     A946   BOLOGNETTA                PA     B086   BOTRUGNO                   LE     B243   BUCINE                   AR     B405   CALENDASCO                       PC
+A784   BENNA                     BI     A947   BOLOGNOLA                 MC     B088   BOTTANUCO                  BG     B246   BUDDUSO'                 SS     B406   CALENZANO                        FI
+A785   BENTIVOGLIO               BO     A948   BOLOTANA                  NU     B091   BOTTICINO                  BS     B247   BUDOIA                   PN     B408   CALESTANO                        PR
+A786   BERBENNO                  BG     A949   BOLSENA                   VT     B094   BOTTIDDA                   SS     B248   BUDONI                   SS     B409   CALICE LIGURE                    SV
+A787   BERBENNO DI VALTELLINA    SO     A950   BOLTIERE                  BG     B097   BOVA                       RC     B249   BUDRIO                   BO     B410   CALICE AL CORNOVIGLIO            SP
+A788   BERCETO                   PR     A952   BOLZANO .BOZEN.           BZ     B098   BOVALINO                   RC     B250   BUGGERRU                 SU     B413   CALIMERA                         LE
+A789   BERCHIDDA                 SS     A953   BOLZANO NOVARESE          NO     B099   BOVA MARINA                RC     B251   BUGGIANO                 PT     B415   CALITRI                          AV
+A791   BEREGAZZO CON FIGLIARO    CO     A954   BOLZANO VICENTINO         VI     B100   BOVEGNO                    BS     B255   BUGLIO IN MONTE          SO     B416   CALIZZANO                        SV
+A792   BEREGUARDO                PV     A955   BOMARZO                   VT     B101   BOVES                      CN     B256   BUGNARA                  AQ     B417   CALLABIANA                       BI
+A793   BERGAMASCO                AL     A956   BOMBA                     CH     B102   BOVEZZO                    BS     B258   BUGUGGIATE               VA     B418   CALLIANO                         AT
+A794   BERGAMO                   BG     A957   BOMPENSIERE               CL     B104   BOVINO                     FG     B259   BUJA                     UD     B419   CALLIANO                         TN
+A795   BERGANTINO                RO     A958   BOMPIETRO                 PA     B105   BOVISIO-MASCIAGO           MB     B261   BULCIAGO                 LC     B423   CALOLZIOCORTE                    LC
+A796   BERGEGGI                  SV     A959   BOMPORTO                  MO     B106   BOVOLENTA                  PD     B262   BULGAROGRASSO            CO     B424   CALOPEZZATI                      CS
+A798   BERGOLO                   CN     A960   BONARCADO                 OR     B107   BOVOLONE                   VR     B264   BULTEI                   SS     B425   CALOSSO                          AT
+A799   BERLINGO                  BS     A961   BONASSOLA                 SP     B109   BOZZOLE                    AL     B265   BULZI                    SS     B426   CALOVETO                         CS
+A801   BERNALDA                  MT     A962   BONATE SOTTO              BG     B110   BOZZOLO                    MN     B266   BUONABITACOLO            SA     B427   CALTABELLOTTA                    AG
+A802   BERNAREGGIO               MB     A963   BONATE SOPRA              BG     B111   BRA                        CN     B267   BUONALBERGO              BN     B428   CALTAGIRONE                      CT
+A804   BERNATE TICINO            MI     A964   BONAVIGO                  VR     B112   BRACCA                     BG     B268   MONTEBELLO SUL SANGRO    CH     B429   CALTANISSETTA                    CL
+A805   BERNEZZO                  CN     A965   BONDENO                   FE     B114   BRACCIANO                  RM     B269   BUONCONVENTO             SI     B430   CALTAVUTURO                      PA
+A809   BERTINORO                 FC     A968   BONDONE                   TN     B115   BRACIGLIANO                SA     B270   BUONVICINO               CS     B431   CALTIGNAGA                       NO
+A810   BERTIOLO                  UD     A970   BONEA                     BN     B116   BRAIES .PRAGS.             BZ     B272   BURAGO DI MOLGORA        MB     B432   CALTO                            RO
+A811   BERTONICO                 LO     A971   BONEFRO                   CB     B117   BRALLO DI PREGOLA          PV     B274   BURCEI                   SU     B433   CALTRANO                         VI
+A812   BERZANO DI SAN PIETRO     AT     A972   BONEMERSE                 CR     B118   BRANCALEONE                RC     B275   BURGIO                   AG     B434   CALUSCO D'ADDA                   BG
+A813   BERZANO DI TORTONA        AL     A973   BONIFATI                  CS     B120   BRANDICO                   BS     B276   BURGOS                   SS     B435   CALUSO                           TO
+A815   BERZO SAN FERMO           BG     A975   BONITO                    AV     B121   BRANDIZZO                  TO     B278   BURIASCO                 TO     B436   CALVAGESE DELLA RIVIERA          BS
+A816   BERZO DEMO                BS     A976   BONNANARO                 SS     B123   BRANZI                     BG     B279   BUROLO                   TO     B437   CALVANICO                        SA
+
+
+                                                                                                  - II -
+

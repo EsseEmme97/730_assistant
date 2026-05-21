@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 8: indicare l’addizionale regionale all’Irpef sui compensi percepiti dai lavoratori socialmente utili in regime agevolato. L’informa-
+zione si trova nel punto 499 della Certificazione Unica. Si rimanda alle indicazioni fornite con riferimento alla colonna 1 dei righi da C1 a
+C3 del quadro C per il codice 3.
+
+SEZIONE III - Eccedenze risultanti dalle precedenti dichiarazioni
+
+         Per ulteriori informazioni vedere in Appendice la voce “Eccedenze risultanti dalla precedente dichiarazione”.
+
+
+Rigo F3 - Eccedenze che risultano dalla precedente dichiarazione
+Colonna 1: riportare l’eventuale credito Irpef che risulta dalla dichiarazione relativa ai redditi 2024, indicato nella colonna 5 del rigo RX1
+del Mod. REDDITI PF 2025 o nel punto 64 della Certificazione Unica 2026 (credito Irpef non rimborsato dal sostituto), oppure nelle dichia-
+razioni degli anni precedenti se il contribuente, ricorrendo le condizioni di esonero, non ha presentato la dichiarazione per l’anno 2024.
+In caso di comunicazione dell’Agenzia delle Entrate relativa al controllo della dichiarazione REDDITI PF 2025 con la quale è stato evi-
+denziato un credito diverso da quello dichiarato (rigo RX1 colonna 5):
+ se il credito comunicato è maggiore dell’importo dichiarato, va riportato l’importo comunicato;
+ se il credito comunicato (es: 800,00 euro) è inferiore all’importo dichiarato (es: 1.000,00 euro), bisogna riportare l’importo inferiore (nel-
+   l’esempio 800,00 euro). Se a seguito della comunicazione, il contribuente ha versato con il Mod. F24 la differenza tra il credito dichiarato
+   e il credito riconosciuto (nell’esempio 200,00 euro), deve essere indicato l’intero credito dichiarato (nell’esempio 1.000,00 euro).
+Se lo scorso anno è stato presentato il modello 730/2025 e si è verificata almeno una delle seguenti situazioni:
+ richiesta di utilizzo del credito che risulta dalla dichiarazione per il pagamento con il Mod. F24 delle imposte non comprese nel modello 730;
+ presenza di un credito non superiore a 12 euro nel caso di modello 730 presentato in assenza di sostituto;
+e tali crediti non sono stati utilizzati in compensazione con il Mod. F24, anche solo in parte, va riportata in questa colonna 1 anche la som-
+ma degli importi indicati nelle colonne 4 e 5 del rigo 501 (rigo 551 per il coniuge) del prospetto di liquidazione Mod. 730-3/2025.
+Inoltre, nella colonna 2 di questo rigo F3 va indicato l’eventuale credito utilizzato in compensazione con il Mod. F24.
+Colonna 2: indicare l’importo dell’eccedenza Irpef eventualmente utilizzato in compensazione con il modello F24. In questa colonna deve
+essere compreso anche l’eventuale maggior credito riconosciuto con comunicazione dell’Agenzia delle Entrate e ugualmente utilizzato
+in compensazione.
+Colonna 5: riportare l’eventuale credito di cedolare secca che risulta dalla dichiarazione relativa ai redditi 2024, indicato nella colonna 5 del
+rigo RX4 del Mod. REDDITI PF 2025 o nel punto 94 della Certificazione Unica 2026 (credito cedolare secca non rimborsato dal sostituto).
+Se lo scorso anno è stato presentato il modello 730/2025 e si è verificata almeno una delle seguenti situazioni:
+ richiesta di utilizzo del credito che risulta dalla dichiarazione per il pagamento con il Mod. F24 delle imposte non comprese nel modello 730;
+ presenza di un credito non superiore a 12 euro nel caso di modello 730 presentato in assenza di sostituto;
+e tali crediti non sono stati utilizzati in compensazione con il Mod. F24, anche solo in parte, va riportata in questa colonna 5 anche la som-
+ma degli importi indicati nelle colonne 4 e 5 del rigo 504 (rigo 554 per il coniuge) del prospetto di liquidazione Mod. 730-3/2025.
+Inoltre, nella colonna 6 di questo rigo F3 va indicato l’eventuale credito utilizzato in compensazione con il Mod. F24.
+Colonna 6: indicare l’importo dell’eccedenza di cedolare secca eventualmente utilizzato in compensazione con il modello F24.
+Colonna 7: indicare il codice regione relativo al domicilio 1° gennaio 2024. Questa indicazione è obbligatoria solo se sono compilate le
+successive colonne di questo rigo. Per il codice regione vedere in Appendice la voce “Tabella Codici Regione”.
+Colonna 8: riportare l’eventuale eccedenza dell’addizionale regionale all’Irpef che risulta dalla dichiarazione relativa ai redditi 2024, indi-
+cata nella colonna 5 del rigo RX2 del Mod. REDDITI PF 2025 o nel punto 74 della Certificazione Unica 2026 (credito addizionale regionale
+non rimborsato dal sostituto). Se lo scorso anno è stato presentato il Mod. 730/2025 e si è verificata almeno una delle seguenti situazioni:
+ richiesta di utilizzo del credito che risulta dalla dichiarazione per il pagamento con il Mod. F24 delle imposte non comprese nel modello 730;
+ presenza di un credito non superiore a 12 euro nel caso di modello 730 presentato in assenza di sostituto;
+e tali crediti non sono stati utilizzati in compensazione con il Mod. F24, anche solo in parte, va riportata in questa colonna 8 anche la som-
+ma degli importi indicati nelle colonne 4 e 5 del rigo 502 (rigo 552 per il coniuge) del prospetto di liquidazione Mod. 730-3/2025.
+Inoltre, nella colonna 9 di questo rigo F3 va indicato l’eventuale credito per addizionale regionale utilizzato in compensazione con il Mod. F24.
+Colonna 9: indicare l’eccedenza dell’addizionale regionale all’Irpef eventualmente utilizzata in compensazione con il modello F24.
+Colonna 10: indicare il codice Comune relativo al domicilio fiscale al 1° gennaio 2024. Questa indicazione è obbligatoria solo se sono
+compilate le successive colonne di questo rigo. Per il codice comune vedere dopo l’Appendice l’elenco dei “Codici Catastali Comunali”.
+Colonna 11: riportare l’eventuale eccedenza dell’addizionale comunale all’Irpef che risulta dalla dichiarazione relativa ai redditi 2024, in-
+dicata nella colonna 5 del rigo RX3 del Mod. REDDITI PF 2025 o nel punto 84 della Certificazione Unica 2026 (credito addizionale co-
+munale non rimborsato dal sostituto).
+Se lo scorso anno è stato presentato il modello 730/2025 e si è verificata almeno una delle seguenti situazioni:
+ richiesta di utilizzo del credito che risulta dalla dichiarazione per il pagamento con il Mod. F24 delle imposte non comprese nel modello 730;
+ presenza di un credito non superiore a 12 euro nel caso di modello 730 presentato in assenza di sostituto;
+e tali crediti non sono stati utilizzati in compensazione con il Mod. F24, anche solo in parte, va riportata in questa colonna 11 anche la
+somma degli importi indicati nelle colonne 4 e 5 del rigo 503 (rigo 553 per il coniuge) del prospetto di liquidazione Mod. 730-3/2025.
+Inoltre, nella colonna 12 di questo rigo F3 va indicato l’eventuale credito per addizionale comunale utilizzato in compensazione con il Mod. F24.
+Colonna 12: indicare l’eccedenza dell’addizionale comunale all’Irpef eventualmente utilizzata in compensazione con il modello F24.
+Colonna 13: riportare le eccedenze risultanti dalla precedente dichiarazione relative ai premi di risultato.
+Colonna 14: riportare l’importo delle eccedenze, già indicate in colonna 13, eventualmente utilizzate in compensazione con il modello F24.
+
+
+
+                                                                      102
+

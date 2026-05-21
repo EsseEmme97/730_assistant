@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     smico che determini il passaggio ad una classe di rischio inferiore (detrazione del 75%). A partire dal 1° gennaio 2025, spetta la
+     detrazione del 50% per le spese sostenute dai titolari del diritto di proprietà o di un diritto reale di godimento per interventi sull'unità
+     immobiliare adibita ad abitazione principale avendo cura di compilare la colonna 7; negli altri casi la detrazione spettante è pari al
+     36%. Se si ha diritto anche alla percentuale di detrazione del Superbonus, le spese sostenute dal 2021, sono indicate in un rigo se-
+     parato avendo cura di compilare la casella di colonna 7;
+‘9’ spese sostenute dal 2021 al 2024 per interventi relativi all’adozione di misure antisismiche sulle parti comuni di edifici condo-
+     miniali ricadenti nelle zone sismiche ad alta pericolosità e nella zona sismica 3, riferite a costruzioni adibite ad abitazione o ad attività
+     produttive, dalla cui adozione derivi una riduzione del rischio sismico che determini il passaggio a due classi di rischio inferiore
+     (detrazione dell’85%). A partire dal 1° gennaio 2025, spetta la detrazione del 50% per le spese sostenute dai titolari del diritto di pro-
+     prietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione principale avendo cura di compilare
+     la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche alla percentuale di detrazione del Superbonus,
+     le spese sostenute dal 2021, sono indicate in un rigo separato avendo cura di compilare la casella di colonna 7;
+‘10’ spese sostenute dal 2021 al 2024 per l’acquisto di unità immobiliari facenti parte di edifici ricostruiti ricadenti nelle zone clas-
+     sificate a rischio sismico 1, 2 e 3 ai sensi dell’ordinanza del Presidente del Consiglio dei ministri n. 3519 del 28 aprile 2006, pubblicata
+     nella Gazzetta Ufficiale n. 108 dell’11 maggio 2006, la cui ricostruzione ha comportato il passaggio ad una classe di rischio infe-
+     riore (detrazione del 75%). A partire dal 1° gennaio 2025, spetta la detrazione del 50% per le spese sostenute dai titolari del diritto
+     di proprietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione principale avendo cura di com-
+     pilare la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche alla percentuale di detrazione del Su-
+     perbonus, le spese sostenute dal 2021 al 30 giugno 2022, sono indicate in un rigo separato avendo cura di compilare la casella di
+     colonna 7. In tal caso, sussistendo le condizioni di cui all’art. 119, comma 4, terzo periodo, D.L. n. 34 del 2020, l’atto di compravendita
+     poteva essere concluso entro il 31 dicembre 2022;
+‘11’ spese sostenute dal 2021 al 2024 per l’acquisto di unità immobiliari facenti parte di edifici ricostruiti ricadenti nelle zone clas-
+     sificate a rischio sismico 1, 2 e 3 ai sensi dell’ordinanza del Presidente del Consiglio dei ministri n. 3519 del 28 aprile 2006, pubblicata
+     nella Gazzetta Ufficiale n. 108 dell’11 maggio 2006, la cui ricostruzione ha comportato il passaggio a due classi di rischio inferiore
+     (detrazione dell’85%). A partire dal 1° gennaio 2025, spetta la detrazione del 50% per le spese sostenute dai titolari del diritto di pro-
+     prietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione principale avendo cura di compilare
+     la colonna 7; negli altri casi la detrazione spettante è pari al 36%. Se si ha diritto anche alla percentuale di detrazione del Superbonus,
+     le spese sostenute dal 2021 al 30 giugno 2022, sono indicate in un rigo separato avendo cura di compilare la casella di colonna 7.
+     In tal caso, sussistendo le condizioni di cui all’art. 119, comma 4, terzo periodo, D.L. n. 34 del 2020, l’atto di compravendita poteva
+     essere concluso entro il 31 dicembre 2022;
+‘12’ spese sostenute dal 1° gennaio 2018 al 31 dicembre 2024 per le spese di “sistemazione a verde” di aree scoperte private di edifici
+      esistenti, unità immobiliari, pertinenze o recinzioni, impianti di irrigazione e realizzazione pozzi; realizzazione di coperture a verde e
+      di giardini pensili;
+‘13’ spese sostenute dal 1° gennaio 2018 al 31 dicembre 2024 per spese di “sistemazione a verde” sostenute per interventi effettuati
+      sulle parti comuni esterne degli edifici condominiali;
+‘15’ spese sostenute dal 1° gennaio 2020 al 31 dicembre 2022 per interventi finalizzati al recupero o restauro della facciata esterna
+     degli edifici esistenti, di qualsiasi categoria catastale, compresi gli immobili strumentali. Gli edifici devono trovarsi nelle zone A e B,
+     individuate dal decreto ministeriale n. 1444/1968, o in zone a queste assimilabili in base alla normativa regionale e ai regolamenti
+     edilizi comunali. Sono ammessi al beneficio esclusivamente gli interventi sulle strutture opache della facciata, su balconi o su orna-
+     menti e fregi, compresi quelli di sola pulitura o tinteggiatura esterna. Il bonus non spetta, invece, per gli interventi effettuati sulle fac-
+     ciate interne dell’edificio, se non visibili dalla strada o da suolo ad uso pubblico (detrazione del 90%), per le spese sostenute nel 2022,
+     la detrazione compete nella misura del 60%;
+‘16’ spese sostenute dal 2021 al 2025 per l’installazione di impianti solari fotovoltaici connessi alla rete elettrica su edifici esistenti, eseguita
+     congiuntamente a uno degli interventi “trainanti” di isolamento termico delle superfici opache (interventi indicati con i codici 30, 31 nella
+     sezione IV del quadro E) o di sostituzione degli impianti di climatizzazione (interventi indicati con i codici 32 e 33 nella sezione IV del
+     quadro E) o antisismici in zona sismica 1, 2 e 3 che danno diritto alla percentuale di detrazione del Superbonus (codici da 5 a 11);
+‘17’ spese sostenute dal 2021 al 2025 per l’installazione di sistemi di accumulo integrati negli impianti solari fotovoltaici agevolati se con-
+     testuale o successiva agli interventi di cui al codice 16;
+‘18’ quota di spese corrispondente alla potenza fino a 20kW sostenute dal 2021 al 2025 per gli impianti a fonte rinnovabile gestiti da con-
+     domini che aderiscono alle configurazioni energetiche di cui all’articolo 42-bis del decreto-legge 30 dicembre 2019, n. 162, convertito,
+     con modificazioni, dalla legge 28 febbraio 2020, n. 8;
+‘19’ quota di spese corrispondente alla potenza eccedente i 20kW e fino a 200 kW sostenute dal 2021 al 2024 (detrazione del 50%) da
+     parte dei condomini che aderiscono alle configurazioni energetiche di cui all’articolo 42-bis del decreto-legge 30 dicembre 2019, n.
+     162, convertito, con modificazioni, dalla legge 28 febbraio 2020, n. 8. A partire dal 1° gennaio 2025, la detrazione del 50% spetta solo
+     per le spese sostenute dai titolari del diritto di proprietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita
+     ad abitazione principale avendo cura di compilare la colonna 7; negli altri casi la detrazione spettante è pari al 36%;
+‘20’ spese sostenute dal 1° gennaio 2021 al 31 dicembre 2025 per interventi di eliminazione delle barriere architettoniche previsti dall’ar-
+      ticolo 16-bis, comma 1, lettera e), del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, anche
+      ove effettuati in favore di persone di età superiore a sessantacinque anni, a condizione che siano eseguiti congiuntamente ad almeno
+      uno degli interventi trainanti Superbonus (codici 30, 31, 32 e 33 della sezione IV-Spese per interventi finalizzati al risparmio energe-
+      tico) o, per le spese sostenute dal 1° giugno 2021, per interventi Sismabonus (codici da 5 a 11). Qualora l’edificio sia sottoposto ad
+      almeno uno dei vincoli previsti dal codice dei beni culturali e del paesaggio, di cui al decreto legislativo 22 gennaio 2004, n. 42, o gli
+      interventi di cui ai codici 30, 31, 32 e 33 della sezione IV-Spese per interventi finalizzati al risparmio energetico siano vietati da rego-
+      lamenti edilizi, urbanistici e ambientali, la detrazione si applica anche se gli interventi di eliminazione delle barriere architettoniche
+
+
+                                                                        84
+

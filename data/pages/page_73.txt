@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+I codici che identificano gli oneri da indicare in questi righi sono:
+‘6’ per i contributi versati ai fondi integrativi del Servizio sanitario nazionale per un importo complessivo non superiore a 3.615,20 euro.
+    Con questo codice possono essere indicati esclusivamente i contributi versati ai fondi integrativi del Servizio sanitario nazionale
+    (art. 10, comma 1, lettera e-ter del Tuir). Per tali contributi la deduzione spetta anche se la spesa è stata sostenuta per le persone
+    fiscalmente a carico (v. paragrafo “Familiari a carico” del capitolo “Guida alla compilazione della dichiarazione”) per la parte non de-
+    dotta da queste ultime.
+    Nella verifica del limite di 3.615,20 euro concorre anche l’importo indicato con il codice ‘13’ e anche quello riportato nel punto 441
+    della Certificazione Unica 2026, che è già stato dedotto dal datore di lavoro e che non deve pertanto essere indicato in questo rigo.
+    L’importo indicato nel punto 441 della Certificazione Unica concorre per l’intero ammontare alla verifica del limite di 3.615,20 euro,
+    anche se parte di esso è relativo a contributi di assistenza sanitaria versati ad enti o casse aventi esclusivamente fine assistenziale
+    in conformità a disposizioni di contratto o di accordo o di regolamento aziendale, anche in favore di familiari non fiscalmente a carico
+    del lavoratore.
+Modalità di versamento delle erogazioni identificate dai successivi codici 7, 8 e 9
+Queste erogazioni sono deducibili se effettuate con versamento postale o bancario, carte di debito, carte di credito, carte prepagate, as-
+segni bancari e circolari. Per le erogazioni liberali fatte con carta di credito, in caso di eventuale richiesta dell’amministrazione finanziaria,
+è sufficiente esibire l’estratto conto della società che gestisce la carta.
+‘‘7’ per i contributi, le donazioni e le oblazioni erogate alle organizzazioni non governative (ONG) riconosciute idonee, che ope-
+     rano nel campo della cooperazione con i Paesi in via di sviluppo.
+     Chi presta l’assistenza fiscale porterà in deduzione questi importi nella misura massima del 2 per cento del reddito complessivo (che
+     in tal caso comprende anche il reddito dei fabbricati assoggettato a cedolare secca).
+     È necessario conservare le ricevute di versamento in conto corrente postale, le quietanze liberatorie e le ricevute dei bonifici bancari
+     relativi alle somme erogate.
+     Per consultare l’elenco delle ONG riconosciute idonee si può consultare il sito Organizzazioni della Società Civile - AICS.
+     Il contribuente che fruisce di tale deduzione non può fruire, sia per le medesime erogazioni che per erogazioni analoghe ef-
+     fettuate anche a diversi beneficiari, sempreché ricompresi nell’ambito di applicazione dell’articolo 10, comma 1, lett. g) del
+     Tuir, delle agevolazioni previste per i codici 61, 71 e 76 da indicare nei righi da E8 a E10 e quelle previste per il rigo E36.
+‘8’ per le erogazioni liberali in denaro o in natura a favore di alcune fondazioni e associazioni riconosciute.
+     Queste liberalità possono essere dedotte se erogate in favore di:
+      fondazioni e associazioni riconosciute che hanno per oggetto statutario la tutela, la promozione e la valorizzazione dei beni di in-
+         teresse artistico, storico e paesaggistico (decreto legislativo 22 gennaio 2004, n. 42);
+      fondazioni e associazioni riconosciute che hanno per scopo statutario lo svolgimento o la promozione di attività di ricerca scientifica,
+         individuate dal D.P.C.M. 9 ottobre 2023 (G.U. n. 209 del 17 novembre 2023).
+     Chi presta l’assistenza fiscale dedurrà gli importi nel limite del 10 per cento del reddito complessivo (che in tal caso comprende anche
+     il reddito dei fabbricati assoggettato a cedolare secca) e, comunque, nella misura massima di 70.000 euro.
+     Si ricorda che i soggetti che fruiscono dell’agevolazione in argomento non possono fruire per le medesime erogazioni li-
+     berali, sia per erogazioni analoghe, anche se effettuate a diversi beneficiari, sempreché siano ricompresi tra quelli previsti
+     dall’articolo 14 del decreto-legge n. 35 del 2005, di altre agevolazioni fiscali a titolo di detrazione o di deduzione di imposta
+     contenute in altre disposizioni di legge;
+‘9’ per le erogazioni liberali in denaro a favore di enti universitari, di ricerca pubblica e vigilati, nonché degli enti parco regionali
+     e nazionali.
+     Queste liberalità possono essere dedotte se erogate in favore di:
+      università e fondazioni universitarie;
+      istituzioni universitarie pubbliche;
+      enti di ricerca pubblici ed enti di ricerca vigilati dal ministero dell’Istruzione, dell’Università e della ricerca, compresi l’Istituto supe-
+         riore di sanità e l’Istituto superiore per la prevenzione e la sicurezza del lavoro;
+      enti parco regionali e nazionali.
+     I soggetti che fruiscono dell’agevolazione in argomento non possono fruire sia per le medesime erogazioni liberali, sia per
+     erogazioni liberali analoghe, anche se effettuate a soggetti diversi, sempreché ricompresi tra quelli cui si applica l’articolo
+     10, comma 1, lett. l- quater) del Tuir, di altre agevolazioni fiscali a titolo di detrazione o di deduzione di imposta contenute
+     in altre disposizioni di legge.
+‘12’ per le erogazioni liberali, le donazioni e gli altri atti a titolo gratuito a favore di trust o fondi speciali.
+     Queste liberalità possono essere dedotte nel limite del 20 per cento del reddito complessivo dichiarato, e comunque nella misura
+     massima di 100.000 euro annui, se erogate in favore di:
+      trust
+      fondi speciali composti di beni sottoposti a vincolo di destinazione e disciplinati con contratto di affidamento fiduciario anche a fa-
+         vore di ONLUS riconosciute come persone giuridiche, che operano nel settore della beneficenza. Si considera attività di benefi-
+         cenza anche la concessione di erogazioni gratuite in denaro con utilizzo di somme provenienti dalla gestione patrimoniale o da
+         donazioni appositamente raccolte, a favore di enti senza scopo di lucro che operano prevalentemente nei settori dell’assistenza
+         sociale e socio sanitaria, dell’assistenza sanitaria, beneficenza, istruzione, formazione e sport dilettantistico, per la realizzazione
+         diretta di progetti di utilità sociale;
+‘13’ per i contributi versati direttamente dai lavoratori in quiescenza, anche per i familiari non a carico, a casse di assistenza sani-
+     taria aventi esclusivamente fini assistenziali (art. 51, comma 2, lett. a, del Tuir), che prevedono la possibilità per gli ex lavoratori,
+     che a tali casse hanno aderito durante il rapporto di lavoro, di rimanervi iscritti anche dopo la cessazione del rapporto di lavoro, con-
+
+
+                                                                        73
+

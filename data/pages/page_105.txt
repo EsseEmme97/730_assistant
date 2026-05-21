@@ -1,0 +1,71 @@
+                                   MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE VII - Locazioni brevi
+Rigo F8: indicare l’importo delle ritenute riportato nel quadro Certificazione Redditi – Locazioni brevi della Certificazione Unica 2026 al
+punto 20 e relative ai corrispondenti redditi di locazione indicati nel quadro B e D per il quale nella relativa casella del punto 4 è indicato
+l’anno “2025”. Se in possesso di più quadri della Certificazione Redditi – Locazioni brevi della Certificazione Unica 2026 o se sono com-
+pilati più righi dello stesso quadro (punti 20, 120, 220, 320 e 420 per i quali nella relativa casella del punto 4 è indicato l’anno “2025”) in-
+dicare la somma delle ritenute.
+Se nella CU 2026 nella relativa casella del punto 4 è indicato l’anno 2024, riportare le ritenute indicate nel punto 20, salvo che non siano
+già state indicate nella dichiarazione dei redditi per l’anno d’imposta 2024.
+Se nella CU 2026 nella casella del punto 4 è indicato l’anno 2026, le ritenute andranno indicate nella dichiarazione dei redditi relative al-
+l’anno d’imposta 2026.
+Se in possesso di una CU 2025 in cui nella casella del punto 4 è indicato l’anno 2025, indicare le ritenute indicate al punto 20 e relative
+ai redditi indicati nel quadro B.
+
+SEZIONE VIII - Dati da indicare nel Mod. 730 integrativo
+Questa sezione è riservata solo ai contribuenti che presentano il Mod. 730/2026 integrativo e che hanno indicato il codice ‘1’ nella casella
+“730 integrativo” presente nel frontespizio.
+Rigo F9 - Crediti rimborsati
+Colonna 1: indicare l’importo del credito Irpef rimborsato che risulta dal prospetto di liquidazione Mod. 730-3/2026 originario. In partico-
+lare, il dichiarante deve riportare l’importo del rigo 91, colonna 5, del 730-3/2026. Se la dichiarazione originaria è stata presentata in forma
+congiunta e la dichiarazione integrativa è presentata dal coniuge dichiarante, bisogna riportare in questa colonna l’importo del rigo 111,
+colonna 5, del 730-3/2026.
+Colonna 2: indicare l’importo del credito relativo all’addizionale regionale all’Irpef rimborsato che risulta dal prospetto di liquidazione Mod.
+730-3/2026 originario. In particolare, il dichiarante deve riportare l’importo del rigo 92, colonna 5, del 730-3/2026. Se la dichiarazione ori-
+ginaria è stata presentata in forma congiunta e la dichiarazione integrativa è presentata dal coniuge dichiarante, bisogna riportare in que-
+sta colonna l’importo del rigo 112, colonna 5, del 730-3/2026.
+Colonna 3: indicare l’importo del credito relativo all’addizionale comunale all’Irpef rimborsato che risulta dal prospetto di liquidazione
+Mod. 730-3/2026 originario. In particolare, il dichiarante deve riportare l’importo del rigo 93, colonna 5, del 730-3 2026. Se la dichiarazione
+originaria è stata presentata in forma congiunta e la dichiarazione integrativa è presentata dal coniuge dichiarante, bisogna riportare in
+questa colonna l’importo del rigo 113, colonna 5, del 730-3/2026.
+Colonna 4: indicare l’importo del credito relativo alla cedolare secca sulle locazioni rimborsato che risulta dal prospetto di liquidazione
+Mod. 730-3/2026 originario. In particolare, il dichiarante deve riportare l’importo del rigo 99, colonna 5, del 730-3/2026. Se la dichiarazione
+originaria è stata presentata in forma congiunta e la dichiarazione integrativa è presentata dal coniuge dichiarante, bisogna riportare in
+questa colonna l’importo del rigo 119, colonna 5, del 730-3/2026.
+Rigo F10 - (Crediti utilizzati con il Mod. F24 per il versamento di altre imposte)
+Colonna 1: indicare l’ammontare del credito Irpef, riportato nella colonna 4 del rigo 91 (o nella colonna 4 del rigo 111 per il coniuge di-
+chiarante) del Mod. 730-3/2026 originario che, entro la data di presentazione del Mod. 730 integrativo, è stato utilizzato in compensazione
+con il Mod. F24 per il versamento di altre imposte. Ad esempio se nella colonna 4 del rigo 91 del Mod. 730-3/2026 originario è indicato
+un credito Irpef di 100 euro ma entro la data di presentazione del Mod. 730 integrativo il credito utilizzato in compensazione è pari a 60
+euro, occorre riportare in questa colonna 4 l’importo di 60 euro.
+Colonna 2: indicare l’ammontare del credito di addizionale regionale, riportato nella colonna 4 del rigo 92 (o nella colonna 4 del rigo 112
+per il coniuge dichiarante) del Mod. 730-3/2026 originario che, entro la data di presentazione del Mod. 730 integrativo, è stato utilizzato
+in compensazione con il Mod. F24 per il versamento di altre imposte.
+Colonna 3: indicare l’ammontare del credito di addizionale comunale, riportato nella colonna 4 del rigo 93 (o nella colonna 4 del rigo 113
+per il coniuge dichiarante) del Mod. 730-3/2026 originario che, entro la data di presentazione del Mod. 730 integrativo, è stato utilizzato
+in compensazione con il Mod. F24 per il versamento di altre imposte.
+Colonna 4: indicare l’ammontare del credito di cedolare secca sulle locazioni, riportato nella colonna 4 del rigo 99 (o nella colonna 4 del
+rigo 119 per il coniuge dichiarante) del Mod. 730-3/2026 originario che, entro la data di presentazione del Mod. 730 integrativo, è stato
+utilizzato in compensazione con il Mod. F24 per il versamento di altre imposte.
+Colonna 5: indicare uno dei seguenti codici corrispondenti ai crediti derivanti da imposta sostitutiva:
+‘1’ credito di imposta sostitutiva cripto-attività;
+‘2’ credito di imposta sostitutiva IVIE;
+‘3’ credito di imposta sostitutiva IVAFE;
+‘4’ credito di imposta sostitutiva redditi capitale fonte estera;
+‘5’ credito di imposta sostitutiva mance settore turistico alberghiero;
+‘8’ credito di imposta sostitutiva su bonus e stock option;
+‘9’ credito di imposta sostitutiva da attività di noleggio occasionale imbarcazioni e navi da diporto;
+‘10’ credito di imposta sostitutiva redditi da beni sequestrati;
+‘11’ credito di imposta sostitutiva sulle lezioni private;
+‘13’ credito di imposta sostitutiva da plusvalenze assoggettate a imposta sostitutiva.
+Colonna 6: indicare l’ammontare del credito di imposta sostitutiva che, entro la data di presentazione del Mod. 730 integrativo, è stato
+utilizzato in compensazione con il Mod. F24 per il versamento di altre imposte, corrispondente al codice indicato in colonna 5:
+‘1’ credito di imposta sostitutiva cripto-attività riportato nella colonna 7 del rigo 301 (o nella colonna 7 del rigo 351 per il coniuge dichia-
+      rante) del Mod. 730-3/2026 originario;
+‘2’ credito di imposta sostitutiva IVIE riportato nella colonna 7 del rigo 304 (o nella colonna 7 del rigo 354 per il coniuge dichiarante) del
+      Mod. 730-3/2026 originario;
+
+
+                                                                     105
+

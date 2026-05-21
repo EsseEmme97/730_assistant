@@ -1,0 +1,102 @@
+                                         MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+
+                                          SPESE PER LE QUALI SPETTA LA DETRAZIONE DEL 19 PER CENTO
+CODICE                          DESCRIZIONE                               RIGO         CODICE                           DESCRIZIONE                                     RIGO
+
+         Spese sanitarie                                                    E1             27   Erogazioni liberali a favore di enti operanti nello spettacolo        da E8 a E10
+
+         Spese sanitarie per familiari non a carico affetti                                     Erogazioni liberali a favore di fondazioni operanti
+                                                                            E2             28                                                                             ”
+         da patologie esenti                                                                    nel settore musicale
+         Spese sanitarie per persone con disabilità                         E3             29   Spese veterinarie                                                         ”
+                                                                                                Spese sostenute per servizi di interpretariato dai soggetti
+         Spese veicoli per persone con disabilità                           E4             30                                                                             ”
+                                                                                                riconosciuti sordi
+                                                                                                Erogazioni liberali a favore degli istituti scolastici
+         Spese per l’acquisto di cani guida                                 E5             31                                                                             ”
+                                                                                                di ogni ordine e grado
+         Totale spese sanitarie per le quali è stata richiesta                                  Spese relative ai contributi versati per il riscatto
+                                                                            E6             32                                                                             ”
+         la rateizzazione nella precedente dichiarazione                                        degli anni di laurea dei familiari a carico
+         Interessi per mutui ipotecari per acquisto abitazione
+  7                                                                         E7             33   Spese per asili nido                                                      ”
+         principale stipulati fino al 31 dicembre 2021
+         Interessi per mutui ipotecari per acquisto abitazione prin-                            Erogazioni liberali al fondo per l’ammortamento di titoli
+  48                                                                        E7             35                                                                             ”
+         cipale stipulati dal 1° gennaio 2022 al 31 dicembre 2024                               di Stato
+         Interessi per mutui ipotecari per acquisto abitazione                                  Premi per assicurazioni sulla vita e contro gli infortuni
+  57                                                                        E7             36                                                                             ”
+         principale stipulati dal 1° gennaio 2025                                               per contratti stipulati fino al 31 dicembre 2024
+                                                                                                Premi per assicurazioni per tutela delle persone con necessità di
+  8      Interessi per mutui ipotecari per acquisto altri immobili      da E8 a E10        38                                                                             ”
+                                                                                                sostegno intensivo per contratti stipulati fino al 31 dicembre 2024
+                                                                                                Premi per assicurazioni per rischio di non autosufficienza
+  9      Interessi per mutui contratti nel 1997 per recupero edilizio        ”             39                                                                             ”
+                                                                                                per contratti stipulati fino al 31 dicembre 2024
+         Interessi per mutui ipotecari per costruzione abitazione                               Spese sostenute per l’acquisto di abbonamenti ai servizi
+  10                                                                         ”             40                                                                             ”
+         principale stipulati fino al 31 dicembre 2021                                          di trasporto pubblico locale, regionale e interregionale
+         Interessi per prestiti o mutui agrari stipulati                                        Premi per assicurazioni per il rischio di eventi calamitosi
+  11                                                                         ”             43                                                                             ”
+         fino al 31 dicembre 2021                                                               per contratti stipulati fino al 31 dicembre 2024
+  12     Spese per istruzione diverse da quelle universitarie                ”             44   Spese per minori o maggiorenni con DSA                                    ”
+                                                                                                Spese per iscrizione annuale o abbonamento AFAM
+  13     Spese per istruzione universitaria                                  ”             45                                                                             ”
+                                                                                                per ragazzi
+                                                                                                Interessi per mutui ipotecari per costruzione abitazione
+  14     Spese funebri                                                       ”             46                                                                             ”
+                                                                                                principale stipulati dal 1° gennaio 2022 al 31 dicembre 2024
+                                                                                                Interessi per prestiti o mutui agrari stipulati
+  15     Spese per addetti all’assistenza personale                          ”             47                                                                             ”
+                                                                                                dal 1° gennaio 2022 al 31 dicembre 2024
+         Spese per attività sportive per ragazzi                                                Premi per assicurazioni sulla vita e contro gli infortuni
+  16                                                                         ”             51                                                                             ”
+         (palestre, piscine e altre strutture sportive)                                         per contratti stipulati dal 1° gennaio 2025
+                                                                                                Premi per assicurazioni per tutela delle persone con necessità
+  17     Spese per intermediazione immobiliare                               ”             52                                                                             ”
+                                                                                                di sostegno intensivo per contratti stipulati dal 1° gennaio 2025
+         Spese per canoni di locazione sostenute da studenti                                    Premi per assicurazioni per rischio di non autosufficienza
+  18                                                                         ”             53                                                                             ”
+         universitari fuori sede                                                                per contratti stipulati dal 1° gennaio 2025
+         Erogazioni liberali alle società ed associazioni sportive                              Premi per assicurazioni per il rischio di eventi
+  21                                                                         ”             54                                                                             ”
+         dilettantistiche                                                                       calamitosi per contratti stipulati dal 1° gennaio 2025
+                                                                                                Interessi per mutui ipotecari per costruzione
+  22     Contributi associativi alle società di mutuo soccorso               ”             55                                                                             ”
+                                                                                                abitazione principale stipulati dal 1° gennaio 2025
+         Erogazioni liberali a favore della società di cultura                                  Interessi per prestiti o mutui agrari stipulati
+  24                                                                         ”             56                                                                             ”
+         Biennale di Venezia                                                                    dal 1° gennaio 2025
+  25     Spese relative a beni soggetti a regime vincolistico                ”             98   Altre spese detraibili incluse nel riordino delle detrazioni              ”
+                                                                                                Altre spese detraibili non incluse nel riordino
+  26     Erogazioni liberali per attività culturali ed artistiche            ”             99                                                                             ”
+                                                                                                delle detrazioni
+
+                                          SPESE PER LE QUALI SPETTA LA DETRAZIONE DEL 26 PER CENTO
+
+CODICE                          DESCRIZIONE                               RIGO         CODICE                           DESCRIZIONE                                     RIGO
+         Erogazioni liberali a favore delle ONLUS
+  61     e delle popolazioni colpite da calamità pubbliche              da E8 a E10        62   Erogazioni liberali a favore dei partiti politici                     da E8 a E10
+         o eventi straordinari
+
+
+                                    SPESE PER LE QUALI SPETTA LA DETRAZIONE DEL 30 E DEL 35 PER CENTO
+CODICE      DESCRIZIONE DETRAZIONE DEL 30 PER CENTO                       RIGO         CODICE       DESCRIZIONE DETRAZIONE DEL 35 PER CENTO                             RIGO
+         Erogazioni liberali in denaro o natura a favore delle                                  Erogazioni liberali in denaro o natura a favore delle
+  71                                                                    da E8 a E10        76                                                                         da E8 a E10
+         ONLUS, APS e ETS                                                                       organizzazioni di volontariato (OV) e degli ETS
+
+
+                                          SPESE PER LE QUALI SPETTA LA DETRAZIONE DEL 90 PER CENTO
+CODICE                                                                      DESCRIZIONE                                                                                 RIGO
+
+  81
+         Premi per rischio eventi calamitosi per assicurazioni stipulate contestualmente alla cessione del credito d’imposta relativo agli interventi
+                                                                                                                                                                      da E8 a E10
+         sisma bonus al 110% ad un’impresa di assicurazione
+
+
+
+                                                                                      58
+

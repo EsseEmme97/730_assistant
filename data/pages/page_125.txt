@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo M54
+Nel rigo M54 va indicato nella colonna 1 (Stato soggetto estero erogante) lo Stato di residenza del soggetto estero erogante i redditi
+di cui all’articolo 49, comma 2, lettera a, del Tuir.
+Nella colonna 2 (Redditi da pensione estera) l’ammontare dei redditi da pensione estera e nella colonna 3 (Redditi prodotti all’este-
+ro) l’ammontare dei redditi prodotti all’estero. Tali redditi non vanno assoggettati ad imposta ordinaria, pertanto, non vanno indicati in altri
+quadri della presente dichiarazione dei redditi.
+
+SEZIONE III A - Altri dati - Premi per assicurazioni sulla vita in caso di riscatto del contratto
+Nella Sezione III A va indicato l’ammontare dei versamenti integrativi per i quali si è fruito della detrazione di imposta relativi a contratti
+di assicurazione sulla vita del contribuente stipulati o rinnovati entro il 31 dicembre 2000 e successivamente integrati senza che ciò con-
+figuri una novazione oggettiva (cfr. Ris. n. 378/E del 2002) nell’ipotesi di riscatto nel corso dei cinque anni successivi alla data della pre-
+detta integrazione del contratto. Ciò premesso, nel rigo M71 (Premi per i quali si è fruito della detrazione dall’imposta) indicare:
+ nella colonna 1 (Anno), l’anno d’imposta relativo all’ultima dichiarazione nella quale il contribuente ha usufruito della detrazione;
+ nella colonna 2 (Reddito), l’ammontare dei premi integrativi per i quali si è fruito della detrazione d’imposta;
+ nella colonna 3 (Ritenute), l’ammontare delle ritenute d’acconto subite nel 2025 (comprese quelle eventualmente sospese), risultante
+   dalla certificazione consegnata dall’impresa assicuratrice.
+
+SEZIONE III B - Altri dati - Rivalutazione del valore dei terreni
+Nella Sezione III B vanno indicati i valori dei terreni di cui all’art. 67, comma 1 lett. a) e b) del Tuir rideterminati ai sensi dell’art. 2 del de-
+creto-legge 24 dicembre 2002, n. 282.
+Nei righi M76 e M77 devono essere distintamente indicate, per il periodo d’imposta 2025, le operazioni relative alla rideterminazione del
+valore dei terreni edificabili, dei terreni agricoli e dei terreni oggetto di lottizzazione, per i quali il valore di acquisto deve essere ridetermi-
+nato con perizia giurata di stima da redigere entro il 30 novembre 2025 e per i quali l’imposta sostitutiva o la prima rata, nella misura del
+18 per cento, è stata versata entro il 30 novembre 2025. Il versamento dell’imposta sostitutiva può essere effettuato entro i termini di cui
+sopra, in un’unica soluzione oppure può essere rateizzato fino ad un massimo di tre rate annuali di pari importo, a decorrere dalla mede-
+sima data. Sull’importo delle rate successive alla prima sono dovuti gli interessi nella misura del 3 per cento annuo da versare contestual-
+mente a ciascuna rata.
+I soggetti che si avvalgono della rideterminazione dei terreni posseduti alla data del 1° gennaio 2025 possono scomputare dall’imposta
+sostitutiva dovuta l’imposta eventualmente già versata in occasione di precedenti procedure di rideterminazione effettuate con riferimento
+ai medesimi terreni, sempreché non abbiano già presentato istanza di rimborso. In caso di versamento rateale la rata deve essere deter-
+minata scomputando dall’imposta dovuta quanto già versato e dividendo il risultato per il numero delle rate.
+Nel caso di comproprietà di un terreno o di un’area rivalutata sulla base di una perizia giurata di stima, ciascun comproprietario deve di-
+chiarare il valore della propria quota per la quale ha effettuato il versamento dell’imposta sostitutiva dovuta.
+Nel caso di versamento cumulativo dell’imposta per più terreni o aree va distintamente indicato il valore del singolo terreno o area con la
+corrispondente quota dell’imposta sostitutiva dovuta su ciascuno di essi. Per la compilazione del rigo, in particolare, indicare:
+ nella colonna 1 (Valore rivalutato), il valore rivalutato risultante della perizia giurata di stima;
+ nella colonna 2 (Imposta sostitutiva dovuta), l’imposta sostitutiva dovuta;
+ nella colonna 3 (Imposta versata), l’imposta eventualmente già versata in occasione di precedenti procedure di rideterminazione effet-
+   tuate con riferimento ai medesimi beni che può essere scomputata dall’imposta sostitutiva dovuta relativa alla nuova rideterminazione;
+ nella colonna 4 (Imposta da versare), l’imposta residua da versare è pari all’importo della differenza tra l’imposta di colonna 2 e quella
+   di colonna 3; qualora il risultato sia negativo il campo non va compilato;
+ nella colonna 5 (Rateizzazione), va barrata la casella se l’importo dell’imposta sostitutiva residua da versare di colonna 4 è stato ra-
+   teizzato;
+ nella colonna 6 (Versamento cumulativo), va barrata la casella se l’importo dell’imposta sostitutiva residua da versare di colonna 4
+   indicata nella colonna 2 è parte di un versamento cumulativo.
+
+SEZIONE III C - Altri dati - Redditi derivanti da procedura di pignoramento presso terzi
+Nella presente sezione devono essere riportati i dati relativi ai redditi percepiti nell’ambito della procedura di pignoramento presso terzi.
+Il creditore pignoratizio, infatti, è tenuto a indicare nella dichiarazione dei redditi i redditi percepiti e le ritenute subite da parte del terzo
+erogatore anche se si tratta di redditi soggetti a tassazione separata, a ritenuta a titolo di imposta o a imposta sostitutiva. Le ritenute subite
+possono essere scomputate dall’imposta risultante dalla dichiarazione. Le somme percepite a seguito della procedura di pignoramento
+presso terzi vanno indicate nel relativo quadro di riferimento (ad es. se si tratta di redditi di lavoro dipendente questi vanno riportati nel
+quadro C). Nel caso di redditi derivanti da TFR, altre indennità connesse e arretrati di lavoro dipendente soggetti a tassazione separata
+va utilizzata la sezione IV del quadro RM della dichiarazione Modello Redditi.
+Le ritenute subite da parte del terzo erogatore devono invece essere indicate nel rigo M81 (Redditi presenti in dichiarazione), riportando
+il rigo della dichiarazione e l’eventuale modulo aggiuntivo nel quale è stato indicato il relativo reddito.
+Se il reddito percepito nell’ambito della procedura di pignoramento presso terzi non è compreso in alcun quadro della dichiarazione dei
+redditi, in quanto ordinariamente non va esposto in dichiarazione (ad es. interessi derivanti da conti correnti bancari assoggettati ad im-
+posta sostitutiva del 26 per cento), ovvero non è possibile esporlo nella sezione IV del quadro RM del Modello Redditi PF (ad es. indennità
+di fine servizio, altre indennità e prestazioni in forma di capitale) compilare il rigo RM82 del Modello Redditi PF (Redditi non presenti in
+dichiarazione), riportando tutte le informazioni necessarie per la corretta liquidazione dell’imposta dovuta.
+In particolare, nel rigo M81 (redditi presenti in dichiarazione), indicare:
+ nella colonna 1 (Quadro - Rigo) il quadro e il rigo della dichiarazione nel quale è stato indicato il reddito percepito tramite pignoramento
+  presso terzi;
+
+
+                                                                        125
+

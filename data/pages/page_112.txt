@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 2 (importo annuo): indicare l’importo annuo del canone di locazione, oppure l’importo annuo del finanziamento, oppure, se in
+colonna 1 è indicato il codice 7, l’ammontare degli interessi passivi dovuti sul finanziamento.
+Colonna 3 (data stipula finanziamento): se in colonna 1 è indicato il codice 7, nella presente colonna indicare la data in cui è stato sti-
+pulato il finanziamento per l’acquisto o la ristrutturazione edilizia dell'unità immobiliare da adibire ad abitazione principale.
+
+SEZIONE XIII - Altri crediti d’imposta
+Nel rigo G15 vanno indicati i crediti d’imposta diversi da quelli indicati nelle precedenti sezioni.
+Per indicare più crediti d’imposta, occorre compilare più moduli, secondo le istruzioni fornite nel paragrafo “Modelli aggiuntivi”, parte II,
+capitolo 7.
+Nella colonna 1 (codice) indicare i seguenti codici:
+‘2’ credito d’imposta Ape. È il credito d’imposta che l’Inps ha riconosciuto ai contribuenti che si sono avvalsi dell’anticipo finanziario a
+      garanzia pensionistica (APE). L’APE è un prestito corrisposto a quote mensili per dodici mensilità che va restituito a partire dalla ma-
+      turazione del diritto alla pensione di vecchiaia, con rate di ammortamento mensili per una durata di venti anni. Il prestito è coperto
+      da una polizza assicurativa obbligatoria per il rischio di premorienza. A fronte degli interessi sul finanziamento e dei premi assicurativi
+      per la copertura del rischio di premorienza corrisposti al soggetto erogatore, al pensionato è riconosciuto dall’Inps un credito d’im-
+      posta annuo nella misura massima del 50 per cento dell’importo pari a un ventesimo degli interessi e dei premi assicurativi comples-
+      sivamente pattuiti nei relativi contratti. Tale credito d’imposta non concorre alla formazione del reddito ai fini delle imposte sui redditi
+      ed è riconosciuto dall’INPS per l’intero importo rapportato a mese a partire dal primo pagamento del trattamento di pensione;
+‘3’ credito d’imposta sport bonus. Ai contribuenti, indicati nella tabella A allegata al decreto del 12 agosto 2020 e al decreto del 15 di-
+      cembre 2020, spetta un credito d’imposta in misura pari al 65% delle erogazioni liberali in denaro effettuate fino all’anno 2020 per
+      interventi di manutenzione e restauro di impianti sportivi pubblici e per la realizzazione di nuove strutture sportive pubbliche, anche
+      nel caso in cui le stesse siano destinate ai soggetti concessionari o affidatari degli impianti medesimi. Il credito d’imposta spettante
+      è riconosciuto nel limite del 20 per cento del reddito imponibile ed è ripartito in tre quote annuali di pari importo. I soggetti che effet-
+      tuano tali erogazioni liberali non possono cumulare il credito d’imposta con altra agevolazione fiscale prevista da altre disposizioni
+      di legge a fronte delle medesime erogazioni.
+       Ai fini del riconoscimento del credito d’imposta, le erogazioni liberali devono essere effettuate tramite bonifico bancario, bollettino
+       postale, carte di debito, carte di credito e prepagate, assegni bancari e circolari;
+‘4’ credito d’imposta per bonifica ambientale. Per le erogazioni liberali in denaro effettuate nei periodi d’imposta successivi a quello in
+      corso al 31 dicembre 2018 e comunque dopo la pubblicazione del decreto del Presidente del Consiglio dei Ministri del 10 dicembre
+      2021 (G.U. n. 32 dell’8 febbraio 2022), per interventi su edifici e terreni pubblici, sulla base di progetti presentati dagli enti proprietari,
+      ai fini della bonifica ambientale, compresa la rimozione dell’amianto dagli edifici, della prevenzione e del risanamento del dissesto
+      idrogeologico, della realizzazione o della ristrutturazione di parchi e aree verdi attrezzate e del recupero di aree dismesse di proprie-
+      tà pubblica, spetta un credito d’imposta, nella misura del 65 per cento delle erogazioni effettuate. Il credito d’imposta spettante è ri-
+      conosciuto nei limiti del 20 per cento del reddito imponibile ed è ripartito in tre quote annuali di pari importo. Le disposizioni attuative
+      sono individuate con apposito decreto del Presidente del Consiglio dei Ministri del 10 dicembre 2021;
+‘6’ credito d’imposta per l’incremento dell’occupazione. Credito d’imposta istituito dall’articolo 2, commi da 539 a 547, della legge 24
+      dicembre 2007, n. 244, a favore dei datori di lavoro che, nel periodo compreso tra il 1° gennaio 2008 e il 31 dicembre 2008, hanno in-
+      crementato il numero di lavoratori dipendenti (ad esempio colf e badanti) con contratto di lavoro a tempo indeterminato, nelle aree
+      svantaggiate delle regioni Calabria, Campania, Puglia, Sicilia, Basilicata, Sardegna, Abruzzo e Molise. Il credito d’imposta è utilizzabile
+      anche in compensazione nel modello F24. È possibile indicare solamente la quota annuale non utilizzata nell’anno precedente;
+‘7’ credito d’imposta per le erogazioni liberali a sostegno della scuola (school bonus). Il credito d’imposta spettava a chi effettuava
+      erogazioni in denaro in favore degli istituti del sistema nazionale di istruzione, cioè istituzioni scolastiche statali, istituzioni scolastiche
+      paritarie private e degli enti locali.
+      In particolare, veniva riconosciuto per queste tipologie di investimenti:
+       realizzazione di nuove strutture scolastiche;
+       manutenzione e potenziamento di quelle esistenti;
+       interventi per il miglioramento dell’occupabilità degli studenti.
+      Dall’anno d’imposta 2020 è possibile indicare solamente la quota annuale non utilizzata nell’anno precedente;
+‘8’ credito d’imposta per videosorveglianza. Credito d’imposta per le spese sostenute per l’installazione di sistemi di videosorveglianza
+     digitale o allarme, nonché connesse a contratti stipulati con istituti di vigilanza, dirette alla prevenzione di attività criminali. Il credito
+     d’imposta era pari all’importo delle spese indicate nell’istanza presentata all’Agenzia delle Entrate entro il 20 marzo 2017. Il credito
+     d’imposta è utilizzabile anche in compensazione nel modello F24. È possibile indicare solamente la quota annuale non utilizzata
+     nell’anno precedente;
+‘9’ credito d’imposta per sanificazione e acquisto dispositivi di protezione. Alle strutture ricettive extra-alberghiere a carattere non
+     imprenditoriale munite di codice identificativo regionale ovvero, in mancanza, identificate mediante autocertificazione in merito allo
+     svolgimento di attività di bed and breakfast, spetta un credito d’imposta in misura pari al 30 per cento delle spese sostenute nei mesi
+     di giugno, luglio ed agosto 2021 per la sanificazione degli ambienti e degli strumenti utilizzati e per l’acquisto di dispositivi di prote-
+     zione individuale e di altri dispositivi atti a garantire la salute dei lavoratori e degli utenti, comprese le spese per la somministrazione
+     di tamponi per COVID-19. Il credito d’imposta spetta fino ad un massimo di 60.000 euro. Con provvedimento del Direttore dell’Agen-
+     zia delle Entrate 10 novembre 2021 è stato stabilito che la percentuale di fruizione del credito d’imposta è pari al 100%. Il credito
+     d’imposta è utilizzabile anche in compensazione nel modello F24. A partire dall’anno d’imposta 2022 è possibile indicare in dichiara-
+     zione il solo importo portato a nuovo dalla dichiarazione dell’anno precedente;
+‘10’ credito d’imposta per depuratori acqua e riduzione consumo di plastica. Al fine di razionalizzare l’uso dell’acqua e di ridurre il
+     consumo di contenitori di plastica per acque destinate ad uso potabile, dal 1° gennaio 2021 al 31 dicembre 2023, spettava un credito
+
+
+                                                                        112
+

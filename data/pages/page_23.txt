@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+tenendo conto del solo reddito agrario. Se il terreno non affittato è esente dall’Imu risulta dovuta l’Irpef. Per i terreni affittati, invece, sono
+dovute sia l’Irpef che l’Imu.
+Ad esempio, sono esenti dall’Imu i terreni ricadenti in aree montane o di collina individuati utilizzando i criteri di cui alla circolare del Mi-
+nistero delle finanze n. 9 del 14 giugno 1993 e la circolare n. 4/DF del 14 luglio 2016. Per ulteriori informazioni sulle esenzioni Imu si può
+consultare il sito internet del Dipartimento delle Finanze.
+In tali casi va barrata la casella “Imu non dovuta” (colonna 9).
+Rivalutazione dei redditi dei terreni
+Per il calcolo del reddito dei terreni, il soggetto che presta l’assistenza fiscale rivaluta i redditi dominicale e agrario nelle misure di seguito
+descritte.
+Il reddito dominicale è rivalutato dell’80 per cento, mentre il reddito agrario è rivalutato del 70 per cento.
+La rivalutazione dell’80 e del 70 per cento non si applica nel caso di terreni concessi in affitto per usi agricoli a giovani imprenditori che
+non hanno ancora compiuto i 40 anni, in presenza delle condizioni descritte in Appendice alla voce “Agevolazioni imprenditoria giovanile
+in agricoltura”.
+I redditi dominicale e agrario sono ulteriormente rivalutati del 30 per cento. L’ulteriore rivalutazione non si applica nel caso di terreni agri-
+coli o non coltivati, posseduti e condotti dai coltivatori diretti e dagli imprenditori agricoli professionali (IAP) iscritti nella previdenza agricola
+(casella di colonna 10 barrata).
+Si fa presente che le agevolazioni sopra descritte non sono riconosciute qualora il reddito dominicale e agrario sia generato da colture
+prodotte utilizzando immobili oggetto di censimento al catasto dei fabbricati e il reddito dominicale risulti superiore alla rendita catastale
+attribuita al predetto immobile.
+Anche per il 2025, è previsto il regime agevolato per i redditi dominicali e agrari dei coltivatori diretti e degli imprenditori agricoli profes-
+sionali iscritti nella previdenza agricola. In particolare, i suddetti redditi dominicali e agrari concorrono congiuntamente alla formazione
+del reddito complessivo nelle seguenti percentuali:
+a) fino a 10.000 euro, 0 per cento;
+b) oltre 10.000 euro e fino a 15.000 euro, 50 per cento;
+c) oltre 15.000 euro, 100 per cento.
+La descritta agevolazione compete anche ai familiari coadiuvanti del coltivatore diretto purché appartenenti al medesimo nucleo familiare,
+siano iscritti nella gestione assistenziale e previdenziale agricola in qualità di coltivatori diretti e partecipino attivamente all’esercizio del-
+l’impresa familiare.
+
+         Per ulteriori chiarimenti si rimanda alla Circolare n.12/E del 8 agosto 2025
+
+
+COME SI COMPILA IL QUADRO A
+I redditi dominicali e agrari possono essere ricavati direttamente dagli atti catastali se la coltura praticata corrisponde a quella risultante
+dal catasto; se non corrisponde, vanno seguite le indicazioni contenute in Appendice alla voce “Variazioni di coltura dei terreni”.
+I redditi dominicale e agrario delle superfici adibite alla funghicoltura, in mancanza della corrispondente qualità nel quadro di qualificazio-
+ne catastale, sono determinati mediante l’applicazione della tariffa d’estimo più alta in vigore nella provincia dove è situato il terreno. Tale
+metodo si applica anche alle superfici adibite alle colture prodotte in serra.
+Si precisa che l’attività di funghicoltura è considerata agricola se vengono rispettati i limiti di cui all’art. 32, comma 2, lett. b) e c) del Tuir.
+Per ciascun terreno indicare i dati di seguito descritti.
+Colonna 1 (Reddito dominicale): indicare l’ammontare del reddito dominicale risultante dagli atti catastali.
+Il reddito dominicale delle colture prodotte utilizzando immobili oggetto di censimento al catasto dei fabbricati di cui all'art. 32, comma 2,
+lett. b-bis) del Tuir, è determinato mediante l'applicazione alla superficie della particella catastale su cui insiste l'immobile della tariffa
+d'estimo più alta in vigore nella provincia in cui è censita la particella, incrementata del 400 per cento. Il reddito dominicale, così determi-
+nato, non può essere inferiore alla rendita catastale attribuita all'immobile destinato alle attività dirette alla produzione di vegetali di cui
+all'art. 32, comma 2, lett. b-bis). A tal fine, occorre confrontare il reddito dominicale, rivalutato dell’80 e del 30 per cento, come previsto
+dalle specifiche disposizioni, con la rendita catastale dell’immobile, rivalutata del 5 per cento.
+Conseguentemente, qualora la rendita catastale attribuita all'immobile destinato alle attività dirette alla produzione di vegetali di cui all'art.
+32, comma 2, lett. b-bis) risultasse più alta del reddito dominicale delle colture, in colonna 1 dovrà essere indicata la rendita catastale,
+non rivalutata, del predetto immobile.
+Colonna 3 (Reddito agrario): indicare l’ammontare del reddito agrario risultante dagli atti catastali. Il reddito agrario delle colture prodotte
+utilizzando immobili oggetto di censimento al catasto dei fabbricati di cui all'art. 32, comma 2, lett. b-bis) del Tuir, è determinato mediante
+l'applicazione alla superficie della particella catastale su cui insiste l'immobile della tariffa d'estimo più alta in vigore nella provincia in cui
+è censita la particella, incrementata del 400 per cento.
+La rivalutazione dei redditi dominicale e agrario sarà operata da chi presta l’assistenza fiscale, nella misura descritta nel precedente pa-
+ragrafo “Rivalutazione dei redditi dei terreni”.
+In caso di conduzione associata, nella colonna 3 deve essere indicata la quota di reddito agrario calcolata in proporzione al periodo di
+durata del contratto e alla percentuale di partecipazione. Tale percentuale è quella che risulta da un apposito atto firmato sottoscritto da
+tutti gli associati, altrimenti le partecipazioni si considerano ripartite in parti uguali.
+In caso di società semplici costituite per l’esercizio in forma associata di attività agricola con attività e redditi compresi nei limiti fissati
+dall’art. 32 del Tuir, i soci devono indicare le quote di partecipazione agli utili come risultano dall’atto pubblico o dalla scrittura privata au-
+tenticata di costituzione o da altro atto pubblico o scrittura autenticata di data anteriore all’inizio del periodo d’imposta. Se non sono de-
+terminate, le quote si presumono proporzionali ai conferimenti.
+
+
+                                                                         23
+

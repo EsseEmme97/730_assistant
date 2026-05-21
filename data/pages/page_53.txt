@@ -1,0 +1,74 @@
+                                       MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+L’esercizio dell’opzione per il regime della cedolare secca per un contratto di locazione relativo a una porzione dell’unità abitativa vincola
+all’esercizio dell’opzione per il medesimo regime anche per il reddito derivante dalla contemporanea locazione di altre porzioni della stes-
+sa unità abitativa.
+Nella colonna 3 (tipo di reddito) indicare il tipo di reddito contraddistinto dal codice:
+‘1’ per i corrispettivi percepiti per la vendita, anche parziale, dei terreni o degli edifici a seguito della lottizzazione di terreni o dell’esecu-
+       zione di opere volte a rendere i terreni stessi edificabili. Per quanto concerne la nozione tecnica di “lottizzazione” vedere in Appendice
+       la relativa voce;
+‘2’ per i corrispettivi percepiti per la cessione a titolo oneroso di beni immobili acquistati (compresi i terreni agricoli) o costruiti da non più
+       di cinque anni. Sono esclusi i corrispettivi percepiti per la cessione degli immobili acquisiti per successione e per la cessione delle unità
+       immobiliari urbane che per la maggior parte del periodo intercorso tra l’acquisto o la costruzione e la cessione sono state adibite ad
+       abitazione principale del cedente o dei suoi familiari. In caso di cessione a titolo oneroso di immobili ricevuti per donazione, per indivi-
+       duare il periodo di cinque anni occorre far riferimento alla data di acquisto o costruzione degli immobili da parte del donante.
+       Non vanno indicati i corrispettivi delle cessioni se sulle plusvalenze realizzate è stata applicata e versata a cura del notaio, all’atto
+       della cessione, l’imposta sostitutiva;
+‘3’ per i redditi che derivano dalla concessione in usufrutto, dalla costituzione degli altri diritti reali di godimento e dalla sublocazione di
+       beni immobili, dall’affitto, locazione, noleggio o concessione in uso di veicoli, macchine e altri beni mobili. Per le sublocazioni brevi e
+       per la locazione di immobili ricevuti in comodato indicare il codice 10;
+‘4’ per i redditi di natura fondiaria non determinabili catastalmente (censi, decime, quartesi, livelli, altri redditi consistenti in prodotti del
+       fondo o commisurati ai prodotti stessi), compresi quelli dei terreni dati in affitto per usi non agricoli;
+‘5’ per i redditi dei terreni e dei fabbricati situati all’estero (diversi da quelli compresi nel successivo codice 8);
+‘6’ per i redditi che derivano dall’utilizzazione economica di opere dell’ingegno, di brevetti industriali e di processi, formule e informazioni
+       relativi a esperienze acquisite in campo industriale, commerciale o scientifico, che sono percepiti dagli aventi causa a titolo gratuito
+       (ad es. eredi e legatari dell’autore o inventore) o da soggetti che abbiano acquistato a titolo oneroso i diritti alla loro utilizzazione. Que-
+       sti redditi sono contraddistinti dalla lettera “L” o “L1” nel punto 1 “Causale” della Certificazione Unica 2026 – Lavoro autonomo. Chi
+       ha acquisito il reddito a titolo gratuito deve dichiararlo per intero e non ha diritto a deduzioni di spesa. Chi ha acquistato il reddito a
+       titolo oneroso deve dichiarare l’importo percepito, ridotto in misura forfetaria del 25 per cento;
+‘7’ per le indennità di trasferta, i rimborsi forfetari di spesa, i premi e i compensi erogati ai direttori artistici e ai collaboratori tecnici per prestazioni
+       di natura non professionale da parte di cori, bande musicali e filodrammatiche che perseguono finalità dilettantistiche, dal Ministero del-
+       l’Agricoltura, della sovranità alimentare e delle foreste (ex Ministero delle politiche agricole alimentari, forestali e del turismo che ha assunto
+       in materia le competenze dell’ex ASSI e di conseguenza quelle dell’ex Unione Nazionale per l’Incremento delle Razze Equine – UNIRE).
+       Queste somme sono contraddistinte dalla lettera “N” nel punto 1 “Causale” della Certificazione Unica 2026 - Lavoro autonomo.
+       Questi ultimi compensi vanno indicati solo se eccedono complessivamente 10.000 euro. Vanno sempre riportati se sono indicati red-
+       diti in questo rigo con il codice 11;
+‘8’ per i redditi degli immobili situati all’estero non locati per i quali è dovuta l’IVIE e dei fabbricati adibiti ad abitazione principale che in
+       Italia risultano classificati nelle categorie catastali A/1, A/8 e A/9;
+‘9’ per gli altri redditi diversi sui quali non è stata applicata alcuna ritenuta, ad esempio vincite conseguite all’estero per effetto della par-
+       tecipazione a giochi on line;
+‘10’ per i redditi che derivano dalla sublocazione di immobili ad uso abitativo per periodi non superiori a 30 giorni, stipulati da persone fi-
+        siche al di fuori dell’esercizio di attività di impresa e dalla locazione, da parte del comodatario, dell’immobile abitativo ricevuto in uso
+        gratuito, per la medesima durata;
+‘11’ per i redditi di cui al codice ‘7’ che sono stati prodotti in euro dai residenti a Campione d’Italia;
+‘14’ indicare le plusvalenze realizzate mediante cessione a titolo oneroso di beni immobili, in relazione ai quali il cedente o gli altri aventi
+        diritto abbiano eseguito gli interventi agevolati di cui all'articolo 119 del decreto-legge 19 maggio 2020, n. 34, convertito, con modifi-
+        cazioni, dalla legge 17 luglio 2020, n. 77, che si siano conclusi da non più di dieci anni all'atto della cessione, esclusi gli immobili ac-
+        quisiti per successione e quelli che siano stati adibiti ad abitazione principale del cedente o dei suoi familiari per la maggior parte dei
+        dieci anni antecedenti alla cessione o, qualora tra la data di acquisto o di costruzione e la cessione sia decorso un periodo inferiore
+        a dieci anni, per la maggior parte di tale periodo (art. 67, comma 1 lett. b-bis del Tuir).
+Nella colonna 4 (redditi) indicare il reddito lordo percepito nel 2025.
+Nel caso di terreni e fabbricati situati all’estero:
+ per gli immobili locati (codice 5 nella colonna 3 di questo rigo D4):
+    – se il reddito derivante dalla locazione dell’immobile sito all’estero non è soggetto ad imposta sui redditi nel Paese estero in questa co-
+        lonna va indicato l’ammontare del canone di locazione percepito ridotto del 15 per cento a titolo di deduzione forfetaria delle spese;
+    – se il reddito derivante dalla locazione è invece soggetto ad imposta nello Stato estero, in questa colonna va indicato l’ammontare
+        netto (al netto, cioè, delle spese strettamente inerenti eventualmente riconosciute nello Stato estero) dichiarato in detto Stato per il
+        2025 (o, in caso di difformità dei periodi d’imposizione, per il periodo d’imposta estero che scade nel corso di quello italiano). In tal
+        caso, spetta il credito d’imposta per le imposte pagate all’estero;
+ per gli immobili non locati per i quali è dovuta l’IVIE e per i fabbricati adibiti ad abitazione principale (codice 8 nella colonna 3 di questo
+    rigo D4), il reddito non è assoggettato ad Irpef e alle addizionali. L’immobile non va dichiarato se nello Stato estero non è tassabile e il
+    contribuente non ha percepito alcun reddito; se nello Stato estero l’immobile è tassabile con tariffe d’estimo o criteri simili, va indicato
+    l’importo che risulta dalla valutazione effettuata all’estero, ridotto delle spese eventualmente riconosciute.
+Se nella colonna 3 è stato indicato il codice 6 gli acquirenti a titolo gratuito devono indicare il reddito nell’intera misura, senza deduzione
+di spese, mentre, gli acquirenti a titolo oneroso devono dichiarare l’importo percepito, forfetariamente ridotto del 25 per cento.
+Se nella colonna 3 è stato indicato il codice 7 o 11, riportare le somme percepite al lordo della quota esente.
+Se nella colonna 3 è stato indicato il codice 10, indicare l’importo riportato al punto 19 del quadro Certificazione Redditi – Locazioni brevi
+della Certificazione Unica 2026 qualora risulti barrata la relativa casella del punto 21 (locatore non proprietario).
+Se in possesso di più quadri della Certificazione Redditi – Locazioni brevi della Certificazione Unica 2026 o se sono compilati più righi
+dello stesso quadro, indicare la somma dei corrispettivi lordi incassati nel 2025. È comunque possibile esporre i dati anche in forma ana-
+litica indicando i redditi relativi a ciascuna locazione in più moduli.
+
+
+                                                                              53
+

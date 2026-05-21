@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE VIII - Erogazioni in natura
+Rigo C17 - Fringe benefits
+La legge di Bilancio 2025, in deroga all’art. 51, comma 3, del Tuir, stabilisce che il valore dei beni ceduti e dei servizi prestati ai lavoratori
+dipendenti, nonché delle somme erogate o rimborsate ai medesimi lavoratori dai datori di lavoro per il pagamento delle utenze domesti-
+che del servizio idrico integrato, dell’energia elettrica, del gas naturale, delle spese per l’affitto della prima casa ovvero per gli interessi
+sul mutuo relativo alla prima casa, non concorre al reddito di lavoro dipendente, entro il limite complessivo di euro 1.000 (o di euro
+2.000 per i lavoratori dipendenti con figli fiscalmente a carico).
+In relazione alle spese rimborsate, il contribuente non potrà beneficiare delle agevolazioni previste, quali, ad esempio, la detrazione, per
+l’abitazione principale, per gli interessi passivi dei mutui o dei canoni di locazione, in quanto queste ultime, poiché oggetto di rimborso,
+non possono essere considerate rimaste a carico del lavoratore.
+Il superamento dei limiti sopra indicati comporta la concorrenza dell’intero ammontare alla determinazione del reddito tassabile secondo
+le modalità ordinarie e non soltanto della quota parte eccedente detti limiti.
+Colonna 1 (Benefit base): indicare l’importo riportato nel punto 474 della CU 2026.
+Colonna 2 (Con figli fiscalmente a carico): indicare l’importo riportato nel punto 475 della CU 2026.
+
+          In presenza di più modelli di Certificazione Unica non conguagliati o di modelli di Certificazione Unica non conguagliati
+          e altri conguagliati occorre compilare tanti moduli quante sono le Certificazioni Uniche in possesso del contribuente.
+
+        Per ulteriori approfondimenti si rinvia alla circolare n. 5/E del 7 marzo 2024 e alla circolare n. 4/E del 16 maggio 2025.
+
+
+Rigo C18 - Esenzione fiscale per somme corrisposte ai neoassunti in relazione a fabbricati
+La legge di Bilancio 2025 ha introdotto un regime transitorio di esenzione dalle imposte sui redditi in favore dei lavoratori dipendenti as-
+sunti a tempo indeterminato dal 1° gennaio 2025 al 31 dicembre 2025.
+L’esenzione concerne, per i primi due anni a decorrere dalla data di assunzione, nel limite di 5.000 euro annui, le somme erogate diret-
+tamente dai datori di lavoro, o rimborsate da essi ai lavoratori dipendenti, per il pagamento dei canoni di locazione e delle spese di
+manutenzione dei fabbricati presi in locazione dai medesimi lavoratori.
+Il beneficio spetta a condizione che i summenzionati lavoratori abbiano percepito un reddito da lavoro dipendente non superiore a 35.000
+euro nell’anno precedente alla data di assunzione a tempo indeterminato e abbiano trasferito la residenza nel comune della sede di lavoro
+e che tale comune sia distante più di 100 chilometri dal comune di precedente residenza.
+Le spese erogate e/o rimborsate dal datore di lavoro riguardano l’immobile,situato nel Comune di lavoro, oggetto di un contratto di loca-
+zione, intestato al lavoratore, regolarmente registrato e si tratti di spese sostenute a decorrere dalla data di assunzione.
+In relazione alle spese erogate e/o rimborsate, il contribuente non potrà beneficiare delle agevolazioni previste per le medesime spese,
+quali, ad esempio, la detrazione prevista per i canoni di locazione o la detrazione prevista per interventi di recupero del patrimonio edilizio
+e di riqualificazione energetica degli edifici.
+Infine, in caso di superamento del limite di 5.000 euro annui, l’eccedenza concorre alla determinazione del reddito di lavoro dipendente
+Nella colonna (Welfare aziendale canoni e spese di manutenzione) del rigo C18 riportare l’importo indicato nel punto 476 della Certi-
+ficazione Unica 2026.
+Presenza di più Certificazioni
+1) In presenza di più modelli di Certificazione Unica non conguagliati indicare nella colonna (Welfare aziendale canoni e spese di
+   manutenzione) del rigo C18 la somma degli importi indicati nel punto 476 di ciascuna Certificazione;
+2) In presenza di una Certificazione Unica che conguaglia tutti i precedenti modelli di Certificazione Unica, nella colonna (Welfare
+   aziendale canoni e spese di manutenzione) del rigo C18 va riportato esclusivamente il dato indicato nella Certificazione Unica ri-
+   lasciata dal sostituto che ha effettuato il conguaglio (punto 476);
+3) In presenza di una Certificazione Unica che conguaglia solo alcuni modelli di Certificazione Unica, per la compilazione della co-
+   lonna (Welfare aziendale canoni e spese di manutenzione) del rigo C18 vanno seguite le istruzioni sopra fornite per i modelli di
+   Certificazione Unica non conguagliati, tenendo presente che la Certificazione Unica rilasciata dal sostituto che ha effettuato il congua-
+   glio sostituisce i modelli di Certificazione Unica conguagliati.
+
+        Per ulteriori approfondimenti si rinvia alla circolare n. 4/E del 16 maggio 2025.
+
+
+8. QUADRO D - Altri redditi (redditi di capitale, lavoro autonomo e redditi diversi)
+Nel quadro D vanno indicati i redditi di capitale, i redditi di lavoro autonomo e i redditi diversi.
+Righi da D3 a D5
+Alcuni redditi di lavoro autonomo e diversi (ad esempio i compensi per attività di lavoro autonomo occasionale) da indicare nel quadro D
+possono essere ricavati dalla Certificazione Unica rilasciata dal sostituto d’imposta.
+I redditi diversi derivanti da sublocazione breve e da locazione breve da parte del comodatario indicati nel quadro Certificazione Reddi-
+ti-Locazioni brevi della Certificazione Unica 2026 vanno indicati nel rigo D4 indicando nella colonna “3” il codice 10, tranne nel caso in cui
+nel corso del 2025 sono stati locati più di 4 appartamenti. In tal caso il comodatario non può utilizzare il modello 730.
+Nella tabella seguente sono indicati i righi del quadro D nei quali vanno esposti i redditi in relazione alla “Causale” presente nel punto 1
+della Certificazione Unica 2026 – Lavoro autonomo.
+
+
+                                                                       48
+

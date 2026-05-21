@@ -1,0 +1,118 @@
+COD.                                         COD.                                          COD.                                   COD.                                      COD.
+COM.    COMUNE                      PROV.    COM.    COMUNE                        PROV.   COM.    COMUNE                 PROV.   COM.    COMUNE                    PROV.   COM.    COMUNE                      PROV.
+
+
+C147   CASTELL'AZZARA                   GR   C285   CAULONIA                          RC   C422   CEGGIA                   VE     C560   CERZETO                     CS     C707   CINISELLO BALSAMO             MI
+C148   CASTELLAZZO BORMIDA              AL   C286   CASTELVETRANO                     TP   C424   CEGLIE MESSAPICA         BR     C561   CESA                        CE     C708   CINISI                        PA
+C149   CASTELLAZZO NOVARESE             NO   C287   CASTELVETRO DI MODENA             MO   C426   CELANO                   AQ     C563   CESANA BRIANZA              LC     C709   CINO                          SO
+C152   CASTELLEONE DI SUASA             AN   C288   CASTELVETRO PIACENTINO            PC   C428   CELENZA SUL TRIGNO       CH     C564   CESANA TORINESE             TO     C710   CINQUEFRONDI                  RC
+C153   CASTELLEONE                      CR   C289   CASTEL VISCARDO                   TR   C429   CELENZA VALFORTORE       FG     C565   CESANO BOSCONE              MI     C711   CINTANO                       TO
+C154   CASTELLERO                       AT   C290   CASTELVISCONTI                    CR   C430   CELICO                   CS     C566   CESANO MADERNO              MB     C712   CINTE TESINO                  TN
+C155   CASTELLETTO CERVO                BI   C291   CASTEL VOLTURNO                   CE   C432   CELLA MONTE              AL     C567   CESARA                      VB     C713   CINTO EUGANEO                 PD
+C156   CASTELLETTO D'ERRO               AL   C292   CASTENASO                         BO   C435   CELLA DATI               CR     C568   CESARO'                     ME     C714   CINTO CAOMAGGIORE             VE
+C157   CASTELLETTO DI BRANDUZZO         PV   C293   CASTENEDOLO                       BS   C436   CELLAMARE                BA     C569   CESATE                      MI     C715   CINZANO                       TO
+C158   CASTELLETTO D'ORBA               AL   C294   CHATILLON                         AO   C437   CELLARA                  CS     C573   CESENA                      FC     C716   CIORLANO                      CE
+C160   CASTELLETTO MERLI                AL   C296   CASTIGLIONE DEI PEPOLI            BO   C438   CELLARENGO               AT     C574   CESENATICO                  FC     C717   SANTA MARIA DEL CEDRO         CS
+C161   CASTELLETTO MOLINA               AT   C297   CASTIGLIONE DI SICILIA            CT   C439   CELLATICA                BS     C576   CESINALI                    AV     C718   CIPRESSA                      IM
+C162   CASTELLETTO MONFERRATO           AL   C298   CASTIGLIONE MESSER MARINO         CH   C440   CELLE ENOMONDO           AT     C577   CESIOMAGGIORE               BL     C719   CIRCELLO                      BN
+C165   CASTELLETTO STURA                CN   C300   CASTIGLIONE OLONA                 VA   C441   CELLE DI MACRA           CN     C578   CESIO                       IM     C722   CIRIE'                        TO
+C166   CASTELLETTO SOPRA TICINO         NO   C301   CASTIGLIONE COSENTINO             CS   C442   CELLE DI SAN VITO        FG     C580   CESSALTO                    TV     C723   CIRIGLIANO                    MT
+C167   CASTELLETTO UZZONE               CN   C302   CASTIGLIONE CHIAVARESE            GE   C443   CELLE LIGURE             SV     C581   CESSANITI                   VV     C724   CIRIMIDO                      CO
+C169   CASTELLI                         TE   C303   CASTIGLIONE DI GARFAGNANA         LU   C444   CELLE DI BULGHERIA       SA     C582   CESSAPALOMBO                MC     C725   CIRO'                         KR
+C172   CASTELLINA IN CHIANTI            SI   C304   CASTIGLIONE D'ADDA                LO   C446   CELLENO                  VT     C583   CESSOLE                     AT     C726   CIRO' MARINA                  KR
+C173   CASTELLINALDO D'ALBA             CN   C306   CASTIGLIONE DEL GENOVESI          SA   C447   CELLERE                  VT     C584   CETARA                      SA     C727   CIS                           TN
+C174   CASTELLINA MARITTIMA             PI   C307   CASTIGLIONE TORINESE              TO   C448   CELLINO SAN MARCO        BR     C585   CETO                        BS     C728   CISANO BERGAMASCO             BG
+C175   CASTELLINO DEL BIFERNO           CB   C308   CASTIGLIONE A CASAURIA            PE   C449   CELLINO ATTANASIO        TE     C587   CETONA                      SI     C729   CISANO SUL NEVA               SV
+C176   CASTELLINO TANARO                CN   C309   CASTIGLIONE DEL LAGO              PG   C453   CENADI                   CZ     C588   CETRARO                     CS     C730   CISERANO                      BG
+C177   CASTELLIRI                       FR   C310   CASTIGLIONE DELLA PESCAIA         GR   C456   CENATE SOPRA             BG     C589   CEVA                        CN     C732   CISLAGO                       VA
+C178   CASTELLO DEL MATESE              CE   C311   COLLEDARA                         TE   C457   CENATE SOTTO             BG     C591   CEVO                        BS     C733   CISLIANO                      MI
+C181   CASTELVECCANA                    VA   C312   CASTIGLIONE DELLE STIVIERE        MN   C458   CENCENIGHE AGORDINO      BL     C593   CHALLAND-SAINT-ANSELME      AO     C735   CISON DI VALMARINO            TV
+C183   CASTEL CONDINO                   TN   C313   CASTIGLIONE D'ORCIA               SI   C459   CENE                     BG     C594   CHALLAND-SAINT-VICTOR       AO     C738   CISSONE                       CN
+C184   CASTELLO D'AGOGNA                PV   C314   CASTIGLIONE FALLETTO              CN   C461   CENESELLI                RO     C595   CHAMBAVE                    AO     C739   CISTERNA D'ASTI               AT
+C185   CASTELLO D'ARGILE                BO   C315   CASTIGLIONE IN TEVERINA           VT   C463   CENGIO                   SV     C596   CHAMPDEPRAZ                 AO     C740   CISTERNA DI LATINA            LT
+C186   CASTELLO DELL'ACQUA              SO   C316   CASTIGLIONE MESSER RAIMONDO       TE   C466   CENTALLO                 CN     C598   CHARVENSOD                  AO     C741   CISTERNINO                    BR
+C187   CASTELLO DI BRIANZA              LC   C317   CASTIGLIONE TINELLA               CN   C469   CENTO                    FE     C599   CHERASCO                    CN     C742   CITERNA                       PG
+C188   CASTELLO DI CISTERNA             NA   C318   CASTIGLION FIBOCCHI               AR   C470   CENTOLA                  SA     C600   CHEREMULE                   SS     C743   CITTADELLA                    PD
+C189   CASTELLO-MOLINA DI FIEMME        TN   C319   CASTIGLION FIORENTINO             AR   C471   CENTURIPE                EN     C604   CHIALAMBERTO                TO     C744   CITTA' DELLA PIEVE            PG
+C190   CASTELLO DI GODEGO               TV   C321   CASTIGNANO                        AP   C472   CENTRACHE                CZ     C605   CHIAMPO                     VI     C745   CITTA' DI CASTELLO            PG
+C194   CASTELLO TESINO                  TN   C322   CASTILENTI                        TE   C474   CEPAGATTI                PE     C606   CHIANCHE                    AV     C746   CITTADUCALE                   RI
+C195   CASTELLUCCHIO                    MN   C323   CASTINO                           CN   C476   CEPPALONI                BN     C608   CHIANCIANO TERME            SI     C747   CITTANOVA                     RC
+C197   CASTELMAURO                      CB   C324   CASTIONE DELLA PRESOLANA          BG   C478   CEPPO MORELLI            VB     C609   CHIANNI                     PI     C749   CITTAREALE                    RI
+C198   CASTELLUCCIO DEI SAURI           FG   C325   CASTIONE ANDEVENNO                SO   C479   CEPRANO                  FR     C610   CHIANOCCO                   TO     C750   CITTA' SANT'ANGELO            PE
+C199   CASTELLUCCIO INFERIORE           PZ   C327   CASTIONS DI STRADA                UD   C480   CERAMI                   EN     C612   CHIARAMONTE GULFI           RG     C751   CITTIGLIO                     VA
+C200   CASTELVERRINO                    IS   C329   CASTIRAGA VIDARDO                 LO   C481   CERANESI                 GE     C613   CHIARAMONTI                 SS     C752   CIVATE                        LC
+C201   CASTELLUCCIO SUPERIORE           PZ   C330   CASTO                             BS   C482   CERANO D'INTELVI         CO     C614   CHIARANO                    TV     C755   CIVEZZA                       IM
+C202   CASTELLUCCIO VALMAGGIORE         FG   C331   CASTORANO                         AP   C483   CERANO                   NO     C615   CHIARAVALLE                 AN     C756   CIVEZZANO                     TN
+C203   CASTEL MADAMA                    RM   C332   CASTREZZATO                       BS   C484   CERANOVA                 PV     C616   CHIARAVALLE CENTRALE        CZ     C757   CIVIASCO                      VC
+C204   CASTEL MAGGIORE                  BO   C334   CASTRI DI LECCE                   LE   C485   CERASO                   SA     C618   CHIARI                      BS     C758   CIVIDALE DEL FRIULI           UD
+C205   CASTELMAGNO                      CN   C335   CASTRIGNANO DE' GRECI             LE   C486   CERCEMAGGIORE            CB     C619   CHIAROMONTE                 PZ     C759   CIVIDATE AL PIANO             BG
+C206   CASTELMARTE                      CO   C336   CASTRIGNANO DEL CAPO              LE   C487   CERCENASCO               TO     C620   CHIAUCI                     IS     C760   CIVIDATE CAMUNO               BS
+C207   CASTELMASSA                      RO   C337   CASTRO                            BG   C488   CERCEPICCOLA             CB     C621   CHIAVARI                    GE     C763   CIVITA                        CS
+C208   CASTEL MELLA                     BS   C338   CASTRO DEI VOLSCI                 FR   C489   CERCHIARA DI CALABRIA    CS     C623   CHIAVENNA                   SO     C764   CIVITACAMPOMARANO             CB
+C209   CASTELMEZZANO                    PZ   C339   CASTROCARO TERME E TERRA DEL SOLE FC   C492   CERCHIO                  AQ     C624   CHIAVERANO                  TO     C765   CIVITA CASTELLANA             VT
+C210   CASTELMOLA                       ME   C340   CASTROCIELO                       FR   C493   CERCINO                  SO     C625   CHIENES .KIENS.             BZ     C766   CIVITA D'ANTINO               AQ
+C211   CASTEL MORRONE                   CE   C341   CASTROFILIPPO                     AG   C494   CERCIVENTO               UD     C627   CHIERI                      TO     C767   LANUVIO                       RM
+C213   CASTELNOVETTO                    PV   C342   ENNA                              EN   C495   CERCOLA                  NA     C628   CHIESA IN VALMALENCO        SO     C768   CIVITALUPARELLA               CH
+C214   CASTELNUOVO DI CEVA              CN   C343   CASTRONNO                         VA   C496   CERDA                    PA     C629   CHIESANUOVA                 TO     C769   CIVITANOVA DEL SANNIO         IS
+C215   CASTELNOVO BARIANO               RO   C344   CASTRONOVO DI SICILIA             PA   C497   CERES                    TO     C630   CHIES D'ALPAGO              BL     C770   CIVITANOVA MARCHE             MC
+C216   CASTELNUOVO                      TN   C345   CASTRONUOVO DI SANT'ANDREA        PZ   C498   CEREA                    VR     C631   CHIESINA UZZANESE           PT     C771   CIVITAQUANA                   PE
+C217   CASTELNOVO DEL FRIULI            PN   C346   CASTROPIGNANO                     CB   C500   CEREGNANO                RO     C632   CHIETI                      CH     C772   DURONIA                       CB
+C218   CASTELNOVO DI SOTTO              RE   C347   CASTROREALE                       ME   C501   CERENZIA                 KR     C633   CHIEUTI                     FG     C773   CIVITAVECCHIA                 RM
+C219   CASTELNOVO NE' MONTI             RE   C348   CASTROREGIO                       CS   C502   CERESARA                 MN     C634   CHIEVE                      CR     C774   CIVITELLA IN VAL DI CHIANA    AR
+C220   CASTELNUOVO BOZZENTE             CO   C349   CASTROVILLARI                     CS   C503   CERESETO                 AL     C635   CHIGNOLO D'ISOLA            BG     C776   CIVITELLA MESSER RAIMONDO     CH
+C222   CASTELNUOVO DELLA DAUNIA         FG   C351   CATANIA                           CT   C504   CERESOLE ALBA            CN     C637   CHIGNOLO PO                 PV     C777   CIVITELLA DI ROMAGNA          FC
+C223   CASTELNUOVO PARANO               FR   C352   CATANZARO                         CZ   C505   CERESOLE REALE           TO     C638   CHIOGGIA                    VE     C778   CIVITELLA ALFEDENA            AQ
+C224   CASTELNUOVO DI FARFA             RI   C353   CATENANUOVA                       EN   C506   CERETE                   BG     C639   CHIOMONTE                   TO     C779   CIVITELLA CASANOVA            PE
+C225   CASTELNUOVO DEL GARDA            VR   C354   CATIGNANO                         PE   C507   CERRETO GRUE             AL     C640   CHIONS                      PN     C780   CIVITELLA D'AGLIANO           VT
+C226   CASTELNUOVO BELBO                AT   C356   CATTOLICA ERACLEA                 AG   C508   CERETTO LOMELLINA        PV     C641   CHIOPRIS VISCONE            UD     C781   CIVITELLA DEL TRONTO          TE
+C227   CASTELNUOVO BERARDENGA           SI   C357   CATTOLICA                         RN   C509   CERGNAGO                 PV     C648   CHITIGNANO                  AR     C782   CIVITELLA PAGANICO            GR
+C228   CASTELNUOVO BOCCA D'ADDA         LO   C359   CAUTANO                           BN   C510   CERIALE                  SV     C649   CHIUDUNO                    BG     C783   CIVITELLA ROVETO              AQ
+C229   CASTELNUOVO BORMIDA              AL   C360   CAVA MANARA                       PV   C511   CERIANA                  IM     C650   CHIUPPANO                   VI     C784   CIVITELLA SAN PAOLO           RM
+C230   CASTELNUOVO CALCEA               AT   C361   CAVA DE' TIRRENI                  SA   C512   CERIANO LAGHETTO         MB     C651   CHIURO                      SO     C785   CIVO                          SO
+C231   CASTELNUOVO CILENTO              SA   C363   CAVAGLIA'                         BI   C513   CERIGNALE                PC     C652   CHIUSA .KLAUSEN.            BZ     C787   CLAINO CON OSTENO             CO
+C232   CASTELNUOVO DON BOSCO            AT   C364   CAVAGLIETTO                       NO   C514   CERIGNOLA                FG     C653   CHIUSA DI PESIO             CN     C789   UBIALE CLANEZZO               BG
+C235   CASTELNUOVO DI CONZA             SA   C365   CAVAGLIO D'AGOGNA                 NO   C515   CERISANO                 CS     C654   CHIUSA SCLAFANI             PA     C790   CLAUT                         PN
+C236   CASTELNUOVO DI GARFAGNANA        LU   C369   CAVAGNOLO                         TO   C516   CERMENATE                CO     C655   CHIUSA DI SAN MICHELE       TO     C791   CLAUZETTO                     PN
+C237   CASTELNUOVO DI PORTO             RM   C370   CAVAION VERONESE                  VR   C517   CERMIGNANO               TE     C656   CHIUSAFORTE                 UD     C792   CLAVESANA                     CN
+C240   CASTELNUOVO MAGRA                SP   C372   CAVALESE                          TN   C518   CERRETO LAZIALE          RM     C657   CHIUSANICO                  IM     C793   CLAVIERE                      TO
+C241   CASTELNUOVO NIGRA                TO   C375   CAVALLERLEONE                     CN   C520   CERNOBBIO                CO     C658   CHIUSANO D'ASTI             AT     C794   CLES                          TN
+C242   CASTELNUOVO RANGONE              MO   C376   CAVALLERMAGGIORE                  CN   C521   CERNUSCO LOMBARDONE      LC     C659   CHIUSANO DI SAN DOMENICO    AV     C795   CLETO                         CS
+C243   CASTELNUOVO SCRIVIA              AL   C377   CAVALLINO                         LE   C523   CERNUSCO SUL NAVIGLIO    MI     C660   CHIUSAVECCHIA               IM     C796   CLIVIO                        VA
+C244   CASTELNUOVO VAL DI CECINA        PI   C378   CAVALLIRIO                        NO   C524   CERRETO D'ESI            AN     C661   CHIUSDINO                   SI     C800   CLUSONE                       BG
+C245   CASTELPAGANO                     BN   C380   CAVARENO                          TN   C525   CERRETO SANNITA          BN     C662   CHIUSI                      SI     C801   COASSOLO TORINESE             TO
+C246   CASTELPETROSO                    IS   C381   CAVARGNA                          CO   C527   CERRETO DI SPOLETO       PG     C663   CHIUSI DELLA VERNA          AR     C803   COAZZE                        TO
+C247   CASTELPIZZUTO                    IS   C382   CAVARIA CON PREMEZZO              VA   C528   CERRETO D'ASTI           AT     C665   CHIVASSO                    TO     C804   COAZZOLO                      AT
+C248   CASTELPLANIO                     AN   C383   CAVARZERE                         VE   C529   CERRETO GUIDI            FI     C668   CIANCIANA                   AG     C806   COCCAGLIO                     BS
+C250   CASTELPOTO                       BN   C384   CAVASO DEL TOMBA                  TV   C530   CERRETTO LANGHE          CN     C669   CANOSSA                     RE     C807   COCCONATO                     AT
+C251   CASTELRAIMONDO                   MC   C385   CAVASSO NUOVO                     PN   C531   CERRINA MONFERRATO       AL     C670   CROCETTA DEL MONTELLO       TV     C810   COCQUIO-TREVISAGO             VA
+C252   CASTEL RITALDI                   PG   C387   CAVATORE                          AL   C532   CERRIONE                 BI     C672   CIBIANA DI CADORE           BL     C811   COCULLO                       AQ
+C253   CASTEL ROCCHERO                  AT   C388   JESOLO                            VE   C533   CERRO TANARO             AT     C673   CICAGNA                     GE     C812   CODEVIGO                      PD
+C254   CASTELROTTO .KASTELRUTH.         BZ   C389   CAVAZZO CARNICO                   UD   C534   CERRO AL VOLTURNO        IS     C674   CICALA                      CZ     C813   CODEVILLA                     PV
+C255   CASTEL ROZZONE                   BG   C390   CAVE                              RM   C536   CERRO AL LAMBRO          MI     C675   CICCIANO                    NA     C814   CODIGORO                      FE
+C259   CASTEL SAN GIORGIO               SA   C392   CAVEDAGO                          TN   C537   CERRO MAGGIORE           MI     C676   CICERALE                    SA     C815   CODOGNE'                      TV
+C261   CASTEL SAN GIOVANNI              PC   C393   CAVEDINE                          TN   C538   CERRO VERONESE           VR     C677   CICILIANO                   RM     C816   CODOGNO                       LO
+C262   CASTEL SAN LORENZO               SA   C394   CAVENAGO D'ADDA                   LO   C539   CERSOSIMO                PZ     C678   CICOGNOLO                   CR     C817   CODROIPO                      UD
+C263   CASTEL SAN NICCOLO'              AR   C395   CAVENAGO DI BRIANZA               MB   C540   CERTALDO                 FI     C679   CICONIO                     TO     C818   CODRONGIANOS                  SS
+C265   CASTEL SAN PIETRO TERME          BO   C396   CAVERNAGO                         BG   C541   CERTOSA DI PAVIA         PV     C680   CIGLIANO                    VC     C819   COGGIOLA                      BI
+C266   CASTEL SAN PIETRO ROMANO         RM   C398   CAVEZZO                           MO   C542   CERVA                    CZ     C681   CIGLIE'                     CN     C820   COGLIATE                      MB
+C267   CASTELSANTANGELO SUL NERA        MC   C400   CAVIZZANA                         TN   C543   CERVARA DI ROMA          RM     C684   CIGOGNOLA                   PV     C821   COGNE                         AO
+C268   CASTEL SANT'ANGELO               RI   C404   CAVOUR                            TO   C544   CERVARESE SANTA CROCE    PD     C685   CIGOLE                      BS     C823   COGOLETO                      GE
+C269   CASTEL SANT'ELIA                 VT   C405   CAVRIAGO                          RE   C545   CERVARO                  FR     C686   CILAVEGNA                   PV     C824   COGOLLO DEL CENGIO            VI
+C270   CASTEL SAN VINCENZO              IS   C406   CAVRIANA                          MN   C547   CERVASCA                 CN     C689   CIMADOLMO                   TV     C826   COGORNO                       GE
+C271   CASTELSARACENO                   PZ   C407   CAVRIGLIA                         AR   C548   CERVATTO                 VC     C691   CIMBERGO                    BS     C829   COLAZZA                       NO
+C272   CASTELSARDO                      SS   C408   CAZZAGO SAN MARTINO               BS   C549   CERVENO                  BS     C695   CIMINA'                     RC     C835   COLERE                        BG
+C273   CASTELSEPRIO                     VA   C409   CAZZAGO BRABBIA                   VA   C550   CERVERE                  CN     C696   CIMINNA                     PA     C836   COLFELICE                     FR
+C274   CASTELSPINA                      AL   C410   CAZZANO SANT'ANDREA               BG   C551   CERVESINA                PV     C697   CIMITILE                    NA     C838   COLI                          PC
+C275   CASTELTERMINI                    AG   C412   CAZZANO DI TRAMIGNA               VR   C552   CERVETERI                RM     C698   TAVERNOLE SUL MELLA         BS     C839   COLICO                        LC
+C276   CASTELVECCHIO DI ROCCA BARBENA   SV   C413   CECCANO                           FR   C553   CERVIA                   RA     C699   CIMOLAIS                    PN     C841   COLLALTO SABINO               RI
+C278   CASTELVECCHIO CALVISIO           AQ   C414   CECIMA                            PV   C554   CERVICATI                CS     C700   CIMONE                      TN     C844   COLLARMELE                    AQ
+C279   CASTELVECCHIO SUBEQUO            AQ   C415   CECINA                            LI   C555   CERVIGNANO D'ADDA        LO     C701   CINAGLIO                    AT     C845   COLLAZZONE                    PG
+C280   CASTELVENERE                     BN   C417   CEDEGOLO                          BS   C556   CERVIGNANO DEL FRIULI    UD     C702   CINETO ROMANO               RM     C846   COLLE SANNITA                 BN
+C282   VERRES                           AO   C418   CEDRASCO                          SO   C557   CERVINARA                AV     C703   CINGIA DE' BOTTI            CR     C847   COLLE DI VAL D'ELSA           SI
+C283   CASTELVETERE SUL CALORE          AV   C420   CEFALA' DIANA                     PA   C558   CERVINO                  CE     C704   CINGOLI                     MC     C848   COLLE UMBERTO                 TV
+C284   CASTELVETERE IN VAL FORTORE      BN   C421   CEFALU'                           PA   C559   CERVO                    IM     C705   CINIGIANO                   GR     C850   COLLEBEATO                    BS
+
+
+
+                                                                                                             - IV -
+

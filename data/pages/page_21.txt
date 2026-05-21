@@ -1,0 +1,148 @@
+                                                 MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ESEMPI DI COMPILAZIONE PROSPETTO DEI FAMILIARI A CARICO
+
+ESEMPIO 1
+Si consideri il caso di un contribuente con quattro figli a carico:
+ un figlio nato a febbraio 2003 che ha più di 21 anni ma meno di 30 per tutto il 2025 e per cui spetta la detrazione per figli a carico per
+  tutto l’anno;
+ un figlio nato a giugno 2004 che compie 21 anni a giugno 2025 e per cui spetta la detrazione per figli a carico per 7 mesi;
+ un altro figlio nato a gennaio 2022 che compie tre anni a gennaio 2025 e per cui non ha diritto alla detrazione per figli a carico per tutto
+  il 2025;
+ un ultimo figlio nato a marzo 2025 per cui non spetta alcuna detrazione per figli a carico.
+
+     FAMILIARI A CARICO
+                                                                                                                                                             detrazione         n. mesi
+                                                                                      CODICE FISCALE                                                                        detrazione figli
+                                                                                                                                       mesi                     100%           età da 21
+ BARRARE LA CASELLA                                           (il codice del coniuge va indicato anche se non fiscalmente a carico)   a carico       %    affidamento figli e inferiore a 30
+ C = Coniuge                     1                       5                                                                            6
+                                 X
+
+
+
+
+                             1   C CONIUGE                   X X X X X X X X X X XXXXXX
+ F1 = Primo figlio
+ F = Figlio
+                                             3
+ G = Ascendente
+                                 X
+
+
+
+
+                                                                                                                                                 7           8                 10
+                             2   F1 PRIMO
+                                    FIGLIO D                 Y Y Y Y Y Y Y Y Y Y YYYYYY                                                   12         50                             12
+ D = Figlio con disabilità
+ P = Altri familiari
+                                         2       4                                                                                                                                                NUMERO
+      non ascendenti
+                                 X
+
+
+
+
+                             3       F   G   D       P       ZZZZZZZZZZZZZZZZ                                                             12         50                             7          FIGLI IN AFFIDO
+                                                                                                                                                                                               PREADOTTIVO
+                                                                                                                                                                                                A CARICO DEL
+                                                                                                                                                                                               CONTRIBUENTE
+                                 X
+
+
+
+
+                             4       F   G   D       P       HHHHHHHHHHHHHHHH                                                             12         50
+                                 X
+
+
+
+
+                             5       F   G   D       P       K K K K K K K K K K KKKKKK                                                   10         50
+
+
+
+
+ESEMPIO 2
+Si consideri il caso di un contribuente con quattro figli a carico:
+ un figlio con disabilità nato a novembre 1992 che compie 33 anni a novembre 2025 e per cui spetta la detrazione per figli a carico per
+  tutto l’anno;
+ un figlio nato a giugno 1993 che compie 32 anni a giugno 2025 e per cui non spetta alcuna detrazione per figli a carico;
+ un figlio nato a luglio 1995 che compie 30 anni a luglio 2025 e per cui spetta la detrazione per figli a carico per 6 mesi;
+ un figlio nato a gennaio 1998 che ha più di 21 anni ma meno di 30 per tutto il 2025 e per cui spetta la detrazione per figli a carico per
+  tutto l’anno.
+
+     FAMILIARI A CARICO
+                                                                                      CODICE FISCALE                                                         detrazione         n. mesi
+                                                                                                                                                                100%        detrazione figli
+                                                                                                                                       mesi                                    età da 21
+ BARRARE LA CASELLA                                           (il codice del coniuge va indicato anche se non fiscalmente a carico)   a carico       %    affidamento figli e inferiore a 30
+ C = Coniuge                     1                       5                                                                            6
+                                 X
+
+
+
+
+                             1   C CONIUGE                   X X X X X X X X X X XXXXXX
+ F1 = Primo figlio
+ F = Figlio
+                                             3
+ G = Ascendente
+                                             X
+
+
+
+
+                                                                                                                                                 7           8                 10
+                             2   F1 PRIMO
+                                    FIGLIO D                 Y Y Y Y Y Y Y Y Y Y YYYYYY                                                   12         50                             12
+ D = Figlio con disabilità
+ P = Altri familiari
+                                         2       4                                                                                                                                                NUMERO
+      non ascendenti
+                                 X
+
+
+
+
+                             3       F   G   D       P       ZZZZZZZZZZZZZZZZ                                                             12         50                                        FIGLI IN AFFIDO
+                                                                                                                                                                                               PREADOTTIVO
+                                                                                                                                                                                                A CARICO DEL
+                                                                                                                                                                                               CONTRIBUENTE
+                                 X
+
+
+
+
+                             4       F   G   D       P       HHHHHHHHHHHHHHHH                                                             12         50                             6
+                                 X
+
+
+
+
+                             5       F   G   D       P       K K K K K K K K K K KKKKKK                                                   12         50                             12
+
+
+
+3. Dati del sostituto d’imposta
+Il contribuente è tenuto a indicare i dati del sostituto d’imposta che dovrà provvedere al conguaglio. I contribuenti possessori di redditi di
+lavoro dipendente, pensione o reddito assimilato a quello di lavoro dipendente possono rilevare tali dati dalla Certificazione Unica con-
+segnata dal sostituto di imposta (il dipendente di società estera deve indicare i dati relativi alla sede della stabile organizzazione in Italia
+che effettua le ritenute).
+Le informazioni sono presenti nella sezione dalla Certificazione Unica riservata ai “Dati relativi al datore di lavoro, ente pensionistico o altro
+sostituto d’imposta”. Nella casella “codice sede” va riportato il codice indicato nel punto 11 della Certificazione Unica – Sezione
+Dati Anagrafici se la stessa casella risulta compilata.
+Se il sostituto che dovrà effettuare i conguagli è diverso da quello che ha rilasciato la Certificazione Unica, i dati vanno richiesti al nuovo
+sostituto. Nel caso di dichiarazione congiunta vanno indicati i dati del sostituto del dichiarante, mentre nel modello del coniuge dichiarante
+non va compilato il riquadro. Nel caso di dichiarazione presentata per conto di altri vanno indicati i dati del sostituto del minore o del tu-
+telato o del rappresentato, mentre nel modello del rappresentante o tutore non va compilato il riquadro. Nel caso di dichiarazione presen-
+tata per conto del contribuente deceduto i dati del sostituto non sono mai presenti, neanche nel modello dell’erede.
+La casella “Mod. 730 dipendenti senza sostituto” deve essere barrata dal contribuente che si trova nelle seguenti condizioni:
+ non ha un sostituto d’imposta che sia tenuto a effettuare il conguaglio o non vuole avvalersi di tale possibilità;
+ presenta il Mod. 730 a un centro di assistenza fiscale (Caf-dipendenti) o a un professionista abilitato o il modello 730 precompilato di-
+  rettamente all’Agenzia delle entrate.
+
+
+                                                                                                           21
+

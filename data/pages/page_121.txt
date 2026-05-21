@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+da soggetti che hanno l’obbligo di effettuare le ritenute alla fonte, nonché i ratei di stipendio o di pensione, non devono essere dichiarati
+anche se percepiti dagli eredi o dai legatari.
+I redditi percepiti dagli eredi o dai legatari devono essere determinati secondo le disposizioni proprie della categoria di appartenenza (con
+riferimento al defunto) e sono assoggettati a tassazione separata.
+I curatori di eredità giacente e gli amministratori di eredità devolute sotto condizione sospensiva o in favore di nascituri non ancora con-
+cepiti devono indicare in questa sezione i menzionati redditi di cui all’art. 7, comma 3, del Tuir, i quali, se il chiamato all’eredità è persona
+fisica o non è noto, sono in via provvisoria tassati separatamente con l’aliquota stabilita per il primo scaglione di reddito, salvo conguaglio
+dopo l’accettazione dell’eredità.
+Ciò premesso, compilare il rigo M5, indicando:
+ nella colonna 1 (Tipo):
+   – il codice ‘1’, in caso di utili e di altri proventi equiparati di natura qualificata corrisposti da imprese residenti in Italia o residenti o do-
+     miciliate in Stati o Territori a regime fiscale non privilegiato prodotti fino all’esercizio in corso al 31 dicembre 2007;
+   – il codice ‘2’, in caso di utili e di altri proventi equiparati di natura qualificata provenienti da imprese o enti residenti o localizzati in
+     Paesi o Territori a regime fiscale privilegiato;
+   – il codice ‘3’, in caso di utili e di altri proventi equiparati di natura non qualificata provenienti da imprese o enti residenti o localizzati
+     in Paesi o Territori a regime fiscale privilegiato, i cui titoli non sono negoziati in mercati regolamentati;
+   – il codice ‘4’, per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 in caso di utili e di altri proventi prodotti fino all’eser-
+     cizio in corso al 31 dicembre 2007 che andrebbero indicati con il codice 2, per i quali sia stato dimostrato il rispetto, fin dal primo pe-
+     riodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir e sia stato rilasciato parere
+     favorevole dall’Agenzia delle Entrate a seguito di interpello probatorio;
+   – il codice ‘5’, per gli altri redditi di capitale;
+   – il codice ‘6’, per redditi di lavoro autonomo non esercitato abitualmente o derivanti dall’assunzione di obblighi di fare, non fare o per-
+     mettere;
+   – il codice ‘7’, per redditi derivanti da rapporti di collaborazione coordinata e continuativa, escluse le indennità di fine rapporto che non
+     devono essere indicate nella dichiarazione dei redditi;
+   – il codice ‘8’, per i redditi, già maturati in capo al defunto e percepiti nel 2025 dagli eredi o dai legatari a causa di morte degli aventi
+     diritto, derivanti dall’utilizzazione economica di opere dell’ingegno e di invenzioni industriali e simili da parte dell’autore o inventore
+     (brevetti, disegni e modelli ornamentali e di utilità, know-how, libri e articoli per riviste o giornali, ecc.);
+   – il codice ‘9’, per i redditi derivanti dall’attività di levata di protesti esercitata dai segretari comunali;
+   – il codice ‘10’, per gli altri redditi percepiti nel 2025, ad esclusione dei redditi fondiari, d’impresa e derivanti dall’esercizio di arti e pro-
+     fessioni e dei redditi già elencati ai precedenti codici;
+   – il codice ‘11’, per gli utili e gli altri proventi equiparati corrisposti da imprese residenti in Italia o in Stati a regime fiscale non privilegiato
+     prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2007 e fino all’esercizio in corso al 31 dicembre 2016;
+   – il codice ‘12’, in caso di utili e di altri proventi, che andrebbero indicati con il codice 2, per i quali sia stato dimostrato il rispetto, fin
+     dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir per i soggetti
+     di cui all'art. 11, comma 2, della legge n. 212 del 2000 e sia stato rilasciato parere favorevole dall’Agenzia delle Entrate a seguito di
+     interpello probatorio, prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2007 e fino all’esercizio in corso al
+     31 dicembre 2016;
+   – il codice ‘13’ in caso di utili e di altri proventi equiparati corrisposti da imprese residenti in Italia ovvero residenti in Stati aventi un re-
+     gime fiscale non privilegiato, formatisi con utili prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2016 e fino
+     all’esercizio in corso al 31 dicembre 2017;
+   – il codice ‘14’ per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 in caso di utili e di altri proventi che andrebbero in-
+     dicati con il codice 2, per i quali sia stato dimostrato il rispetto, fin dal primo periodo di possesso della partecipazione, della condizione
+     di cui al comma 2, lett. b, dell’art. 47-bis del Tuir e sia stato rilasciato parere favorevole dall’Agenzia delle entrate a seguito di interpello
+     probatorio, formatisi con utili prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2016 e fino all’esercizio in
+     corso al 31 dicembre 2017;
+   – il codice ‘15’ in caso di utili e di altri proventi, che andrebbero indicati con il codice 2, per i quali il contribuente intenda far valere la
+     sussistenza sin dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir
+     per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 qualora non abbiano presentato l’istanza di interpello probatorio
+     ovvero, avendola presentata, non abbiano ricevuto risposta favorevole, formatisi con utili prodotti a partire dall’esercizio successivo a
+     quello in corso al 31 dicembre 2016 e fino all’esercizio in corso al 31 dicembre 2017;
+ nella colonna 2 (Anno), l’anno di apertura della successione;
+ nella colonna 3 (Reddito), il reddito percepito, al lordo della quota dell’imposta sulle successioni proporzionale al credito indicato nella
+   relativa dichiarazione;
+ nella colonna 4 (Quota imposta sulle successioni), la quota dell’imposta sulle successioni;
+ nella colonna 5 (Ritenute), le ritenute d’acconto relative ai redditi dichiarati;
+ nella colonna 6 (Opzione tassazione ordinaria), barrare la casella in caso di opzione per la tassazione ordinaria.
+Per quanto riguarda l’esposizione dei redditi derivanti da utili di partecipazioni, si fa riferimento alle istruzioni del rigo D1.
+Si ricorda che per gli emolumenti arretrati per prestazioni di lavoro dipendente e per le indennità per la cessazione di rapporti di collabora-
+zione coordinata e continuativa o di lavoro a progetto che gli eredi devono indicare nella presente sezione, l’Agenzia delle entrate provvede
+a iscrivere a ruolo l’imposta dovuta senza applicazione degli interessi e delle sanzioni (ovvero a operare i rimborsi spettanti) e ad applicare
+la tassazione ordinaria se più favorevole per il contribuente. Per gli altri redditi, invece, può essere esercitata l’opzione per la tassazione
+ordinaria (es.: indennità per la cessazione di rapporti di agenzia delle persone fisiche, per la cessazione da funzioni notarili, ecc.).
+
+
+                                                                          121
+

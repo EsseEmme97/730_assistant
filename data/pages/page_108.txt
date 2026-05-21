@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE II - Credito d’imposta per il reintegro delle anticipazioni sui fondi pensione e sottoconti di PEPP
+I contribuenti che aderiscono alle forme pensionistiche complementari e che sono titolari di sottoconti di PEPP possono richiedere, per
+determinate esigenze (ad esempio spese sanitarie a seguito di gravissime situazioni e acquisto della prima casa), un’anticipazione delle
+somme relative alla posizione individuale maturata. Sulle somme anticipate è applicata una ritenuta a titolo d’imposta.
+Le anticipazioni possono essere reintegrate, a scelta dell’aderente, in qualsiasi momento anche mediante contribuzioni annuali eccedenti
+il limite di 5.164,57 euro. Tale versamento contributivo ha lo scopo di ricostituire la posizione individuale esistente all’atto dell’anticipazio-
+ne. La reintegrazione può avvenire in unica soluzione o mediante contribuzioni periodiche.
+Sulle somme eccedenti il predetto limite, corrispondenti alle anticipazioni reintegrate, è riconosciuto un credito d’imposta pari all’imposta
+pagata al momento della fruizione dell’anticipazione, proporzionalmente riferibile all’importo reintegrato.
+Chi aderisce deve rendere un’espressa dichiarazione al fondo con la quale dispone se e per quale somma la contribuzione debba inten-
+dersi come reintegro. La comunicazione deve essere resa entro il termine di presentazione della dichiarazione dei redditi relativa all’anno
+in cui è effettuato il reintegro. Il credito d’imposta spetta solo con riferimento alle somme qualificate come reintegro nel senso sopra de-
+scritto. Per approfondimenti si vedano il decreto legislativo 5 dicembre 2005, n. 252, la circolare n. 70 del 18 dicembre 2007, e la risposta
+ad interpello n. 193 del 14 aprile 2022 dell’Agenzia delle Entrate.
+Rigo G3
+Colonna 1 (Anno anticipazione): indicare l’anno in cui è stata percepita l’anticipazione delle somme relative alla posizione contributiva
+individuale maturata.
+Colonna 2 (Reintegro totale/parziale): indicare uno dei seguenti codici relativi alla misura del reintegro:
+ codice 1 se l’anticipazione è stata reintegrata totalmente;
+ codice 2 se l’anticipazione è stata reintegrata solo in parte.
+Colonna 3 (Somma reintegrata): indicare l’importo che è stato versato nel 2025 per reintegrare l’anticipazione percepita.
+Colonna 4 (Residuo precedente dichiarazione): indicare il credito d’imposta che non ha trovato capienza nell’imposta che risulta dalla
+precedente dichiarazione, indicato nel rigo 134 del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025 o nel rigo RN47, col. 13, del
+Mod. REDDITI PF 2025.
+Colonna 5 (Credito anno 2025): indicare l’importo del credito d’imposta spettante con riferimento alla somma reintegrata.
+Colonna 6 (di cui compensato in F24): indicare il credito d’imposta utilizzato in compensazione nel modello F24 fino alla data di pre-
+sentazione della dichiarazione.
+
+SEZIONE III - Credito d’imposta per redditi prodotti all’estero
+Questa sezione è riservata ai contribuenti che hanno percepito redditi in un Paese estero nel quale sono state pagate imposte a titolo de-
+finitivo per le quali chi presta l’assistenza fiscale può riconoscere un credito d’imposta. Si considerano pagate a titolo definitivo le imposte
+che non possono essere più rimborsate. Pertanto, non vanno indicate in questo rigo, ad esempio, le imposte pagate in acconto o in via
+provvisoria e quelle per le quali è prevista la possibilità di rimborso totale o parziale.
+Le imposte da indicare in questa sezione sono quelle divenute definitive a partire dal 2025 (se non sono state già indicate nella dichiara-
+zione precedente) fino al termine di presentazione del 730/2026, anche se riferite a redditi percepiti negli anni precedenti.
+Per maggiori dettagli riguardo la disciplina dei crediti d’imposta per i redditi prodotti all’estero, in particolare in merito alla documentazione
+da conservare ai fini della verifica della detrazione e quella idonea a dimostrare l’avvenuto pagamento delle imposte all’estero, si rinvia
+alla circolare n. 9/E del 5 marzo 2015.
+Rigo G4
+Colonna 1 (Codice Stato estero): indicare il codice dello Stato estero nel quale è stato prodotto il reddito, rilevabile dalla tabella n. 10
+presente in Appendice. Per i redditi indicati nella Certificazione Unica il dato è rilevabile dal punto 377 della stessa certificazione.
+Colonna 2 (Anno): indicare l’anno d’imposta in cui è stato prodotto il reddito all’estero. Se il reddito è stato prodotto nel 2025 indicare
+“2025”. Per i redditi indicati nella Certificazione Unica il dato è rilevabile dal punto 378 della stessa certificazione.
+Colonna 3 (Reddito estero): indicare il reddito prodotto all’estero che ha concorso a formare il reddito complessivo in Italia. Se questo
+è stato prodotto nel 2025 va riportato il reddito già indicato nei quadri C e D del 730/2026 per il quale compete il credito. In questo caso
+non devono essere compilate le colonne 5, 6, 7, 8 e 9 del rigo G4. Per i redditi indicati nella Certificazione Unica il dato è rilevabile dal
+punto 379 della stessa certificazione.
+Colonna 4 (Imposta estera): indicare le imposte pagate all’estero divenute definitive a partire dal 2025 e fino alla data di presentazione
+del 730/2026 per le quali non si è già usufruito del relativo credito d’imposta nelle precedenti dichiarazioni. Ad esempio, se per redditi pro-
+dotti all’estero nel 2023 nello Stato A, è stata pagata un’imposta complessiva di 300 euro, diventata definitiva per 200 euro entro il 31 di-
+cembre 2024 (già riportata nel rigo G4 del modello 730/2025) e per 100 euro entro il 31 dicembre 2025, nella colonna 4 di questo rigo G4
+deve essere indicato l’importo di 100 euro, relativo alla sola imposta divenuta definitiva nel 2025. Per i redditi indicati nella Certificazione
+Unica il dato è rilevabile dal punto 380 della stessa certificazione. Si precisa che se il reddito prodotto all’estero ha concorso solo in parte
+alla formazione del reddito complessivo in Italia anche l’imposta estera va ridotta in misura corrispondente.
+Colonna 5 (Reddito complessivo): indicare il reddito complessivo relativo all’anno d’imposta indicato in colonna 2, aumentato even-
+tualmente dei crediti d’imposta sui fondi comuni e dei crediti d’imposta sui dividendi (se ancora in vigore nell’anno di produzione del red-
+dito). Per l’anno 2024 l’importo è dato dall’ammontare indicato nel rigo 11 del Mod. 730-3/2025 o dal risultato della seguente formula: rigo
+RN1 (col. 2 – col. 3) + col. 5 del Mod. REDDITI PF 2025.
+Colonna 6 (Imposta lorda): indicare l’imposta lorda italiana relativa all’anno d’imposta riportato in colonna 2. Per l’anno 2024 il dato si
+trova nel rigo RN5 del Mod. REDDITI PF 2025 o nel rigo 16 del Mod. 730-3/2025.
+Colonna 7 (Imposta netta): indicare l’imposta netta italiana relativa all’anno d’imposta indicato in colonna 2. Per l’anno 2024 il dato si
+trova nel rigo RN26, colonna 2, del Mod. REDDITI PF 2025 o nel rigo 50 del Mod. 730-3/2025.
+
+
+                                                                      108
+

@@ -1,0 +1,79 @@
+                                         MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ per l’acquisto o l’assegnazione di immobili facenti parte di edifici ristrutturati;
+ per la sistemazione del verde (bonus verde);
+ per il recupero o restauro della facciata degli edifici esistenti (bonus facciate);
+ per l’installazione di impianti fotovoltaici connessi alla rete elettrica e l’installazione dei sistemi di accumulo integrati negli impianti foto-
+  voltaici;
+ per l’installazione di impianti fotovoltaici da parte delle comunità energetiche cui aderiscono i condomini;
+
+          Non possono essere indicate in questa sezione le spese sostenute nel 2025 che sono state indicate con i codici da 13
+          a 16, 19, 20 e da 26 a 28 nella Comunicazione per l’esercizio delle opzioni di cessione o sconto e relative alle detrazioni
+          spettanti per gli interventi di ristrutturazione edilizia, recupero o restauro della facciata degli edifici, riduzione del ri-
+          schio sismico, installazione di impianti solari fotovoltaici. Dal 17 febbraio 2023 non è più possibile fruire dello sconto
+          in fattura o della cessione del credito derivante dal Superbonus e dagli altri bonus edilizi, fatte salve le specifiche de-
+          roghe e fatte salve le spese per barriere architettoniche per cui era possibile fruire dello sconto o cedere la relativa de-
+          trazione fino al 31 dicembre 2023. A partire dal 30 marzo 2024 (data di entrata in vigore del D.L. n. 39/2024) non è più
+          possibile fruire dello sconto in fattura e della cessione del credito anche per le spese sostenute per barriere architet-
+          toniche, fatte salve le specifiche deroghe (per maggiori dettagli si veda la voce d’appendice “Superbonus – Deroghe
+          al divieto di cessione o sconto”).
+
+             TABELLA DI RACCORDO TRA I CODICI DEL MODELLO DI COMUNICAZIONE ONLINE CESSIONE O SCONTO E 730/2026
+                                                                                         CODICI DEL MODELLO              CODICI RECUPERO
+                                                        ARTICOLI
+                INTERVENTI                                                              COMUNICAZIONE ONLINE           DEL PATRIMONIO EDILIZIO
+                                                 DECRETO-LEGGE N. 34/2020
+                                                                                         CESSIONE O SCONTO               (Righi da E41 a E43)
+
+                                                                                                    13                                    5
+
+             Interventi antisismici                Art. 119 - Comma 4 e 4-bis                       14                                 6e8
+
+                                                                                                    15                                 7e9
+                                                                                                                                         18
+                                                                                                                            (quota spesa fino a 20 Kw)
+                                                Art. 119 - Comma 16-bis e 16-ter                    16
+                                                                                                                                         19
+          Impianti solari fotovoltaici                                                                                 (quota spesa oltre i 20 Kw e fino a 200)
+               e altri interventi                     Art. 119 - Comma 5                            19                                   16
+
+                                                      Art. 119 - Comma 6                            20                                   17
+
+                                                                                                    26                                   10
+         Acquisto di unità immobiliari
+                                                      Art. 119 - Comma 4
+                antisismiche
+                                                                                                    27                                   11
+
+            Abbattimento barriere
+               architettoniche                       Art. 119 - Commi 2 e 4                         28                                   20
+
+
+
+
+Spese sostenute per la ristrutturazione di immobili
+La detrazione spetta in relazione alle spese sostenute per i seguenti interventi di recupero del patrimonio edilizio:
+ interventi di manutenzione straordinaria sulle singole unità immobiliari residenziali di qualsiasi categoria catastale, anche rurali e sulle
+  loro pertinenze;
+ interventi di manutenzione ordinaria e straordinaria sulle parti comuni di edifici residenziali;
+ interventi di restauro e risanamento conservativo;
+ interventi necessari alla ricostruzione o al ripristino dell’immobile danneggiato a seguito di eventi calamitosi, a condizione che sia stato
+  dichiarato lo stato di emergenza;
+ interventi finalizzati alla cablatura degli edifici, al contenimento dell’inquinamento acustico, all’adozione di misure di sicurezza statica e
+  antisismica degli edifici, all’esecuzione di opere interne;
+ interventi relativi alla realizzazione di autorimesse o posti auto pertinenziali, anche a proprietà comune;
+ ulteriori interventi quali, ad esempio, quelli di bonifica dall’amianto o quelli finalizzati alla prevenzione di atti illeciti da parte di terzi o al-
+  l’eliminazione delle barriere architettoniche, oppure interventi di esecuzione di opere volte ad evitare gli infortuni domestici;
+ interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione;
+ interventi finalizzati al recupero o al restauro delle facciate degli edifici esistenti (bonus facciate).
+La detrazione spetta anche in relazione alle spese sostenute per gli interventi finalizzati al conseguimento di risparmi energetici, compre-
+sa l’installazione di impianti basati sull’impiego delle fonti rinnovabili di energia, tra i quali rientrano gli impianti fotovoltaici per la produ-
+zione di energia elettrica.
+Le spese rimborsate e/o erogate dal datore di lavoro, indicate nella sezione “Rimborsi di beni e servizi non soggetti a tassazione - art. 51
+Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 95, non possono essere computate tra le spese per le quali sono
+previste le detrazioni per interventi di recupero del patrimonio edilizio e di riqualificazione energetica degli edifici.
+
+
+
+                                                                              77
+

@@ -1,0 +1,38 @@
+               PARTITI POLITICI AMMESSI AL BENEFICIO DELLA DESTINAZIONE VOLONTARIA
+                                   DEL DUE PER MILLE DELL’IRPEF
+
+                         PARTITO POLITICO                               CODICE
+
+Azione                                                                    S48
+Campobase                                                                 S56
+Centro Democratico                                                        A10
+Coraggio Italia                                                           A52
+Democrazia Cristiana con Rotondi                                          A58
+Democrazia Solidale – Demo. S                                             A41
+Europa Verde - Verdi                                                      B30
+Fratelli d’Italia – Alleanza Nazionale                                    C12
+Italia dei Valori                                                         C31
+Italia Viva                                                               C46
+Lega Nord per l’Indipendenza della Padania                                D13
+Lega per Salvini Premier                                                  D43
+L’Italia c’è                                                              D57
+Movimento Associativo Italiani all’Estero – MAIE                          E14
+Movimento 5 Stelle                                                        E54
+Movimento politico Forza Italia                                           F15
+Noi Moderati                                                              E50
+Partito Autonomista Trentino Tirolese                                     K18
+Partito Democratico                                                       M20
+Partito Socialista Italiano                                               R22
++ Europa                                                                  R45
+Possibile                                                                 S36
+Radicali italiani                                                         S47
+Sinistra Italiana                                                         T44
+Stella Alpina                                                             U37
+Sud chiama Nord                                                           U55
+Südtiroler Volkspartei                                                    W26
+UDC – Unione di Centro                                                    Y29
+Unione Sudamericana Emigrati Italiani                                     Z38
+Union Valdôtaine                                                          Y27
+Verdi del Sudtirolo                                                       Y60
+Volt Italia                                                               Y59
+

@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+La casella “Mod. 730 dipendenti senza sostituto” va barrata anche se si sta presentando la dichiarazione per il contribuente deceduto
+che nel 2025 ha percepito redditi di lavoro dipendente, redditi di pensione e/o alcuni redditi assimilati a quelli di lavoro dipendente.
+In tali casi non vanno compilati gli altri campi della presente sezione.
+Per ulteriori informazioni vedi nella Parte I il paragrafo “Chi può presentare il Mod. 730”.
+
+4. Firma della dichiarazione
+Questo riquadro contiene:
+ la casella dove indicare il numero dei modelli compilati. Se sono stati compilati moduli ulteriori rispetto al Modello base, seguire le istru-
+  zioni fornite nella parte II, nel paragrafo “Modelli aggiuntivi”;
+ la casella da barrare nel caso in cui si intenda richiedere al Caf o al professionista abilitato di essere informato su eventuali comunica-
+  zioni dell’Agenzia delle Entrate relative a irregolarità nella liquidazione della dichiarazione presentata. Nel caso di dichiarazione con-
+  giunta l’eventuale scelta deve essere effettuata da entrambi i coniugi. Chi presenta la dichiarazione per conto di altri può barrare la ca-
+  sella indifferentemente in uno dei due modelli 730. Il Caf o il professionista deve informare il contribuente di volere o meno effettuare
+  tale servizio utilizzando le apposite caselle della ricevuta Mod. 730-2 e nel prospetto di liquidazione deve barrare la casella posta in
+  alto per comunicare tale decisione all’Agenzia delle Entrate;
+ lo spazio riservato alla sottoscrizione della dichiarazione.
+
+5. QUADRO A - Redditi dei terreni
+Il reddito dei terreni si distingue in reddito dominicale e reddito agrario. Il proprietario del terreno o il titolare di altro diritto reale è tenuto a
+dichiarare sia il reddito dominicale sia il reddito agrario, nel caso in cui lo stesso svolga direttamente l’attività agricola. Se l’attività agricola
+è esercitata da un’altra persona, il reddito dominicale deve essere dichiarato, comunque, dal proprietario, mentre il reddito agrario deve
+essere dichiarato da chi svolge l’attività agricola.
+Al riguardo, si ricorda che il reddito dominicale è costituito dalla parte dominicale del reddito medio ordinario ritraibile dal terreno attra-
+verso l'esercizio delle attività agricole di cui all'art. 32 del Tuir; mentre il reddito agrario è costituito dalla parte del reddito medio ordinario
+dei terreni imputabile al capitale d'esercizio e al lavoro di organizzazione impiegati nell'esercizio delle attività agricole di cui all' articolo
+2135 del codice civile (artt. 27 e 32 del Tuir).
+Si ricorda che, fino all’emanazione del decreto di cui all’art. 32, comma 3-bis, del Tuir, il reddito agrario ed il reddito dominicale delle colture
+prodotte utilizzando immobili oggetto di censimento al catasto dei fabbricati di cui all’art. 32, comma 2, lett. b-bis) del TUIR, è determinato
+mediante l’applicazione alla superficie della particella catastale su cui insiste l’immobile della tariffa d’estimo più alta in vigore nella pro-
+vincia in cui è censita la particella, incrementata del 400 per cento (art. 28, comma 4-ter e art. 34, comma 4-bis, del TUIR).
+Deve utilizzare questo quadro:
+ chi è proprietario o possiede a titolo di enfiteusi, usufrutto o altro diritto reale, terreni situati nel territorio dello Stato per cui è prevista
+  l’iscrizione in catasto con attribuzione di rendita. In caso di usufrutto o altro diritto reale il titolare della sola “nuda proprietà” non deve
+  dichiarare il terreno;
+ l’affittuario che esercita l’attività agricola nei fondi in affitto e l’associato nei casi di conduzione associata. In questo caso deve essere
+  compilata solo la colonna relativa al reddito agrario. L’affittuario deve dichiarare il reddito agrario a partire dalla data in cui ha effetto il
+  contratto;
+ il socio, il partecipante dell’impresa familiare o il titolare d’impresa agricola individuale non in forma d’impresa familiare che conduce il
+  fondo. Se questi contribuenti non possiedono il terreno a titolo di proprietà, enfiteusi, usufrutto o altro diritto reale, va compilata solo la
+  colonna del reddito agrario.
+
+         Per individuare le attività agricole vedere in Appendice la voce “Attività agricole”.
+
+
+Non vanno dichiarati in questo quadro i terreni situati all’estero e quelli dati in affitto per usi non agricoli (ad es. per una cava o una
+miniera), in quanto costituiscono redditi diversi e, pertanto, vanno indicati nel rigo D4 del quadro D.
+Non vanno dichiarati, in quanto non producono reddito dominicale e agrario:
+ i terreni che costituiscono pertinenze di fabbricati urbani, per esempio giardini, cortili ecc.;
+ i terreni, parchi e giardini aperti al pubblico o la cui conservazione è riconosciuta di pubblico interesse dal Ministero per i beni e le attività cul-
+  turali purché il proprietario non abbia ricavato alcun reddito dalla loro utilizzazione per tutto il periodo d’imposta. Tale circostanza deve essere
+  comunicata all’ufficio dell’Agenzia delle Entrate entro tre mesi dalla data in cui la proprietà è stata riconosciuta di pubblico interesse.
+Agroenergie
+La produzione e cessione di energia elettrica e calorica da fonti rinnovabili agroforestali, sino a 2.400.000 kWh anno, e fotovoltaiche, sino
+a 260.000 kWh anno, nonché di carburanti ottenuti da produzioni vegetali provenienti prevalentemente dal fondo e di prodotti chimici de-
+rivanti da prodotti agricoli provenienti prevalentemente dal fondo effettuate dagli imprenditori agricoli, costituiscono attività connesse ai
+sensi dell’articolo 2135, terzo comma, del codice civile e si considerano produttive di reddito agrario (articolo 1, comma 423, della legge
+n. 266 del 2005, come modificato dall’articolo 1 comma 910, della legge 28 dicembre 2015, n. 208). Pertanto, nelle ipotesi descritte, il re-
+lativo reddito deve essere indicato nel presente quadro A.
+Nel caso in cui, invece, la produzione di energia oltrepassi i limiti sopra riportati, in luogo del Mod. 730 va presentato il modello REDDITI
+Persone fisiche 2026, compilandolo secondo le relative istruzioni.
+Terreni esenti Imu
+Nel caso di terreni non affittati, sul reddito dominicale l’Imu sostituisce l’Irpef e le relative addizionali, mentre il reddito agrario continua ad
+essere assoggettato alle ordinarie imposte sui redditi. Pertanto, chi presta l’assistenza fiscale calcolerà il reddito dei terreni non affittati
+
+
+                                                                          22
+

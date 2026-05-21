@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ nella colonna 2 (Numero modello), se sono stati compilati più moduli, il numero del modulo nel quale è stato indicato il reddito per-
+  cepito tramite pignoramento presso terzi;
+ nella colonna 3 (Ritenute a tassazione ordinaria) l’ammontare delle ritenute subite da parte del terzo erogatore relative a redditi da
+  assoggettare a tassazione ordinaria;
+ nella colonna 4 (Altre ritenute) l’ammontare delle ritenute subite da parte del terzo erogatore relative a redditi da assoggettare a tas-
+  sazione diversa da quella ordinaria.
+
+16. QUADRO T - Plusvalenze di natura finanziaria
+Questo quadro va compilato per indicare i redditi derivanti dalle cessioni di partecipazioni non qualificate, obbligazioni e altri strumenti
+che generano plusvalenze di cui all’art. 67, comma 1, lett. da c)-bis a c)-quinquies del Tuir, nonché le plusvalenze derivanti dalle cessioni
+di partecipazioni qualificate, di cui all’art. 67, comma 1, lett. c) del Tuir.
+In particolare, le sezioni I, II, III, IV e V, vanno utilizzate dal contribuente per inserire i dati utili al calcolo dell’imposta sostitutiva sulle plu-
+svalenze.
+Ai fini del pagamento dell’imposta sostitutiva utilizzare il codice tributo “1100” sia per le plusvalenze di cui all’art. 67, comma 1, lett. da c-
+bis) a c-quinquies) del Tuir, sia per le plusvalenze di cui all’art. 67, comma 1, lett. c) del Tuir realizzate dal 1° gennaio 2025.
+Nel quadro vanno, inoltre, indicati i dati relativi alla rideterminazione del valore delle partecipazioni, quote o diritti non negoziati nei mercati
+regolamentati, per i quali il valore di acquisto è stato rideterminato ai sensi dell’art. 2 del decreto-legge 24 dicembre 2002, n. 282 e suc-
+cessive modificazioni.
+
+SEZIONE I - Plusvalenze assoggettate ad imposta sostitutiva del 20%
+Questa sezione va compilata per dichiarare le plusvalenze e gli altri redditi diversi di natura finanziaria indicati nell’art. 67, comma 1, let-
+tere da c-bis) a c-quinquies), del Tuir, realizzati a decorrere dal 1° gennaio 2012 e fino al 30 giugno 2014, per i quali è dovuta l’imposta
+sostitutiva nella misura del 20 per cento.
+In questa sezione vanno, altresì, dichiarate le plusvalenze e gli altri redditi diversi di natura finanziaria realizzati fino alla data del 31 di-
+cembre 2011, per i quali è dovuta l’imposta sostitutiva nella misura del 12,50 per cento; in tal caso, nei righi T1 e T2, i corrispettivi ed i
+costi vanno riportati per il 62,50 per cento del loro ammontare.
+Ai fini dell’individuazione delle plusvalenze e dei redditi diversi di natura finanziaria prodotti in Italia dai soggetti non residenti si veda la
+voce di Appendice “Plusvalenze e redditi diversi di natura finanziaria dei soggetti non residenti”.
+Per la determinazione della base imponibile l’art. 68, comma 6, del Tuir, prevede che le plusvalenze sono costituite dalla differenza tra il
+corrispettivo percepito (ovvero la somma o il valore normale dei beni rimborsati) ed il costo (ovvero il valore d’acquisto), aumentato di
+ogni onere inerente alla loro produzione, compresa l’imposta di successione e donazione, le spese notarili, le commissioni d’intermedia-
+zione, ecc., ad eccezione degli interessi passivi.
+
+         Per ulteriori approfondimenti si rinvia alla voce di Appendice “Plusvalenze: criteri di determinazione della base imponibile (art. 68 Tuir)”.
+
+
+I righi da T1 a T6 devono essere utilizzati dal contribuente per indicare i dati utili al calcolo dell’imposta sostitutiva sulle plusvalenze e
+altri redditi diversi derivanti da partecipazioni non qualificate e da titoli non partecipativi, certificati, valute, metalli preziosi, crediti pecuniari
+e altri strumenti finanziari, i cui corrispettivi siano stati percepiti nel corso del presente periodo d’imposta con riferimento a plusvalenze e
+altri redditi diversi di natura finanziaria realizzati fino al 30 giugno 2014.
+Nel rigo T1, colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi derivanti dalla cessione di partecipazioni non qualifi-
+cate, dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi, ad eccezione delle cessioni
+aventi ad oggetto partecipazioni il cui costo sia stato rideterminato ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-
+legge n. 282 del 2002 e successive modificazioni.
+Nel rigo T1, colonna 2 (Totale dei costi o dei valori di acquisto), indicare l’importo complessivo del costo fiscalmente riconosciuto dei
+titoli, valute, metalli preziosi o rapporti. Per i metalli preziosi, in mancanza della documentazione attestante il costo di acquisto, indicare
+il 75 per cento dell’importo del relativo corrispettivo indicato nella colonna 1.
+La casella di colonna 1 (Costo rideterminato) del rigo T2 va barrata nel caso in cui un soggetto abbia provveduto alla rideterminazione
+del costo delle partecipazioni ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive
+modificazioni. La casella di colonna 2 (Costo affrancato) del rigo T2 va barrata nel caso in cui il contribuente si sia avvalso dell’opzione
+per l’affrancamento dei plusvalori di cui all’art. 2, comma 29, del decreto-legge n. 138 del 2011.
+Nel rigo T2, colonna 3 (Corrispettivo), indicare l’importo del corrispettivo derivante dalla singola cessione di partecipazioni non qualifi-
+cate, dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi e nel rigo T2, colonna 4 (Costo
+o valore di acquisto rideterminato o affrancato), indicare il relativo costo fiscalmente riconosciuto.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, va com-
+          pilato un rigo per ogni singola cessione.
+
+Si ricorda che nel caso di rideterminazione del valore d’acquisto di partecipazioni, in società non quotate, qualificate e non qua-
+lificate, effettuata con perizia giurata di stima, l’assunzione del valore “rideterminato” – in luogo del costo del valore d’acquisto
+– non consente il realizzo di minusvalenze. Inoltre, in occasione di cessioni delle partecipazioni rivalutate, il confronto tra il cor-
+rispettivo di vendita e il valore di perizia non può dar luogo a minusvalenze fiscalmente rilevanti. Ciò vale anche nell’ipotesi di
+rideterminazione parziale del costo della partecipazione.
+
+
+                                                                          126
+

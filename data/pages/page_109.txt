@@ -1,0 +1,70 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 8 (Credito utilizzato nelle precedenti dichiarazioni): indicare il credito eventualmente già utilizzato nelle precedenti dichia-
+razioni relativo ai redditi prodotti all’estero nell’anno indicato in colonna 2, indipendentemente dallo Stato estero di riferimento. Pertanto,
+può essere necessario compilare questa colonna se nelle precedenti dichiarazioni dei redditi è stato compilato il rigo relativo al credito
+d’imposta per redditi prodotti all’estero (quadro G, rigo G4 del Mod. 730/2025 o del Mod. 730/2024 o quadro RU o quadro CE, Sez. I del
+Fascicolo 3 del Mod. REDDITI PF 2025 o del Mod. REDDITI PF 2024).
+ Contribuenti che hanno usufruito del credito d’imposta per redditi prodotti nell’anno indicato in col. 2 nella dichiarazione dei
+   redditi relativa all’anno d’imposta 2024
+I contribuenti che hanno presentato lo scorso anno il modello 730/2025 devono compilare questa colonna se l’anno indicato in colonna
+2 corrisponde a quello indicato in colonna 2 del rigo G4 della precedente dichiarazione. In questo caso, riportare in questa colonna l’im-
+porto, relativo allo stesso anno di produzione del reddito, indicato nella colonna 2 “Totale credito utilizzato” del rigo 145 (o 146 per il co-
+niuge dichiarante) del Mod. 730-3/2025.
+I contribuenti che hanno presentato lo scorso anno il modello REDDITI PF 2025 devono compilare questa colonna se l’anno indicato in
+colonna 2 corrisponde a quello indicato in colonna 2 dei righi da CE1 a CE3 del Fascicolo 3 del modello REDDITI PF 2025. In questo
+caso riportare in questa colonna l’importo, relativo allo stesso anno di produzione del reddito, indicato nella colonna 4 dei righi CE4 e CE5
+del Fascicolo 3 del Mod. REDDITI PF 2025.
+Colonna 9 (Credito relativo allo Stato estero indicato in col. 1): indicare il credito già utilizzato nelle precedenti dichiarazioni per redditi
+prodotti nello stesso anno indicato in colonna 2 e nello Stato estero indicato in colonna 1.
+L’importo da riportare in questa colonna è già compreso in quello di colonna 8. Di conseguenza, la colonna 9 non va compilata se non ri-
+sulta compilata la colonna 8.
+La compilazione di questa colonna è necessaria quando l’imposta complessivamente pagata in uno Stato estero è diventata definitiva in
+diversi anni di imposta e pertanto si è usufruito del relativo credito d’imposta in dichiarazioni relative ad anni di imposta diversi.
+Nel caso ipotizzato nell’esempio che segue:
+                                                                                                  Imposta estera
+       Stato        Anno di produzione        Reddito prodotto        Imposta pagata        di cui resasi definitiva   di cui resasi definitiva
+       estero          del reddito               all’estero             all’estero            nel corso del 2024         nel corso del 2025
+          A                 2024                    1.000                    350                      200                        150
+
+l’importo da indicare nella colonna 9 è di 200 euro, pari al credito utilizzato nella dichiarazione relativa ai redditi del 2024 per la parte d’im-
+posta divenuta definitiva.
+Credito già utilizzato nel Mod. 730/2025
+Se nella dichiarazione Mod. 730/2025 è stato compilato un rigo G4 nel quale sono stati indicati uno Stato estero e un anno di produzione identici
+a quelli riportati in questo rigo G4, l’importo da riportare nella colonna 9 è indicato nel rigo 145 (o 146 per il coniuge) del Mod. 730-3/2025, re-
+lativo allo stesso anno di produzione del reddito, colonna 4 o 6 “Credito utilizzato”, riferita al medesimo Stato estero.
+Se i redditi sono stati prodotti in Stati differenti, per ognuno di questi è necessario compilare un distinto modello. Analogamente occorre
+procedere se le imposte pagate all’estero sono relative a redditi prodotti in anni diversi.
+
+SEZIONE IV - Credito d’imposta per gli immobili colpiti dal sisma in Abruzzo
+Questa sezione è riservata ai contribuenti colpiti dal sisma del 6 aprile 2009 in Abruzzo ai quali è stato riconosciuto, a seguito di apposita
+domanda presentata al Comune del luogo dove è situato l’immobile, un credito d’imposta per le spese sostenute per gli interventi di ri-
+parazione o ricostruzione degli immobili danneggiati o distrutti, oppure per l’acquisto di una nuova abitazione principale equivalente a
+quella distrutta.
+Rigo G5 - Abitazione principale: il credito d’imposta riconosciuto per l’abitazione principale è utilizzabile in diminuzione dell’IRPEF e ri-
+partito in 20 quote costanti relative all’anno in cui la spesa è stata sostenuta e ai successivi anni.
+Si precisa che se il credito è stato riconosciuto per la ricostruzione sia dell’abitazione principale sia delle parti comuni dell’immobile, de-
+vono essere compilati due distinti righi, utilizzando un quadro aggiuntivo.
+Colonna 1 (Codice fiscale): indicare il codice fiscale della persona che ha presentato, anche per conto del dichiarante, la domanda per
+l’accesso al contributo. La colonna non va compilata se la domanda è stata presentata dal dichiarante. Per gli interventi su parti comuni
+di edifici residenziali va indicato il codice fiscale del condominio. Per gli interventi su unità immobiliari appartenenti a cooperative edilizie
+a proprietà indivisa va indicato il codice fiscale della cooperativa.
+Colonna 2 (Numero rata): indicare il numero della rata che il contribuente utilizza per il 2025.
+Colonna 3 (Totale credito): indicare l’importo del credito d’imposta riconosciuto per gli interventi di riparazione o ricostruzione dell’abi-
+tazione principale danneggiata o distrutta, oppure per l’acquisto di una nuova abitazione equivalente all’abitazione principale distrutta.
+Colonna 4 (Residuo precedente dichiarazione): riportare il credito d’imposta per l’acquisto dell’abitazione principale che non ha trovato
+capienza nell’imposta che risulta dalla precedente dichiarazione, indicato nel rigo 133 del prospetto di liquidazione (Mod. 730-3) del Mod.
+730/2025, o quello indicato nel rigo RN47, col. 21, del Mod. REDDITI PF 2025. Se il credito d’imposta è stato riconosciuto per la ricostru-
+zione sia dell’abitazione principale sia delle parti comuni dell’immobile, il credito residuo derivante dalla precedente dichiarazione va ri-
+portato esclusivamente nel primo modulo compilato.
+Si fa presente che se la quota del credito spettante per l’anno d’imposta 2025 è superiore all’imposta netta, chi presta l’assistenza fiscale
+riporterà nel rigo 133 del Mod. 730-3 l’ammontare del credito che non ha trovato capienza e che potrà essere utilizzato dal contribuente
+nella successiva dichiarazione dei redditi.
+Rigo G6 - Altri immobili: per gli interventi riguardanti immobili diversi dall’abitazione principale spetta un credito d’imposta da ripartire,
+a scelta del contribuente in 5 o in 10 quote costanti e che non può eccedere, in ciascuno degli anni, l’imposta netta.
+Se è stato riconosciuto il credito con riferimento a più immobili deve essere compilato un rigo per ciascun immobile utilizzando quadri ag-
+giuntivi. Il credito spetta nel limite complessivo di 80.000 euro.
+
+
+                                                                       109
+

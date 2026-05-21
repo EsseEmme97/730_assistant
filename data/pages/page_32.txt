@@ -1,0 +1,70 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     fettuata l’ingiunzione di pagamento o l’intimazione di sfratto per morosità. In tali ipotesi, se il canone di locazione è stato percepito solo
+     per una parte dell’anno, va compilato un unico rigo, riportando in colonna 6 la quota di canone effettivamente percepita e indicando in
+     colonna 7 il codice 4. Se l’importo del canone di locazione è stato rinegoziato in diminuzione, nella colonna 7 “Casi particolari” va
+     indicato il codice 7. Si ricorda che se non è stato percepito alcun canone viene comunque assoggettata a tassazione la rendita catastale;
+‘5’ se l’immobile è posseduto in comproprietà ed è dato in locazione soltanto da uno o più comproprietari per la propria quota (es.
+     immobile posseduto da tre comproprietari locato dagli altri due al terzo). In questo caso nella colonna 6 va indicata soltanto la quota
+     del canone annuo che spetta al contribuente;
+‘6’ se è stato rinegoziato in diminuzione l’importo del canone di locazione dell’immobile ad uso abitativo e non è stato comunicato al-
+     l’Agenzia delle Entrate;
+‘7’ se è stato rinegoziato in diminuzione l’importo del canone di locazione dell’immobile ad uso abitativo e non è stato comunicato al-
+     l’Agenzia delle Entrate e non sono stati percepiti, in tutto o in parte, i canoni di locazione previsti dal contratto e il procedimento di
+     convalida di sfratto per morosità si è concluso entro il termine di presentazione della dichiarazione dei redditi o per i canoni non
+     percepiti dal 1° gennaio 2020, se entro il termine di presentazione della dichiarazione dei redditi è stata effettuata l’ingiunzione di pa-
+     gamento o l’intimazione di sfratto per morosità. In tali ipotesi, se il canone di locazione è stato percepito solo per una parte dell’anno,
+     va compilato un unico rigo, riportando in colonna 6 la quota di canone effettivamente percepita e indicando in colonna 7 il codice 7.
+     Si ricorda che se non è stato percepito alcun canone viene comunque assoggettata a tassazione la rendita catastale;
+‘8’ se è stato rinegoziato in diminuzione l’importo del canone di locazione dell’immobile ad uso abitativo e non è stato comunicato al-
+     l’Agenzia delle Entrate e l’immobile è posseduto in comproprietà ed è dato in locazione soltanto da uno o più comproprietari per la
+     propria quota (es. immobile posseduto da tre comproprietari locato dagli altri due al terzo). In questo caso nella colonna 6 va indicata
+     soltanto la quota del canone annuo che spetta al contribuente.
+Colonna 8 (Continuazione): barrare la casella per indicare che si tratta dello stesso fabbricato del rigo precedente.
+Colonna 9 (Codice Comune): indicare il codice catastale del Comune dove si trova l’unità immobiliare rilevabile dall’elenco ‘Codici ca-
+tastali comunali’ posto in calce all’Appendice. Se i dati del fabbricato sono indicati su più righi, il codice catastale deve essere riportato
+solo sul primo rigo del quadro B in cui il fabbricato è stato indicato.
+Colonna 11 (Cedolare secca): compilare la casella nel caso di opzione per l’applicazione della cedolare secca sulle locazioni. La casella
+può essere compilata solo in presenza delle condizioni descritte nel paragrafo “Locazioni per finalità abitative e immobili classificati nella
+categoria catastale C/1 – Cedolare secca” e nel paragrafo “Locazioni brevi per finalità abitative e anche turistiche”. La casella può essere
+compilata solo se nella colonna 2 “Utilizzo” è stato indicato uno dei seguenti codici: ‘3’ (canone libero), ‘4’ (equo canone), ‘8’ (canone con-
+cordato agevolato), ‘11’ (locazione parziale abitazione principale con canone libero), ‘12’ (locazione parziale abitazione principale con ca-
+none concordato agevolato) e ‘14’ (locazione agevolata immobile situato in Abruzzo).
+Indicare uno dei seguenti codici:
+‘1’ nel caso di locazione ordinaria “Locazioni per finalità abitative e immobili classificati nella categoria catastale C/1 – Cedolare secca”
+    e non rientrante nella classificazione delle locazioni brevi;
+‘2’ nel caso di contratto di locazione a canone libero non superiore a 30 giorni o di immobile destinato alla locazione breve (articolo 1,
+    comma 595, legge 30 dicembre 2020, n. 178), con tassazione al 21 per cento (aliquota agevolata che il contribuente può applicare su
+    un solo immobile a sua scelta);
+‘3’ nel caso di contratto di locazione a canone libero non superiore a 30 giorni o di immobile destinato alla locazione breve (articolo 1,
+    comma 595, legge 30 dicembre 2020, n. 178), con tassazione al 26 per cento.
+Se è stato indicato il codice 1, chi presta l’assistenza fiscale calcolerà sul reddito imponibile l’imposta sostitutiva con l’aliquota del 21 per
+cento o del 10 per cento.
+Si ricorda che l’esercizio dell’opzione per il regime della cedolare secca per un contratto di locazione relativo a una porzione dell’unità
+abitativa vincola all’esercizio dell’opzione per il medesimo regime anche per il reddito derivante dalla contemporanea locazione di altre
+porzioni della stessa.
+La casella può risultare compilata con i codici 2 e 3 solo in presenza dei codici 3 e 11 nella colonna 2 (Utilizzo) del rigo.
+Colonna 12 (Casi particolari IMU): indicare uno dei seguenti codici in presenza delle relative situazioni particolari riguardanti l’applica-
+zione dell’Imu:
+‘1’ fabbricato, diverso dall’abitazione principale e relative pertinenze, del tutto esente dall’Imu o per il quale non è dovuta l’Imu per il
+      2025, ma assoggettato alle imposte sui redditi. In questo caso sul reddito del fabbricato sono dovute l’Irpef e le relative addizionali
+      anche se non è concesso in locazione;
+‘2’ abitazione principale e pertinenze per le quali è dovuta l’Imu per il 2025, come nel caso di abitazione principale classificata nelle ca-
+      tegorie catastali A/1, A/8 e A/9 (“abitazioni di lusso”). Indicando questo codice, sul relativo reddito non sono dovute Irpef e addizionali
+      in quanto sostituite dall’Imu. Deve essere indicato questo codice anche per le pertinenze riferite ad abitazioni principali assoggettate
+      ad Imu;
+‘3’ immobile ad uso abitativo non locato, assoggettato ad Imu, situato nello stesso comune nel quale si trova l’immobile adibito ad abi-
+      tazione principale. In questo caso il reddito dell’immobile concorre alla formazione della base imponibile dell’Irpef e delle relative ad-
+      dizionali nella misura del 50 per cento. Si ricorda che per abitazione principale si intende quella nella quale il proprietario (o titolare
+      di altro diritto reale), o i suoi familiari dimorano abitualmente (codice 1 nella colonna 2). Sono compresi i fabbricati rurali adibiti ad
+      abitazione principale pur non presenti nel quadro B.
+Se i dati del singolo fabbricato sono esposti su più righi, la presente colonna va compilata in ciascun rigo per il quale si verifica la condi-
+zione relativa al singolo codice. Ad esempio, nel caso di immobile “di lusso” utilizzato come abitazione principale per una parte dell’anno
+e in seguito concesso in locazione, il codice 2 va indicato solo sul primo dei due righi in cui sono riportati i dati del fabbricato.
+Colonna 13 (Altri dati): indicare il codice ‘1’ nel caso di contratti di locazione a canone “concordato”, con opzione per la cedolare secca,
+relativi ad immobili ubicati nei comuni per i quali è stato deliberato, nei cinque anni precedenti il 28 maggio 2014, lo stato di emergenza
+a seguito del verificarsi di eventi calamitosi. Per i contratti stipulati nel 2020, questo codice va utilizzato solo se l’immobile si trova nei sud-
+
+
+                                                                        32
+

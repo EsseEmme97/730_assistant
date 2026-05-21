@@ -1,0 +1,66 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE V - Riduzione della pressione fiscale sul lavoro dipendente (trattamento integrativo,
+            somma che non concorre alla formazione del reddito complessivo e ulteriore detrazione)
+Dal 1° luglio 2020 è riconosciuta una somma che non concorre alla formazione del reddito complessivo, denominata “trattamento inte-
+grativo”, ai titolari di reddito di lavoro dipendente e di alcuni redditi assimilati.
+Per l’anno 2025 esso è riconosciuto nella misura di 1.200 euro ai lavoratori la cui imposta lorda, determinata tenendo conto solo dei redditi
+da lavoro dipendente e di alcuni assimilati, sia di importo superiore alle detrazioni per lavoro dipendente, diminuite dell‘importo di 75 euro
+rapportato al periodo di lavoro nell’anno e il cui reddito complessivo non sia superiore a 15.000 euro. Se le condizioni precedenti sono ri-
+spettate, ma il reddito complessivo determinato considerando per intero i redditi per cui si è fruita dell’agevolazione prevista dai regimi
+speciali per i docenti e ricercatori e i cd. “impatriati”, aumentato dei redditi assoggettati a cedolare secca sugli affitti e delle mance assog-
+gettate ad imposta sostitutiva e al netto del reddito dell’abitazione principale e delle relative pertinenze, è compreso tra 15.001 e 28.000
+euro, occorre verificare che la somma di alcune detrazioni sia maggiore dell’imposta lorda di cui al rigo 16 del 730-3. Se questa condizione
+è verificata, il trattamento integrativo è riconosciuto per un ammontare, comunque, non superiore a 1.200 euro, determinato in misura
+pari alla differenza tra la somma delle menzionate detrazioni e l’imposta lorda.
+Le detrazioni di cui occorre tener conto sono le seguenti:
+a) detrazioni per carichi di famiglia;
+b) detrazioni per lavoro dipendente e assimilati;
+c) detrazioni per interessi passivi su prestiti o mutui agrari contratti fino al 31 dicembre 2021;
+d) detrazioni per interessi passivi su mutui contratti fino al 31 dicembre 2021 per l’acquisto o la costruzione dell’unità immobiliare da adi-
+    bire ad abitazione principale;
+e) detrazioni per spese per interventi di recupero del patrimonio edilizio e di riqualificazione energetica degli edifici sostenute fino al 31
+    dicembre 2021 e rateizzate alla medesima data;
+f) tutte le detrazioni previste da altre disposizioni normative relative a spese sostenute fino al 31 dicembre 2021 e rateizzate alla medesima
+    data. Si tratta, in particolare, delle rate residue derivanti dalle detrazioni spettanti per le spese sostenute fino al 31 dicembre 2021 per:
+    a. interventi ammessi al c.d. Sisma bonus;
+    b. interventi ammessi al c.d. Bonus verde;
+    c. interventi finalizzati al recupero o al restauro delle facciate degli edifici esistenti - Bonus facciate;
+    d. interventi di acquisto e posa in opera di infrastrutture di ricarica dei veicoli alimentati ad energia elettrica;
+    e. spese per l’arredo degli immobili ristrutturati - Bonus mobili;
+    f. spese per l’arredo degli immobili giovani coppie;
+    g. spese per acquisto abitazione classe energetica A o B;
+    h. spese per interventi finalizzati al risparmio energetico – Eco bonus;
+    i. superbonus;
+    j. spese per il riscatto di periodi non coperti da contribuzione (c.d. pace contributiva).
+Alla formazione del reddito complessivo ai fini del trattamento integrativo concorrono le quote di reddito esenti dalle imposte sui redditi
+previste per i ricercatori e docenti universitari e per gli impatriati, nonché l’importo del reddito di locazione assoggettato a cedolare secca.
+Il trattamento integrativo è riconosciuto direttamente dal datore di lavoro in busta paga a partire dal mese di gennaio.
+Chi presta l’assistenza fiscale ricalcola l’ammontare del trattamento integrativo tenendo conto di tutti i redditi dichiarati e le indica nel pro-
+spetto di liquidazione, Mod. 730-3, che rilascia al dichiarante dopo avere effettuato il calcolo delle imposte.
+Pertanto, se il datore di lavoro non ha erogato, in tutto o in parte, chi presta l’assistenza fiscale riconosce l’ammontare spettante nella
+presente dichiarazione. Le agevolazioni spettanti sono riconosciute nella presente dichiarazione anche se il datore di lavoro non riveste
+la qualifica di sostituto d’imposta.
+Se dal calcolo effettuato da chi presta l’assistenza fiscale, le agevolazioni risultano, in tutto o in parte, non spettanti, l’ammontare ricono-
+sciuto dal datore di lavoro in mancanza dei presupposti previsti, viene recuperato con la presente dichiarazione.
+
+          Per consentire a chi presta l’assistenza fiscale di calcolare correttamente il trattamento integrativo, tutti i lavoratori di-
+          pendenti (codice 2, 3, 4, 8 o 9 nella colonna 1 dei righi da C1 a C3) devono compilare il rigo C14.
+
+Somma che non concorre alla formazione del reddito complessivo e ulteriore detrazione
+La legge di Bilancio 2025 ha stabilito che ai titolari di reddito di lavoro dipendente di cui all'articolo 49 del Tuir, con esclusione di quelli indicati
+alla lettera a) del comma 2 del medesimo articolo, che hanno un reddito complessivo non superiore a 20.000 euro è riconosciuta una som-
+ma, che non concorre alla formazione del reddito, determinata applicando al reddito di lavoro dipendente del contribuente la percentuale
+corrispondente di seguito indicata:
+a) 7,1 per cento, se il reddito di lavoro dipendente non è superiore a 8.500 euro;
+b) 5,3 per cento, se il reddito di lavoro dipendente è superiore a 8.500 euro ma non a 15.000 euro;
+c) 4,8 per cento, se il reddito di lavoro dipendente è superiore a 15.000 euro.
+Ai soli fini dell'individuazione della percentuale applicabile, la norma prevede che il reddito di lavoro dipendente venga rapportato all'in-
+tero anno.
+Nel caso in cui il reddito complessivo sia superiore a 20.000 euro ma non superiore a 40.000 euro, la legge di Bilancio 2025 riconosce, ai
+titolari di lavoro dipendente di cui all’articolo 49 del Tuir, ad eccezione dei percettori di redditi da pensione, una ulteriore detrazione dall’im-
+posta lorda.
+
+
+                                                                          44
+

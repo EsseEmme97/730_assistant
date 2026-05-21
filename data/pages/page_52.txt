@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo D3 - Redditi derivanti da attività assimilate al lavoro autonomo
+Nel presente rigo devono essere indicati i redditi derivanti da altre attività di lavoro autonomo, che essendo carenti di alcune peculiarità
+proprie del lavoro autonomo, sono definite come assimilate.
+Per tali compensi sono previste delle detrazioni dall’imposta lorda che, se spettanti, verranno riconosciute dal soggetto che presta l’assi-
+stenza fiscale. Queste detrazioni, infatti, sono teoriche poiché la loro determinazione dipende dalla situazione reddituale del contribuente
+(vedere la tabella 8 riportata dopo l’Appendice).
+Nella colonna (Altri dati) indicare il codice ‘5’ che identifica i redditi prodotti in euro dai residenti a Campione d’Italia se si hanno i requisiti
+per fruire di tale agevolazione.
+Nella colonna 1 (tipo di reddito) indicare il tipo di reddito contraddistinto dal codice:
+‘1’ per i proventi che derivano dall’utilizzazione economica di opere dell’ingegno e di invenzioni industriali e simili da parte dell’autore o
+    inventore (brevetti, disegni e modelli ornamentali e di utilità, know-how, libri e articoli per riviste o giornali, ecc.), vale a dire i compensi,
+    compresi i canoni, relativi alla cessione di opere e invenzioni, tutelate dalle norme sul diritto d’autore, conseguiti anche in via occa-
+    sionale, salvo che rientrino nell’oggetto proprio dell’attività. Questi proventi sono contraddistinti dalla lettera “B” nel punto 1 “Causale”
+    della Certificazione Unica 2026 – Lavoro autonomo;
+‘2’ per i compensi che derivano dall’attività di levata dei protesti esercitata dai segretari comunali. Questi compensi sono contraddistinti
+    dalla lettera “E” nel punto 1 “Causale” della Certificazione Unica 2026 – Lavoro autonomo;
+‘3’ per i redditi che derivano dai contratti di associazione in partecipazione e di cointeressenza agli utili se l’apporto è costituito esclusi-
+    vamente dalla prestazione di lavoro e per gli utili spettanti ai promotori e ai soci fondatori di società per azioni, in accomandita per
+    azioni e a responsabilità limitata. Questi redditi sono contraddistinti dalla lettera “C” o “D” nel punto 1 “Causale” della Certificazione
+    Unica 2026 – Lavoro autonomo;
+Nella colonna 2 (redditi) indicare l’importo del reddito percepito nel 2025 al lordo della relativa riduzione forfetaria e della franchigia che
+saranno applicate da chi presta l’assistenza fiscale.
+Se nella colonna 1 è stato indicato il codice 1 spetta una riduzione forfetaria del 25 per cento. Se il contribuente ha un’età inferiore a 35
+anni, la riduzione verrà operata nella misura del 40 per cento.
+Se nella colonna 1 è stato indicato il codice 2 la riduzione verrà operata nella misura del 15 per cento.
+Nella colonna 3 (ritenute) indicare l’importo delle ritenute di acconto subìte.
+Rigo D4 - Redditi diversi (per i quali non è prevista una detrazione)
+Redditi diversi – Locazioni brevi
+A partire dal 1° giugno 2017 è stata introdotta un’apposita disciplina fiscale per le locazioni di immobili ad uso abitativo, situati in Italia, la
+cui durata non supera i 30 giorni, stipulati da persone fisiche al di fuori dell’esercizio di attività d’impresa.
+
+          Dal 2021 l’attività di locazione breve si intende svolta nell’esercizio di attività di impresa se sono destinati alla locazio-
+          ne breve più di 4 appartamenti. In tal caso, il relativo reddito non può essere dichiarato utilizzando il modello 730, ma
+          va dichiarato utilizzando il terzo fascicolo del modello REDDITI Persone fisiche. In caso di locazione nel corso del 2025
+          di più di 4 appartamenti non può essere utilizzato il modello 730.
+
+La disciplina delle locazioni brevi si applica ai soli contratti stipulati a partire dal 1° giugno 2017. Un contratto si considera stipulato a par-
+tire dal 1° giugno 2017 se a partire da tale data il locatario ha ricevuto la conferma della prenotazione.
+Il termine di 30 giorni deve essere considerato in relazione ad ogni singola pattuizione contrattuale; anche nel caso di più contratti stipulati
+nell’anno tra le stesse parti, occorre considerare ogni singolo contratto, fermo restando tuttavia che se la durata delle locazioni che inter-
+vengono nell’anno tra le medesime parti sia complessivamente superiore a 30 giorni devono essere posti in essere gli adempimenti con-
+nessi alla registrazione del contratto.
+Il regime fiscale prevede la possibilità di optare per l’applicazione della cedolare secca anche per i percettori di redditi diversi derivanti da
+sublocazione breve o da locazione breve dell’immobile ricevuto in comodato.
+Inoltre, se i contratti di locazione breve sono stati conclusi con l’intervento di soggetti che esercitano attività di intermediazione immobi-
+liare, anche attraverso la gestione di portali on-line, sono assoggettati ad una ritenuta del 21 per cento a titolo d’acconto se essi interven-
+gono anche nel pagamento o incassano i canoni o i corrispettivi derivanti dai contratti di locazione breve.
+Si ricorda che il reddito assoggettato alla cedolare secca viene aggiunto al reddito complessivo solo per determinare la condizione di fa-
+miliare fiscalmente a carico, per calcolare le detrazioni per carichi di famiglia, le detrazioni per redditi di lavoro dipendente, di pensione
+ed altri redditi, le detrazioni per canoni di locazione e per stabilire la spettanza o la misura di agevolazioni collegate al reddito (ad esempio
+valore I.S.E.E. e assegni per il nucleo familiare).
+
+          Il reddito derivante dalle locazioni brevi stipulate dal comodatario dell’immobile va indicato dal comodatario stesso e
+          non dal proprietario dell’immobile.
+
+         Per ulteriori chiarimenti e approfondimenti sulle locazioni brevi si possono consultare le istruzioni al quadro B o, sul sito internet
+         dell’Agenzia delle Entrate www.agenziaentrate.gov.it, il provvedimento del Direttore dell’Agenzia delle Entrate 12 luglio 2017, la
+         circolare n. 24/E del 12 ottobre 2017 e la Circolare n. 10/E del 10 maggio 2024.
+Compilare la colonna 2 (cedolare secca) nel caso di opzione per l’applicazione della cedolare secca sulle locazioni brevi (articolo 1,
+comma 595, legge 30 dicembre 2020, n. 178), inserendo il codice “1” nel caso di contratti di locazione a canone libero non superiori a 30
+giorni o di immobili destinati alla locazione breve, tassazione al 21 per cento, o il codice “2” nel caso di contratti di locazione a canone li-
+bero non superiori a 30 giorni o di immobili destinati alla locazione breve, tassazione al 26 per cento;
+La casella può essere compilata solo se nella colonna 3 è indicato il codice 10.
+
+
+                                                                         52
+

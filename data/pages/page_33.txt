@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+detti comuni con popolazione fino a 10.000 abitanti. Inoltre, dal 2020 esso va utilizzato per gli immobili ubicati nei comuni interessati dagli
+eventi sismici del 2016 (art. 1, c. 1, D.L. n. 189/2016) in cui sia stata individuata una zona rossa (codice 8 o codice 12 nella colonna 2 dei
+righi da B1 a B5).
+SEZIONE II - Dati relativi ai contratti di locazione
+È necessario compilare la presente sezione, riportando gli estremi di registrazione dei contratti di locazione, nel solo caso in cui l’immobile
+è situato nella regione Abruzzo ed è dato in locazione a soggetti residenti nei comuni colpiti dal sisma del 6 aprile 2009, le cui abitazioni
+siano state distrutte o dichiarate inagibili (codice 14 nella colonna 2 dei righi da B1 a B5).
+Rigo B11
+Colonna 1 (N. rigo Sezione I): indicare il numero del rigo della sezione I del quadro B nel quale sono stati riportati i dati dell’immobile
+locato. Nel caso di contemporanea locazione di più porzioni dello stesso immobile, al quale è attribuita un’unica rendita catastale, vanno
+compilati più righi della sezione II del quadro B, riportando in questa colonna il medesimo rigo della Sezione I.
+Colonna 2 (Mod. n.): indicare il numero del modello nel quale sono stati riportati i dati dell’immobile locato, solo se sono stati compilati
+più modelli.
+Colonne da 3 a 6 (Estremi di registrazione del contratto di locazione): vanno compilate se il contratto di locazione è stato registrato
+presso l’Ufficio e nella copia del modello di richiesta di registrazione del contratto restituito dall’ufficio non è indicato il codice identificativo
+del contratto.
+Se il contratto di locazione è stato registrato tramite Siria, Iris, Locazioni web o Contratti online oppure tramite il modello RLI, in alternativa
+può essere compilata la colonna 7 (Codice identificativo del contratto).
+Colonna 3 (Data di registrazione): indicare la data di registrazione del contratto.
+Colonna 4 (Serie): indicare il codice relativo alla modalità di registrazione:
+‘1T’ registrazione telematica tramite pubblico ufficiale;
+‘3’ registrazione del contratto presso un ufficio dell’Agenzia delle Entrate;
+‘3P’ registrazione telematica tramite Siria e Iris;
+‘3T’ registrazione telematica tramite altre applicazioni (Locazione Web, Contratti online e modello RLI);
+‘3A’ e ‘3B’ codici utilizzati negli anni passati presso gli uffici;
+‘3X’ registrazione telematica del comodato/preliminare tramite l’applicazione RAP (Registrazione di Atto Privato).
+Colonna 5 (Numero e sottonumero di registrazione): indicare il numero e l’eventuale sottonumero di registrazione del contratto.
+Colonna 6 (Codice Ufficio): indicare il codice identificativo dell’ufficio dell’Agenzia delle Entrate presso il quale è stato registrato il con-
+tratto. I codici sono reperibili sul sito www.agenziaentrate.gov.it nella tabella “Codici ufficio da utilizzare per il versamento delle annualità
+successive” presente nella sezione relativa alla registrazione dei contratti di locazione.
+Colonna 7 (Codice identificativo del contratto), indicare il codice identificativo del contratto composto da 17 caratteri e reperibile nella
+copia del modello di richiesta di registrazione del contratto restituito dall’ufficio o, per i contratti registrati per via telematica, nella ricevuta
+di registrazione. Se sono state compilate le colonne da 3 a 6 questa colonna non va compilata.
+Colonna 8 (Contratti non superiori 30 gg.): barrare la casella nel caso di contratto di locazione non registrato di durata non supe-
+riore a trenta giorni complessivi nell’anno (per tale tipologia di contratto è previsto l’obbligo di registrazione solo in caso d’uso). Se è
+barrata questa casella, non vanno compilate né le colonne da 3 a 6 relative agli estremi di registrazione del contratto né la colonna 7 re-
+lativa al codice identificativo del contratto.
+Colonna 9 (Anno di presentazione dichiarazione ICI/IMU): se per l’immobile è stata presentata la dichiarazione ICI oppure la dichia-
+razione Imu, indicare l’anno di presentazione.
+SEZIONE III - Codice CIN
+L’articolo 13-ter del decreto-legge 18 ottobre 2023, n. 145 ha previsto che il locatore ovvero il soggetto titolare della struttura turistico-ri-
+cettiva debba richiedere il Codice Identificativo Nazionale (CIN) qualora l’unità immobiliare ad uso abitativo sia destinata a contratti di lo-
+cazione per finalità turistiche, nonché alle locazioni brevi ai sensi dell'articolo 4 del decreto-legge 24 aprile 2017, n. 50, e alle strutture tu-
+ristico-ricettive alberghiere ed extralberghiere definite ai sensi delle vigenti normative regionali e delle province autonome di Trento e di
+Bolzano.
+
+Rigo B12
+Colonna 1 (N. di rigo): riportare il numero del rigo della sezione I nel quale sono stati indicati i dati dell’immobile locato. Nel caso di con-
+temporanea locazione di più porzioni dello stesso immobile, al quale è attribuita un’unica rendita catastale, riportare in questa colonna il
+primo rigo utilizzato della sezione I.
+Colonna 2 (Mod. n.): indicare il numero del modello nel quale sono stati riportati i dati dell’immobile locato, solo se sono stati compilati
+più modelli.
+Colonne 3 (Codice CIN): riportare il Codice Identificativo Nazionale assegnato dal Ministero del Turismo.
+
+7. QUADRO C - Redditi di lavoro dipendente ed assimilati
+In questo quadro vanno indicati i redditi di lavoro dipendente, i redditi di pensione e i redditi assimilati a quelli di lavoro dipendente percepiti
+nell’anno 2025.
+I dati da indicare nel quadro C possono essere ricavati dalla Certificazione Unica 2026 rilasciata dal sostituto d’imposta (datore di lavoro
+o ente pensionistico) oppure dalla certificazione rilasciata dal soggetto che non possiede la qualifica di sostituto (ad esempio il privato
+per il lavoratore domestico).
+Se il rapporto di lavoro viene interrotto prima che sia disponibile la Certificazione Unica 2026, il sostituto d’imposta, oltre a rilasciare la Cer-
+tificazione Unica 2025 a seguito di richiesta del dipendente, è tenuto anche a rilasciare la Certificazione Unica 2026 entro il 16 marzo 2026.
+Pertanto, per la compilazione della dichiarazione dei redditi, i dati devono essere comunque ricavati dalla Certificazione Unica 2026.
+
+
+                                                                         33
+

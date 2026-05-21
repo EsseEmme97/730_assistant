@@ -1,0 +1,71 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+  Chi presta l’assistenza fiscale terrà conto della sola parte di reddito eccedente 15.000 euro.
+  Nel secondo rigo, indicare in colonna 1 il codice ‘2’ e:
+  – se è compilato il punto 783 della Certificazione Unica 2026, riportare nella colonna 2 il codice ‘1’ (tempo indeterminato) e nella co-
+    lonna 3 l’importo indicato nel punto 783;
+  – se è compilato il punto 786 della Certificazione Unica 2026, riportare nella colonna 2 il codice ‘2’ (tempo determinato) e nella colonna
+    3 l’importo indicato nel punto 786.
+ Se nella colonna 1 è stato indicato il codice ‘9’ (redditi degli sportivi professionisti under 23), e nella Certificazione Unica è stato
+  compilato anche il punto 783 e/o il punto 786 occorre compilare due distinti righi, in particolare, nel primo rigo:
+  – se è compilato il punto 782 della Certificazione Unica 2026, riportare nella colonna 2 il codice 1 (tempo indeterminato) e nella colonna
+    3 l’importo indicato nel punto 782;
+  – se è compilato il punto 785 della Certificazione Unica 2026, riportare nella colonna 2 il codice 2 (tempo determinato) e nella colonna
+    3 l’importo indicato nel punto 785.
+  Chi presta l’assistenza fiscale terrà conto della sola parte di reddito eccedente 15.000 euro.
+  Nel secondo rigo, indicare in colonna 1 il codice ‘2’ e:
+  – se è compilato il punto 783 della Certificazione Unica 2026, riportare nella colonna 2 il codice ‘1’ (tempo indeterminato) e nella co-
+    lonna 3 l’importo indicato nel punto 783;
+  – se è compilato il punto 786 della Certificazione Unica 2026, riportare nella colonna 2 il codice ‘2’ (tempo determinato) e nella colonna
+    3 l’importo indicato nel punto 786.
+  Se oltre al punto 783 e/o 786 sono compilati anche i punti da 761 a 765 (Campione d’Italia) e/o i punti da 455 a 456 (Frontalieri), occorre
+  preliminarmente compilare distinti righi per fruire delle agevolazioni previste per i residenti a Campione d’Italia, per i frontalieri e per le
+  agevolazioni previste per gli sportivi, avendo l’accortezza di indicare nella colonna 3 dei righi in cui sono indicati il codice ‘8’ o il codice
+  ‘9’ l’importo indicato al punto 761 o 762 o 765 (ovvero indicare l’importo del reddito al lordo della quota esente prevista per i residenti
+  a Campione d’Italia e della quota esente prevista per i lavoratori sportivi), in colonna 4 indicare il codice 5.
+  Se alla formazione dell’importo indicato nel punto 1 e/o 2 della CU concorrono anche altri redditi da lavoro dipendente per cui in colonna
+  1 va indicato il codice ‘2’ seguire le istruzioni sopra fornite, avendo cura di indicare in colonna 3 l’ammontare del reddito per cui non si
+  ha diritto ad alcuna agevolazione.
+Se nella Certificazione Unica 2026 sono compilati uno o più punti da 761 a 764 (Compenso lordo Campione d’Italia), le colonne da 1 a
+3 vanno compilate nel seguente modo:
+ se nella CU 2026 è compilato il punto 761 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘1’ e in colonna 3 l’importo indicato
+  nel punto 761;
+ se nella CU 2026 è compilato il punto 762 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘2’ e in colonna 3 l’importo indicato
+  nel punto 762;
+ se nella CU 2026 è compilato il punto 763 indicare in colonna 1 il codice ‘1’ e in colonna 3 l’importo indicato nel punto 763;
+ se nella CU 2026 è compilato il punto 764 indicare in colonna 1 il codice ‘7’ e in colonna 3 l’importo indicato nel punto 764.
+In tali casi indicare il codice ‘5’ nella colonna 4. Tale codice non va indicato qualora il sostituto d’imposta abbia riconosciuto un’agevola-
+zione non spettante.
+In presenza di una Certificazione Unica 2026 che certifichi un reddito di lavoro dipendente a tempo indeterminato e un reddito di pensione
+per cui è stato effettuato il conguaglio, occorre compilare due distinti righi, riportando gli importi indicati nei punti 1 e 3 della Certificazione
+Unica 2026.
+In presenza di una Certificazione Unica 2026 che certifichi un reddito di lavoro dipendente a tempo determinato e un reddito di pensione
+per cui è stato effettuato il conguaglio, occorre compilare due distinti righi, riportando gli importi indicati nei punti 2 e 3 della Certificazione
+Unica 2026.
+In entrambi i casi, nel rigo C5 riportare nella colonna 1 il numero dei giorni di lavoro dipendente indicato nel punto 6 della Certificazione
+Unica 2026 e nella colonna 2 il numero dei giorni di pensione indicato nel punto 7 della Certificazione Unica 2026.
+In presenza di una Certificazione Unica 2026 che certifichi un reddito di lavoro dipendente e un reddito di pensione per cui è stato ef-
+fettuato il conguaglio, occorre compilare due distinti righi, riportando gli importi indicati nei punti 1 e 3 della Certificazione Unica 2026. In
+questo caso, nel rigo C5 riportare nella colonna 1 il numero dei giorni di lavoro dipendente indicato nel punto 6 della Certificazione Unica
+2026 e nella colonna 2 il numero dei giorni di pensione indicato nel punto 7 della Certificazione Unica 2026.
+In presenza di una Certificazione Unica 2026 che certifichi redditi prodotti in euro dai residenti a Campione d’Italia e redditi per cui non
+è possibile fruire dell’agevolazione prevista per i residenti a Campione d’Italia, occorre compilare distinti righi, secondo le modalità di
+seguito indicate:
+ se nella CU 2026 è compilato il punto 761 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘1’ e in colonna 3 l’importo indicato
+  nel punto 761;
+ se nella CU 2026 è compilato il punto 762 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘2’ e in colonna 3 l’importo indicato
+  nel punto 762;
+ se nella CU 2026 è compilato il punto 763 indicare in colonna 1 il codice ‘1’ e in colonna 3 l’importo indicato nel punto 763;
+ se nella CU 2026 è compilato il punto 764 indicare in colonna 1 il codice ‘7’ e in colonna 3 l’importo indicato nel punto 764;
+In tali casi indicare il codice ‘5’ nella colonna 4. Tale codice non va indicato qualora il sostituto d’imposta abbia riconosciuto un’agevola-
+zione non spettante.
+ se nella CU 2026 è compilato il punto 771 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘1’ e in colonna 3 l’importo indicato
+  nel punto 771;
+ se nella CU 2026 è compilato il punto 772 indicare in colonna 1 il codice ‘2’, in colonna 2 il codice ‘2’ e in colonna 3 l’importo indicato
+  nel punto 772;
+ se nella CU 2026 è compilato il punto 773 indicare in colonna 1 il codice ‘1’ e in colonna 3 l’importo indicato nel punto 773.
+In tali casi nella colonna 4 non va indicato il codice ‘5’.
+
+
+                                                                        39
+

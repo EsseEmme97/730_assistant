@@ -1,0 +1,70 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Spese che possono essere rateizzate
+Se le spese sanitarie indicate nei righi E1, E2 ed E3 superano complessivamente i 15.493,71 euro la detrazione può essere ripartita in
+quattro quote annuali costanti e di pari importo.
+A questo scopo è sufficiente barrare l’apposita casella, dato che il calcolo della rateizzazione e, quindi, della detrazione spettante verrà
+eseguito da chi presta l’assistenza fiscale (Caf, professionista o sostituto).
+I contribuenti che nelle precedenti dichiarazioni hanno richiesto la rateizzazione delle spese sanitarie devono compilare il rigo E6.
+Rigo E1 - Spese sanitarie
+Colonna 2 (Spese sanitarie): indicare l’intero importo delle spese sanitarie sostenute nell’interesse proprio e dei familiari a carico.
+Chi presta l’assistenza fiscale calcolerà la detrazione del 19 per cento solo sulla parte che supera l’importo di 129,11 euro.
+Per le spese sanitarie relative all’acquisto di medicinali, la detrazione spetta se la spesa è certificata da fattura o da scontrino fiscale (c.d.
+“scontrino parlante”) in cui devono essere specificati la natura e la quantità dei prodotti acquistati, il codice alfanumerico (identificativo
+della qualità del farmaco) posto sulla confezione del medicinale e il codice fiscale del destinatario.
+In Appendice, alla voce “Spese sanitarie”, è riportato un elenco delle spese che danno diritto alla detrazione, insieme ad alcune informa-
+zioni sulla documentazione da conservare e sulle spese sostenute all’estero.
+L’importo da indicare nel rigo E1, colonna 2, deve comprendere le spese sanitarie indicate nella sezione “Oneri detraibili” (punti da 341
+a 352) della Certificazione Unica con il codice onere 1.
+Le spese sanitarie relative patologie esenti, per le quali è possibile che la detrazione spettante sia superiore all’imposta dovuta, vanno
+indicate nella colonna 1 di questo rigo.
+Colonna 1 (Spese per patologie esenti): indicare le spese sanitarie relative a patologie esenti dalla spesa sanitaria pubblica.
+Si tratta di alcune malattie e condizioni patologiche per le quali il Servizio Sanitario Nazionale ha riconosciuto l’esenzione dal ticket in re-
+lazione a particolari prestazioni sanitarie. Per un elenco completo si può consultare la banca dati del Ministero della Salute disponibile
+sul sito www.salute.gov.it.
+Le spese indicate in questa colonna non possono essere comprese tra quelle indicate nella colonna 2 di questo rigo.
+Per queste spese spetta un’agevolazione che consiste nella possibilità di non perdere la parte di detrazione che non ha trovato capienza
+nell’imposta dovuta. L’eccedenza verrà indicata da chi presta l’assistenza fiscale nello spazio riservato ai messaggi del prospetto di liqui-
+dazione, Mod. 730-3, per consentire al familiare che ha sostenuto le spese per patologie esenti di fruire della restante quota di detrazione
+(v. istruzioni del rigo E2).
+Rigo E2 - Spese sanitarie per familiari non a carico con patologie esenti: indicare l’importo della spesa sanitaria sostenuta nell’inte-
+resse del familiare non fiscalmente a carico con patologie esenti la cui detrazione non ha trovato capienza nell’imposta lorda da questi
+dovuta.
+La parte di detrazione che non ha trovato capienza nell’imposta del familiare è desumibile dalle annotazioni del Mod. 730-3 o dal quadro
+RN del Mod. REDDITI Persone fisiche 2026 di quest’ultimo.
+L’ammontare massimo delle spese sanitarie indicate in questo rigo non può superare 6.197,48 euro.
+La detrazione che spetta sulla somma delle spese indicate nei righi E1 ed E2 sarà calcolata da chi presta l’assistenza fiscale (Caf, pro-
+fessionista o sostituto) solo sulla parte che supera l’importo di 129,11 euro.
+Rigo E3 - Spese sanitarie per persone con disabilità: indicare l’importo delle spese sanitarie sostenute per persone con disabilità e,
+in particolare:
+ per i mezzi necessari all’accompagnamento, deambulazione, locomozione e sollevamento;
+ per i sussidi tecnici e informatici che facilitano l’autosufficienza e l’integrazione.
+Per queste spese la detrazione del 19 per cento spetta sull’intero importo.
+Sono considerati persone con disabilità coloro che, avendo una minorazione fisica, psichica o sensoriale, stabilizzata o progressiva che
+causa difficoltà di apprendimento, relazione o integrazione lavorativa e determina un processo di svantaggio sociale o di emarginazione,
+e che per tali motivi hanno ottenuto il riconoscimento dalla Commissione medica (istituita ai sensi dell’art. 4 della L. n. 104 del 1992), o
+da altre commissioni mediche pubbliche che hanno l’incarico di certificare l’invalidità civile, di lavoro, di guerra, ecc.
+I grandi invalidi di guerra (art. 14 del T.U. n. 915 del 1978) e le persone a essi equiparate sono considerati persone con disabilità e non
+sono assoggettati agli accertamenti sanitari della Commissione medica istituita ai sensi dell’art. 4 della L. n. 104 del 1992. In questo caso
+è sufficiente la documentazione rilasciata agli interessati dai ministeri competenti quando sono stati concessi i benefici pensionistici.
+Le persone con disabilità possono attestare le loro condizioni personali anche con un’autocertificazione (dichiarazione sostitutiva di atto no-
+torio, la cui sottoscrizione può non essere autenticata se accompagnata da copia fotostatica del documento di identità del sottoscrittore).
+Altre informazioni sono riportate in Appendice alla voce “Spese sanitarie per persone con disabilità”.
+L’importo da indicare nel rigo E3 deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certifica-
+zione Unica con il codice onere 3.
+Rigo E4 - Spese veicoli per persone con disabilità: indicare le spese sostenute per l’acquisto:
+ di motoveicoli e autoveicoli, anche se prodotti in serie e adattati in funzione delle limitazioni permanenti alle capacità motorie delle per-
+   sone con disabilità;
+ di autoveicoli, anche non adattati, per il trasporto di ciechi, sordi, persone con disabilità psichica o mentale di gravità tale da avere de-
+   terminato il riconoscimento dell’indennità di accompagnamento, invalidi con grave limitazione della capacità di deambulazione e per-
+   sone con pluriamputazioni.
+La detrazione, nel limite di spesa di 18.075,99 euro, spetta con riferimento a un solo veicolo (auto o moto), a patto che sia utilizzato in
+via esclusiva o prevalente a beneficio della persona con disabilità.
+La detrazione spetta una sola volta in un periodo di quattro anni, a meno che il veicolo non sia stato cancellato dal pubblico registro au-
+tomobilistico. Se il veicolo è stato rubato e non ritrovato, dal limite di 18.075,99 euro va detratto l’eventuale rimborso dell’assicurazione.
+In caso di trasferimento a titolo oneroso o gratuito del veicolo prima che siano trascorsi due anni dall’acquisto, è dovuta la differenza tra
+l’imposta che sarebbe stata determinata in assenza dell’agevolazione e quella agevolata, a meno che la cessione non sia avvenuta in
+
+
+                                                                       60
+

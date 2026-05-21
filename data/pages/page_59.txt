@@ -1,0 +1,87 @@
+                                            MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+
+           Dall’anno d’imposta 2020 la detrazione d’imposta per alcune delle spese indicate in questa sezione varia in base all’importo
+           del reddito complessivo. In particolare, essa spetta per intero ai titolari di reddito complessivo fino a 120.000 euro. In caso
+           di superamento del predetto limite, il credito decresce fino ad azzerarsi al raggiungimento di un reddito complessivo pari
+           a 240.000 euro. Per la verifica del limite reddituale si tiene conto anche dei redditi assoggettati a cedolare secca e dei redditi
+           assoggettati ad imposta sostitutiva per la tassazione delle mance nel settore turistico-alberghiero e di ricezione.
+
+              SPESE PER LE QUALI LA DETRAZIONE VARIA PER I TITOLARI DI REDDITO COMPLESSIVO SUPERIORE A 120.000 EURO
+  CODICE                           DESCRIZIONE                                   RIGO         CODICE                           DESCRIZIONE                                  RIGO
+                                                                                                       Premi per assicurazioni sulla vita e contro gli infortuni
+    12      Spese d’istruzione                                                 da E8 a E10        36                                                                       da E8 a E10
+                                                                                                       per contratti stipulati fino al 31 dicembre 2024
+                                                                                                       Premi per assicurazioni per tutela delle persone con necessità di
+    13      Spese universitarie                                                    ”              38                                                                            ”
+                                                                                                       sostegno intensivo per contratti stipulati fino al 31 dicembre 2024
+                                                                                                       Premi per assicurazioni per rischio di non autosufficienza
+    14      Spese funebri                                                          ”              39                                                                            ”
+                                                                                                       per contratti stipulati fino al 31 dicembre 2024
+                                                                                                       Spese sostenute per l'acquisto di abbonamenti ai servizi
+    16      Attività sportive dei ragazzi                                          ”              40                                                                            ”
+                                                                                                       di trasporto pubblico locale, regionale e interregionale
+                                                                                                       Premi per assicurazioni per il rischio di eventi calamitosi
+    17      Intermediazioni immobiliare                                            ”              43                                                                            ”
+                                                                                                       per contratti stipulati fino al 31 dicembre 2024
+            Spese per canoni di locazione sostenute da studenti
+    18                                                                             ”              44   Spese per minori o maggiorenni con DSA                                 ”
+            universitari fuori sede
+            Erogazioni liberali alle società ed associazioni sportive                                  Premi per assicurazioni sulla vita e contro gli infortuni
+    21                                                                             ”              51                                                                          ”
+            dilettantistiche                                                                           per contratti stipulati dal 1° gennaio 2025
+                                                                                                       Premi per assicurazioni per tutela delle persone con necessità
+    25      Spese relative a beni soggetti a regime vincolistico                   ”              52                                                                          ”
+                                                                                                       di sostegno intensivo per contratti stipulati dal 1° gennaio 2025
+                                                                                                       Premi per assicurazioni per rischio di non
+    26      Erogazioni liberali per attività culturali e artistiche                ”              53                                                                          ”
+                                                                                                       autosufficienza per contratti stipulati dal 1° gennaio 2025
+                                                                                                       Premi per assicurazioni per il rischio di eventi
+    27      Erogazioni liberali a favore di enti operanti nello spettacolo ”                      54                                                                          ”
+                                                                                                       calamitosi per contratti stipulati dal 1° gennaio 2025
+                                                                                                       Erogazioni liberali a favore delle ONLUS e delle popolazioni
+    29      Spese veterinarie                                                      ”              61                                                                          ”
+                                                                                                       colpite da calamità pubbliche o eventi straordinari
+            Spese sostenute per servizi di interpretariato                                             Premi per rischio eventi calamitosi per assicurazioni stipulate
+    30                                                                             ”              81   contestualmente alla cessione del credito d’imposta relativo agli      ”
+            dai soggetti riconosciuti sordi                                                            interventi sisma bonus al 110% ad un’impresa di assicurazione
+            Erogazioni liberali a favore degli istituti scolastici                                     Spese per canoni di leasing di immobili da adibire
+    31                                                                             ”                                                                                         E14
+            di ogni ordine e grado                                                                     ad abitazione principale
+            Erogazioni liberali al fondo per l'ammortamento di titoli
+    35                                                                             ”
+            di Stato
+
+ISTRUZIONI COMUNI AI RIGHI DA E1 A E4
+Spese sanitarie rimborsate
+Non possono essere indicate le spese sanitarie sostenute nel 2025 che nello stesso anno sono state rimborsate, come ad esempio:
+ le spese risarcite dal danneggiante o da altri per suo conto, nel caso di danni alla persona arrecati da terzi;
+ le spese sanitarie rimborsate a fronte di contributi per assistenza sanitaria versati dal datore di lavoro o ente pensionistico o dal contri-
+   buente a enti o casse con fine esclusivamente assistenziale, sulla base di contratti, accordi o regolamenti aziendali, e che, fino all’im-
+   porto complessivo di 3.615,20 euro, non hanno contribuito a formare il reddito imponibile di lavoro dipendente. La presenza di questi
+   contributi è segnalata al punto 441 della Certificazione Unica. Se nel punto 442 della Certificazione Unica viene indicata la quota di
+   contributi sanitari che, essendo superiore al limite di 3.615,20 euro, ha concorso a formare il reddito, le spese sanitarie eventualmente
+   rimborsate possono, invece, essere indicate proporzionalmente a tale quota. Nella determinazione della proporzione si deve tener con-
+   to anche di quanto eventualmente riportato nel punto 575 e/o 595 della Certificazione Unica 2026.
+Il medesimo principio si applica anche nell’ipotesi di contributi associativi versati alle società di mutuo soccorso, detraibili nel limite di 1300
+euro. L’erogazione dei sussidi da parte delle predette società per il rimborso delle spese sanitarie sostenute dai soci comporta che tali
+spese non siano rimaste a carico dei soci medesimi. Qualora i contributi associativi versati risultino di ammontare superiore all’importo
+sul quale è possibile calcolare la detrazione, le spese sanitarie rimborsate possono considerarsi rimaste a carico sulla base della percen-
+tuale risultante dal rapporto tra i contributi eccedenti il predetto limite e il totale dei contributi versati. Ciò anche se i contributi associativi
+non abbiano un’univoca destinazione al rimborso delle spese sanitarie.
+Le spese sanitarie sostenute nel 2025 e che saranno rimborsate in anni successivi possono essere portate in detrazione già al netto del-
+l’importo che verrà rimborsato oppure possono essere detratte per l’intero importo, salvo poi indicare l’importo ricevuto nel rigo M3 nella
+dichiarazione dei redditi relativa all’anno d’imposta in cui si percepirà il rimborso.
+Possono, invece, essere indicate le spese rimaste a carico del contribuente, come per esempio:
+ le spese sanitarie rimborsate per effetto di premi di assicurazioni sanitarie da lui versati (per i quali non spetta la detrazione d’imposta
+   del 19 per cento);
+ le spese sanitarie rimborsate sulla base di assicurazioni sanitarie stipulate dal datore di lavoro o ente pensionistico o pagate diretta-
+   mente dallo stesso con o senza trattenuta a carico del dipendente. L’esistenza di premi versati dal datore di lavoro o dal dipendente
+   per queste assicurazioni è segnalata al punto 444 della Certificazione Unica.
+
+         Ulteriori informazioni sulle spese sanitarie, comprese quelle relative agli autoveicoli e motoveicoli, e chiarimenti sulle spese so-
+         stenute all’estero sono riportate in Appendice alla voce “Spese sanitarie”.
+
+
+                                                                                             59
+

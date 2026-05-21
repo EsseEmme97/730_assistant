@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ colonna 8: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 572 e/o 592 (Premi di risultato assoggettati ad im-
+  posta sostitutiva) e, pertanto, si conferma la tassazione con imposta sostitutiva delle somme percepite per premi di risultato.
+Se si intende modificare la tassazione operata dal datore di lavoro, seguire le indicazioni di seguito riportate:
+ colonna 7: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 572 e/o 592 (Premi di risultato assoggettati ad im-
+  posta sostitutiva) e, pertanto, si sceglie la tassazione ordinaria delle somme percepite per premi di risultato che il datore di lavoro ha
+  assoggettato ad imposta sostitutiva;
+ colonna 8: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 578 e/o 598 (Premi di risultato assoggettati a tas-
+  sazione ordinaria) e, pertanto, si sceglie di assoggettare ad imposta sostitutiva le somme percepite per premi di risultato che il datore
+  di lavoro ha assoggettato a tassazione ordinaria.
+Colonna 9 (Assenza requisiti)
+Se si intende modificare la tassazione agevolata operata dal datore di lavoro perché non si è in possesso dei requisiti previsti
+dalla norma (ad esempio, perché nell’anno precedente sono stati percepiti redditi da lavoro dipendente d’importo superiore a 80.000 euro
+o perché il datore di lavoro ha applicato l’agevolazione in assenza del contratto collettivo di secondo livello o in assenza del deposito tele-
+matico di tale contratto presso la competente Direzione territoriale del lavoro, entro trenta giorni dalla stipula) barrare la presente casella.
+Rigo C5 - Periodo di lavoro
+Indicare il numero di giorni relativi al periodo di lavoro.
+Colonna 1 (Lavoro dipendente): indicare il numero dei giorni relativi al periodo di lavoro dipendente o assimilato, il cui reddito è stato
+riportato in questa sezione (365 per l’intero anno). In particolare:
+ se è stato indicato un solo reddito di lavoro dipendente o assimilato per cui il datore di lavoro ha rilasciato la Certificazione Unica 2026,
+   riportare il numero dei giorni indicato nel punto 6 della Certificazione Unica 2026;
+ se è stato indicato il solo reddito assimilato relativo alla rendita temporanea anticipata, riportare il numero dei giorni indicato nelle an-
+   notazioni alla Certificazione Unica 2026 con il codice AX;
+ se invece il datore di lavoro non ha rilasciato la Certificazione Unica 2026 (perché non obbligato a farlo) è necessario determinare il
+   numero di giorni tenendo conto che vanno in ogni caso compresi le festività, i riposi settimanali e gli altri giorni non lavorativi e che
+   vanno sottratti i giorni per cui non spetta alcuna retribuzione, neanche differita (ad esempio, in caso di assenza per aspettativa senza
+   corresponsione di assegni);
+ se il rapporto di lavoro è part-time (nel senso che la prestazione lavorativa viene resa per un orario ridotto) i giorni possono essere con-
+   siderati per l’intero periodo di lavoro;
+ se il contribuente ha percepito redditi da lavoro sportivo, indicati nei punti 781, 782,784 e 785 della CU 2026, per un ammontare com-
+   plessivo non superiore a 15.000 euro nel corso dell’anno, i relativi giorni, risultanti dal punto 787 delle relative Certificazioni Uniche,
+   non devono essere considerati nel conteggio dei giorni per i quali spettano le detrazioni per lavoro dipendente, da indicare nella colonna
+   1 del rigo C5 del modello 730.
+ se sono stati indicati più redditi di lavoro dipendente o assimilati, indicare il numero totale dei giorni compresi nei vari periodi, tenendo
+   conto che quelli compresi in periodi contemporanei devono essere considerati una volta sola.
+
+        Per il calcolo dei giorni in altri casi (contratti a tempo determinato, indennità o somme erogate dall’INPS o da altri enti e borse di
+        studio) vedere in Appendice la voce “Periodo di lavoro - casi particolari”.
+
+Colonna 2 (Pensione): indicare il numero dei giorni relativi al periodo di pensione per cui è prevista la detrazione per i pensionati (365
+per l’intero anno). In particolare:
+ se è stato indicato un solo reddito di pensione, riportare il numero dei giorni segnalato nel punto 7 della Certificazione Unica 2026;
+ se sono stati indicati più redditi di pensione, riportare il numero totale dei giorni tenendo conto che i giorni compresi in periodi contem-
+  poranei devono essere considerati una volta sola;
+ se sono stati indicati oltre a redditi di lavoro dipendente anche redditi di pensione, la somma dei giorni riportati in colonna 1 e in colonna
+  2 non può superare 365, tenendo conto che quelli compresi in periodi contemporanei vanno considerati una volta sola.
+
+SEZIONE II - Altri redditi assimilati a quelli di lavoro dipendente
+In questa sezione vanno indicati i redditi assimilati a quelli di lavoro dipendente per i quali spetta una detrazione d’imposta non rapportata al
+periodo di lavoro. In presenza della Certificazione Unica l’importo del reddito è riportato nel punto 4 o nel punto 5. Si tratta in particolare di:
+a) assegni periodici percepiti dal coniuge, compresi gli importi stabiliti a titolo di spese per il canone di locazione e spese condominiali,
+    disposti dal giudice, e percepiti periodicamente dall’ex coniuge (c.d. “contributo casa”). Sono esclusi quelli destinati al mantenimento
+    dei figli, in conseguenza di separazione legale, divorzio o annullamento del matrimonio. È importante sapere che se il provvedimento
+    dell’autorità giudiziaria non distingue la quota per l’assegno periodico destinata al coniuge da quella per il mantenimento dei figli, l’as-
+    segno o il “contributo casa” si considerano destinati al coniuge per metà del loro importo;
+b) assegni periodici comunque denominati alla cui produzione non concorrono né capitale né lavoro (escluse le rendite perpetue), com-
+    presi gli assegni testamentari, quelli alimentari, ecc.;
+c) compensi e indennità corrisposte da amministrazioni statali ed enti pubblici territoriali per l’esercizio di pubbliche funzioni, sempreché
+    le prestazioni non siano rese da soggetti che esercitano un’arte o professione (art. 53, comma 1, del Tuir), e non siano state effettuate
+    nell’esercizio di impresa commerciale. Sono tali, ad esempio, anche quelli corrisposti ai componenti delle commissioni la cui costitu-
+    zione è prevista dalla legge (commissioni edilizie comunali, commissioni elettorali comunali, ecc.);
+d) i compensi corrisposti ai membri delle commissioni tributarie, agli esperti del tribunale di sorveglianza, ad esclusione di quelli che per
+    legge devono essere riversati allo Stato, e ai magistrati onorari del ruolo ad esaurimento confermati ai sensi dell’articolo 29 decreto
+    legislativo 13 luglio 2017, n. 116;
+
+
+                                                                       42
+

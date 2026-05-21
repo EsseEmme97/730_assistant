@@ -1,0 +1,66 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+toria possono dedurre i contributi versati entro il limite di 5.164,57 euro. Se nei primi cinque anni di partecipazione alle forme pensio-
+nistiche complementari o di apertura di sottoconti italiani di PEPP hanno effettuato versamenti di importo inferiore, possono godere di
+un maggior limite di deducibilità, a partire dal sesto anno di partecipazione alle forme pensionistiche e di apertura dei sottoconti italiani
+di PEPP e per i venti anni successivi, nella misura annuale di 5.164,57 euro incrementata di un importo pari alla differenza positiva tra
+25.822,85 euro e i contributi effettivamente versati nei primi cinque anni e, comunque, incrementata di un importo non superiore ad
+2.582,29 euro. Ai fini del calcolo dei predetti limiti concorrono le deduzioni fruite con riferimento ai contributi versati alle forme pensio-
+nistiche complementari e quelli versati ai sottoconti italiani di PEPP. A partire dall’anno 2012, per i lavoratori iscritti dal 2007 alle forme
+pensionistiche obbligatorie, è possibile usufruire per la prima volta di tale incentivo. Se nel punto 411 della Certificazione Unica 2026 è
+indicato il codice 3, i dati da indicare in questo rigo sono quelli riportati nei punti 412, 413 e 417 della Certificazione Unica 2026.
+In particolare:
+ colonna 1: riportare l’importo dei contributi che il datore di lavoro ha dedotto dall’imponibile, risultante dalla somma degli importi indicati
+  nei punti 412 e 417 della Certificazione Unica 2026;
+ colonna 2: riportare l’importo dei contributi che il datore di lavoro non ha dedotto dall’imponibile, indicato nel punto 413 della Certifica-
+  zione Unica 2026, e le somme versate ai fondi negoziali, nonché alle forme pensionistiche individuali e ai sottoconti italiani di PEPP,
+  senza il tramite del datore di lavoro.
+Rigo E29 - Contributi versati a fondi in squilibrio finanziario: per i contributi versati a fondi in squilibrio finanziario non è previsto alcun
+limite di deducibilità. Se nel punto 411 della Certificazione Unica 2026 è indicato il codice 2, i dati da indicare in questo rigo sono riportati
+nei punti 412 e 413 della Certificazione Unica 2026.
+In particolare:
+ colonna 1: riportare l’importo dei contributi che il datore di lavoro ha dedotto dall’imponibile, indicato nel punto 412 della Certificazione
+   Unica 2026;
+ colonna 2: riportare l’importo dei contributi che il datore di lavoro non ha dedotto dall’imponibile, indicato nel punto 413 della Certifica-
+   zione Unica 2026.
+Rigo E30 - Contributi versati per familiari a carico: indicare le somme versate per i familiari fiscalmente a carico per la parte da questi
+non dedotta. Sono considerati a carico coloro che possiedono un reddito complessivo non superiore a 2.840,51 euro. Sono considerati
+a carico anche i figli di età non superiore a 24 anni che possiedono un reddito complessivo non superiore a 4.000 euro.
+Se i contributi per familiari a carico sono stati versati tramite il datore di lavoro e, quindi, è compilato il punto 421 della Certificazione Unica
+2026, indicare:
+ nella colonna 1, l’importo dei contributi che il datore di lavoro ha dedotto dall’imponibile, desumibile dal punto 422 della Certificazione
+  Unica 2026;
+ nella colonna 2, l’importo dei contributi che il datore di lavoro non ha dedotto dall’imponibile, desumibile dal punto 423 della Certifica-
+  zione Unica 2026.
+Rigo E32 - Spese per l’acquisto o la costruzione di abitazioni date in locazione
+Ai soggetti titolari del diritto di proprietà dell’unità immobiliare, in relazione alla quota di proprietà, che acquistano o costruiscono immobili
+abitativi da destinare alla locazione, è riconosciuta una deduzione dal reddito complessivo.
+L’agevolazione riguarda:
+ l’acquisto, dal 1° gennaio 2014 al 31 dicembre 2017, di unità immobiliari a destinazione residenziale di nuova costruzione, invendute
+   al 12 novembre 2014;
+ l’acquisto, dal 1° gennaio 2014 al 31 dicembre 2017, di unità immobiliari a destinazione residenziale oggetto di interventi di ristruttura-
+   zione edilizia, o di restauro e di risanamento conservativo;
+ la costruzione, da ultimarsi entro il 31 dicembre 2017, di unità immobiliari a destinazione residenziale su aree edificabili già possedute
+   dal contribuente prima dell’inizio dei lavori o sulle quali sono già riconosciuti diritti edificatori, per cui prima del 12 novembre 2014 sia
+   stato rilasciato il titolo abilitativo edilizio, comunque denominato.
+Per fruire dell’agevolazione l’immobile acquistato deve essere destinato, entro sei mesi dall’acquisto alla locazione per almeno otto anni.
+Se l’acquisto è avvenuto prima del 3 dicembre 2015, il periodo di sei mesi decorre da tale data.
+Nel caso di costruzione di unità immobiliari il periodo di sei mesi decorre dal rilascio del certificato di agibilità o dalla data di formazione
+del silenzio assenso al rilascio di tale certificato.
+La deduzione è pari al 20 per cento del prezzo di acquisto dell’immobile risultante dall’atto di compravendita, nonché degli interessi pas-
+sivi dipendenti da mutui contratti per l’acquisto delle unità immobiliari medesime, oppure, nel caso di costruzione, delle spese sostenute
+per prestazioni di servizi, dipendenti da contratti d’appalto, attestate dall’impresa che esegue i lavori. Il limite massimo complessivo di
+spesa, anche nel caso di acquisto o costruzione di più immobili, è pari a 300.000 euro, comprensivi di IVA.
+La deduzione è ripartita in otto quote annuali di pari importo, a partire dall’anno nel quale avviene la stipula del contratto di locazione e
+non è cumulabile con altre agevolazioni fiscali previste da altre disposizioni di legge per le medesime spese.
+Per altre informazioni sulle condizioni necessarie per il riconoscimento della deduzione, vedere in Appendice la voce “Acquisto o costru-
+zione di abitazioni nuove o ristrutturate da dare in locazione”.
+Colonna 1 (Data stipula locazione): indicare la data di stipula del contratto di locazione dell’immobile acquistato o costruito.
+Colonna 2 (Spesa acquisto/costruzione): indicare la spesa sostenuta per l’acquisto o la costruzione dell’immobile dato in locazione,
+entro il limite di 300.000 euro.
+Colonna 3 (Interessi passivi sui mutui): indicare l’importo degli interessi passivi pagati nell’anno e dipendenti dai mutui contratti per
+l’acquisto delle unità immobiliari oggetto dell’agevolazione.
+
+
+                                                                        75
+

@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 5 (codice fiscale): indicare il codice fiscale di ciascuno dei figli (tranne di quelli in affido preadottivo) e degli altri familiari a
+carico (ad esempio il coniuge legalmente ed effettivamente separato, i genitori, gli ascendenti prossimi, i generi e le nuore, il suocero e
+la suocera, i fratelli e le sorelle germani o unilaterali, i discendenti dei figli).
+Il codice fiscale dei figli e degli altri familiari a carico deve essere indicato, anche se non si fruisce delle relative detrazioni, che sono at-
+tribuite interamente a un altro soggetto. È altresì necessario indicare il codice fiscale dei figli a carico residenti all’estero dei cittadini italiani
+o di uno Stato membro dell’Unione europea o di uno Stato aderente all’accordo sullo Spazio economico europeo.
+Colonna 6 (n. mesi a carico): indicare il numero dei mesi dell’anno durante i quali il familiare è stato a carico (‘12’ se il familiare è stato
+a carico per tutto il 2025). Se, invece, è stato a carico solo per una parte del 2025, riportare il numero dei mesi corrispondenti. Per esem-
+pio, per un figlio nato nel mese di agosto indicare ‘5’.
+Colonna 7 (percentuale): indicare la percentuale di detrazione spettante.
+La detrazione per figli a carico non può essere ripartita liberamente tra entrambi i genitori. Se i genitori non sono legalmente ed effettiva-
+mente separati la detrazione per figli a carico deve essere ripartita nella misura del 50 per cento ciascuno. Tuttavia, i genitori possono
+decidere di comune accordo di attribuire l’intera detrazione al genitore con reddito complessivo più elevato per evitare che la detrazione
+non possa essere fruita in tutto o in parte dal genitore con il reddito inferiore.
+In caso di separazione legale ed effettiva o di annullamento, scioglimento o cessazione degli effetti civili del matrimonio la detrazione
+spetta, in mancanza di accordo tra le parti, nella misura del 100 per cento al genitore affidatario oppure in caso di affidamento congiunto
+nella misura del 50 per cento ciascuno. Anche in questo caso, i genitori possono decidere di comune accordo di attribuire l’intera detra-
+zione al genitore con reddito complessivo più elevato; tale possibilità permette di fruire per intero della detrazione nel caso in cui uno dei
+genitori abbia un reddito basso e quindi un’imposta che non gli consente di fruire in tutto o in parte della detrazione.
+In caso di separazione legale ed effettiva o di annullamento, scioglimento o cessazione degli effetti civili del matrimonio, salvo diverso
+accordo tra i genitori o salvo diverse disposizioni del giudice, la detrazione spettante per il figlio maggiorenne può continuare ad essere
+ripartita nella medesima misura in cui era ripartita nel periodo della minore età del figlio.
+Se un genitore fruisce al 100 per cento della detrazione per figlio a carico, l’altro genitore non può fruirne. La detrazione spetta per intero
+ad uno solo dei genitori quando l’altro genitore è fiscalmente a carico del primo e nei seguenti altri casi:
+ figli del contribuente rimasto vedovo/a che, risposatosi, non si sia poi legalmente ed effettivamente separato;
+ non è legalmente ed effettivamente separato.
+Si ha, invece, diritto per il primo figlio con 21 anni o più alla detrazione prevista per il coniuge a carico quando l’altro genitore manca per-
+ché deceduto o non ha riconosciuto il figlio oppure per i figli adottivi, affidati o affiliati del solo contribuente se non si è risposato o se ri-
+sposato si è legalmente ed effettivamente separato.
+
+          Il contribuente che convive con il figlio del coniuge deceduto beneficia solo della detrazione per figli a carico, senza
+          possibilità di fruire della detrazione prevista per il coniuge a carico.
+
+In particolare, nella casella di colonna 7 indicare:
+ per ogni figlio a carico:
+   – ‘100’ se la detrazione è richiesta per intero;
+   – ‘50’ se la detrazione è ripartita tra i genitori;
+   – ‘0’ se la detrazione è richiesta per intero dall’altro genitore;
+   – la lettera ‘C’ nel rigo 2 se per il primo figlio (tranne per il figlio del coniuge deceduto) spetta la detrazione per coniuge a carico per
+     l’intero anno. Se questa detrazione non spetta per l’intero anno occorre compilare il rigo 2 per i mesi in cui spetta la detrazione come
+     figlio e il rigo 3 per i mesi in cui spetta la detrazione come coniuge. Il contribuente può, se più favorevole, utilizzare la detrazione pre-
+     vista per il primo figlio;
+ per gli ascendenti (casella “G” barrata) o altri familiari (casella “P” barrata) a carico:
+   – ‘100’ se l’onere grava per intero;
+   – la percentuale nel caso in cui l’onere gravi su più persone. Si ricorda che la detrazione deve essere ripartita in misura uguale tra i
+     soggetti che ne hanno diritto
+Colonna 8 (detrazione 100% affidamento figli): la casella va barrata, nel caso di affidamento esclusivo, congiunto o condiviso dei figli,
+dal genitore che fruisce della detrazione per figli a carico nella misura del 100 per cento. Si ricorda che la detrazione spetta, in mancanza
+di accordo, al genitore affidatario. Nel caso di affidamento congiunto o condiviso la detrazione è ripartita, in mancanza di accordo, nella
+misura del 50 per cento tra i genitori. Se il genitore affidatario o, in caso di affidamento congiunto, uno dei genitori affidatari non può usu-
+fruire in tutto o in parte della detrazione, per limiti di reddito, la detrazione è assegnata per intero al secondo genitore.
+Colonna 10 (n. mesi detrazione figli età da 21 e inferiore a 30): indicare 12 se il figlio (casella ‘F1’ e/o ‘F’ barrata) con di età pari o
+superiore a 21 anni ma inferiore a 30 anni o il figlio con disabilità (casella ‘D’ barrata) di età pari o superiore a 21 anni, è stato a
+carico per tutto il 2025.
+La detrazione per i figli a carico (caselle ‘F1’ e/o ‘F’ barrate) spetta dal mese del compimento dei 21 anni di età del figlio fino al mese
+antecedente al compimento dei 30 anni. Invece, la detrazione spetta per ciascun figlio con disabilità (casella ‘D’ barrata) di età pari o su-
+periore a 21 anni.
+Se, invece, è stato a carico solo per alcuni mesi, riportare il numero dei mesi corrispondenti. Ad esempio, per un figlio nato ad agosto
+2004 e che ha compiuto 21 anni ad agosto 2025, indicare ‘5’. Se il figlio ha avuto meno di 21 anni per tutto il 2025, questa colonna non
+va compilata.
+Casella “Numero figli in affido preadottivo a carico del contribuente”: indicare il numero dei figli in affido preadottivo (righi da 2 a 5
+per i quali è barrata la casella ‘F’, ‘F1’ o ‘D’) per i quali nel prospetto dei familiari a carico non è stato indicato il codice fiscale, al fine di
+salvaguardare la riservatezza delle informazioni ad essi relative.
+
+
+                                                                          20
+

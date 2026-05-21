@@ -1,0 +1,66 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+e) indennità e assegni vitalizi percepiti per l’attività parlamentare e le indennità percepite per le cariche pubbliche elettive (consiglieri re-
+    gionali, provinciali, comunali), nonché quelle percepite dai giudici costituzionali;
+f) rendite vitalizie e le rendite a tempo determinato costituite a titolo oneroso.
+    Le rendite che derivano da contratti stipulati sino al 31 dicembre 2000 costituiscono reddito per il 60 per cento dell’ammontare lordo
+    percepito. Per i contratti stipulati successivamente le rendite costituiscono reddito per l’intero ammontare;
+g) compensi corrisposti per l’attività libero professionale intramuraria svolta dal personale dipendente del Servizio sanitario nazionale
+    (art. 50, comma 1, lett. e) del Tuir).
+Le rendite e gli assegni periodici si presumono percepiti, salvo prova contraria, nella misura e alle scadenze risultanti dai relativi titoli.
+Righi da C6 a C8
+Colonna 2 (Reddito): riportare l’importo dei redditi percepiti indicato:
+ nel punto 4 (altri redditi assimilati) della Certificazione Unica 2026 o nel punto 765 se il sostituto d’imposta ha riconosciuto l’agevo-
+  lazione prevista per i residenti a Campione d’Italia;
+ nel punto 5 (assegni periodici corrisposti al coniuge) della Certificazione Unica 2026 o nel punto 766 se il sostituto d’imposta ha ri-
+  conosciuto l’agevolazione prevista per i residenti a Campione d’Italia. In tali casi va anche barrata la casella di Colonna 1 “Assegno
+  del coniuge”.
+ nel punto 480 (compensi corrisposti agli addetti alle corse ippiche) della Certificazione Unica 2026. In tal caso va anche compilata la
+  colonna 3 (Altri dati) con il codice “3”.
+In colonna 3 (Altri dati) indicare:
+ il codice ‘1’ per i compensi corrisposti per l’attività libero professionale intramuraria svolta dal personale dipendente del Servizio Sanitario
+  Nazionale, se nei punti 751, 753 o 755 della sezione “Particolari tipologie reddituali” della Certificazione Unica è indicato il codice 8;
+ il codice ‘3’ per i compensi corrisposti agli addetti alle corse ippiche;
+ il codice ‘5’, che identifica i redditi prodotti in euro dai residenti a Campione d’Italia, se nella CU 2026 sono compilati i punti 765 o 766
+  o comunque se si hanno i requisiti per fruire di tale agevolazione. Tale codice non va indicato qualora il sostituto d’imposta abbia rico-
+  nosciuto un’agevolazione non spettante.
+In presenza di una Certificazione Unica 2026 che certifichi redditi prodotti in euro dai residenti a Campione d’Italia e redditi per cui non è
+possibile fruire dell’agevolazione prevista per i residenti a Campione d’Italia, occorre compilare distinti righi, secondo le modalità di se-
+guito indicate:
+ se nella CU 2026 è compilato il punto 765 tale importo va riportato in colonna 2;
+ se nella CU 2026 è compilato il punto 766 tale importo va riportato in colonna 2 e va barrata la casella di colonna 1.
+In tali casi indicare il codice ‘5’ nella colonna 3. Tale codice non va indicato qualora il sostituto d’imposta abbia riconosciuto un’agevola-
+zione non spettante.
+ se nella CU 2026 è compilato il punto 774 tale importo va riportato in colonna 2;
+ se nella CU 2026 è compilato il punto 775 tale importo va riportato in colonna 2 e va barrata la casella di colonna 1.
+In tali casi nella colonna 3 non va indicato il codice ‘5’.
+
+SEZIONE III - Ritenute IRPEF e addizionale regionale all’IRPEF
+Rigo C9
+Colonna 1 (Ritenute Irpef): indicare il totale delle ritenute Irpef relative ai redditi di lavoro dipendente e assimilati riportati nelle Sezioni
+I e II. L’importo è indicato nel punto 21 della Certificazione Unica 2026.
+Colonna 2 (Ritenute Imposta sostitutiva RITA): indicare il totale delle ritenute dell’imposta sostitutiva sulla rendita integrativa tem-
+poranea anticipata indicato nelle annotazioni alla Certificazione Unica 2026 con il codice AX. Questa colonna va compilata solo se nella
+casella “Casi particolari” del quadro C è indicato il codice ‘11’.
+Rigo C10: indicare il totale dell’addizionale regionale all’Irpef trattenuta sui redditi di lavoro dipendente e assimilati riportati nelle Se-
+zioni I e II. L’importo è indicato nel punto 22 della Certificazione Unica 2026. Se sono stati percepiti compensi per lavori socialmente
+utili per compilare i righi C9 e C10 seguire le istruzioni relative alla colonna 1 dei righi da C1 a C3 e in particolare il paragrafo “Compensi
+per lavori socialmente utili”.
+
+SEZIONE IV - Ritenute addizionale comunale all’IRPEF
+Rigo C11: indicare le ritenute di acconto 2025 dell’addizionale comunale sui redditi di lavoro dipendente e assimilati riportati nelle Se-
+zioni I e II.
+L’importo è indicato nel punto 26 della Certificazione Unica 2026.
+Rigo C12: indicare le ritenute del saldo 2025 dell’addizionale comunale sui redditi di lavoro dipendente e assimilati indicati nelle Sezioni I e II.
+L’importo è indicato nel punto 27 della Certificazione Unica 2026.
+Rigo C13: indicare le ritenute di acconto 2026 dell’addizionale comunale sui redditi di lavoro dipendente e assimilati.
+L’importo è indicato nel punto 29 della Certificazione Unica 2026.
+
+I lavoratori dipendenti o pensionati che hanno fruito della sospensione delle ritenute Irpef e delle addizionali regionale e comunale al-
+l’Irpef a seguito di eventi eccezionali devono comunque riportare nei righi da C9 a C13 gli importi relativi al totale delle ritenute Irpef e
+delle addizionali regionale e comunale all’Irpef comprensivi di quelle non operate per effetto dei provvedimenti di sospensione. Nel rigo
+F5 del quadro F va indicato l’importo sospeso. Al riguardo vedere in Appendice la voce “Eventi eccezionali”.
+
+
+                                                                        43
+

@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+dalla dichiarazione originaria, deve indicare nel quadro I del modello 730 integrativo un importo non inferiore al credito già utilizzato in
+compensazione. Il contribuente che, invece, non ha compilato il quadro I nel modello 730 originario, oppure pur avendolo compilato non
+ha utilizzato il credito che risulta dalla dichiarazione originaria, può non compilare o compilare anche in modo diverso il quadro I del modello
+integrativo.
+Rigo I2
+Nella casella 1 indicare l’ammontare delle imposte che si intende versare con il modello F24 utilizzando il credito derivante dalle imposte
+sostitutive di cui al rigo C16 del quadro C, nonché di quelle relative ai redditi indicati nei quadri M, T e W.
+Se dalla dichiarazione risulta un credito superiore all’importo indicato nella casella 1, la parte eccedente del credito sarà rimborsata dal-
+l’Amministrazione finanziaria (per la parte che eccede il debito derivante dalle medesime imposte sostitutive); se, invece, il credito che ri-
+sulta dalla dichiarazione è inferiore all’importo indicato nella casella 1, il contribuente potrà utilizzare il credito in compensazione, ma sarà
+tenuto a versare la differenza (sempre con il Mod. F24).
+In alternativa alla compilazione della casella 1, è possibile barrare la casella 2 se si intende utilizzare in compensazione con il modello
+F24 l’intero importo del credito derivante dalle imposte sostitutive di cui al rigo C16 del quadro C, nonché di quelle relative ai redditi in-
+dicati nei quadri M, T e W per il versamento delle altre imposte. In questo caso l’intero credito non sarà rimborsato dall’Amministrazione
+finanziaria.
+L’importo del credito che può effettivamente essere utilizzato in compensazione per il pagamento delle altre imposte (importo che
+potrebbe non coincidere con quello indicato nel quadro I) è riportato nel prospetto modello 730-3/2026 consegnato al contribuente da chi
+presta l’assistenza, in particolare nei righi da 507 a 529 (da 557a 579 per il coniuge).
+In questi righi sono riportate anche le informazioni relative al codice tributo e all’anno di riferimento, da utilizzare per la compilazione del
+modello F24.
+In caso di presentazione della dichiarazione in forma congiunta, i coniugi possono scegliere autonomamente se e in quale misura uti-
+lizzare il credito che risulta dalla liquidazione della propria dichiarazione per il pagamento delle imposte dovute da ciascuno di essi. Per-
+tanto, non è consentito utilizzare il credito di un coniuge per il pagamento delle imposte dovute dall’altro coniuge.
+In caso di presentazione del modello 730 integrativo, il contribuente che nel modello 730 originario ha compilato il quadro I, rigo I2, e
+che, entro la data di presentazione del modello 730 integrativo, ha già utilizzato in compensazione nel modello F24 il credito che risulta
+dalla dichiarazione originaria, deve indicare nel quadro I del modello 730 integrativo un importo non inferiore al credito già utilizzato in
+compensazione. Il contribuente che, invece, non ha compilato il quadro I nel modello 730 originario, oppure pur avendolo compilato non
+ha utilizzato il credito che risulta dalla dichiarazione originaria, può non compilare o compilare anche in modo diverso il quadro I del modello
+integrativo.
+
+13. QUADRO L - Ulteriori dati
+In sede di conversione del decreto fiscale collegato alla legge di bilancio 2019, il legislatore ha innovato le agevolazioni già previste per
+Campione d’Italia. A seguito di tale modifica, a decorrere dall’anno d’imposta 2018, tutti i redditi prodotti in euro dai contribuenti iscritti nei
+registri anagrafici del Comune di Campione d’Italia concorrono a formare il reddito complessivo al netto di una riduzione pari al 30 per
+cento, con un abbattimento minimo di euro 26.000.
+Si considerano iscritte nei registri anagrafici del Comune di Campione d’Italia anche le persone fisiche aventi domicilio fiscale nel mede-
+simo comune le quali, già residenti nel Comune di Campione d’Italia, sono iscritte nell’anagrafe degli italiani residenti all’estero (AIRE)
+dello stesso Comune e residenti nel Canton Ticino della Confederazione elvetica.
+Al fine di godere dell’agevolazione, il contribuente compilerà il modello 730/2026 nel modo usuale e successivamente indicherà nel quadro
+L l’ammontare dei soli redditi prodotti in euro, già indicati nei rispettivi quadri A, B, D e M, per i quali intende usufruire dell’agevolazione.
+Dall’anno d’imposta 2020 l’imposta netta dovuta dalle persone fisiche iscritte nei registri anagrafici del comune di Campione d’Italia, re-
+lativa ai redditi prodotti in euro e in franchi svizzeri nel periodo in cui si è stati iscritti nei predetti registri, è ridotta nella misura del 50 per
+cento per dieci periodi d’imposta.
+L’agevolazione si applica ai sensi e nei limiti del regolamento (UE) n. 1407/2013 della Commissione, del 18 dicembre 2013, relativo al-
+l’applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell’Unione europea agli aiuti «de minimis», del regolamento (UE)
+n. 1408/2013 della Commissione, del 18 dicembre 2013, relativo all’applicazione degli articoli 107 e 108 del Trattato sul funzionamento
+dell’Unione europea agli aiuti «de minimis» nel settore agricolo e del regolamento (UE) n. 717/2014 della Commissione, del 27 giugno
+2014, relativo all’applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell’Unione europea agli aiuti «de minimis» nel set-
+tore della pesca e dell’acquacoltura. Pertanto, i soggetti per cui l’agevolazione costituisce aiuto di Stato, ai fini della legittimazione della
+sua fruizione, sono tenuti all’indicazione dell’aiuto nel prospetto degli “Aiuti di Stato” presente nel modello REDDITI PF3 e quindi non pos-
+sono utilizzare il modello 730.
+Rigo L1 - Redditi prodotti in euro Campione d’Italia
+Colonna 1 (Codice): indicare il codice identificativo dei redditi prodotti in euro;
+‘1’ redditi dominicali;
+‘2’ redditi agrari;
+‘3’ redditi da fabbricati;
+‘6’ redditi diversi di cui al quadro D e redditi di cui al quadro M.
+Colonna 2 (Importo): indicare l’ammontare dei redditi prodotti in euro.
+Rigo L2 - Redditi prodotti in franchi svizzeri Campione d’Italia
+Colonna 1 (Codice): indicare il codice identificativo dei redditi prodotti in franchi svizzeri;
+‘1’ redditi dominicali;
+‘2’ redditi agrari;
+
+
+                                                                         116
+

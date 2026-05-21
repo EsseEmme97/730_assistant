@@ -1,0 +1,72 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+In caso di esercizio della facoltà di cui all’art. 1, comma 26, della legge n. 207 del 2024, agli effetti della determinazione delle plusvalenze
+e delle minusvalenze di cui alla lett. c-sexies) del comma 1 dell’art. 67 del Tuir, per ciascuna cripto-attività posseduta alla data del 1° gennaio
+2025, può essere assunto, in luogo del costo o del valore di acquisto, il valore a tale data, determinato ai sensi dell’articolo 9 del Tuir.
+CESSIONI ANTECEDENTI AL 1° GENNAIO 2025
+Nel rigo T41 colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi percepiti, oppure il valore normale in caso di permuta, rea-
+lizzati mediante rimborso o cessione a titolo oneroso, permuta o detenzione di cripto-attività, comunque denominate, relative a cessioni poste
+in essere antecedentemente al 1°gennaio 2025, e in colonna 2 (Totale dei costi o dei valori di acquisto) il relativo costo di acquisto.
+Nel rigo T42, colonna 1 (Corrispettivo), indicare l’importo derivante dalla cessione posta in essere antecedentemente al 1°gennaio
+2025 avvenuta qualora il contribuente si sia avvalso dell’opzione per la rideterminazione del valore di ciascuna cripto-attività posseduta
+alla data del 1° gennaio 2023 ai sensi dell’art. 1, comma 133, della legge n. 197 del 2022 e in colonna 2 (Costo o valore di acquisto
+rideterminato) il relativo costo di acquisto.
+CESSIONI DAL 1° GENNAIO AL 31 DICEMBRE 2025
+Nel rigo T41 colonna 3 (Totale dei corrispettivi), indicare il totale dei corrispettivi percepiti, oppure il valore normale in caso di permuta,
+realizzati mediante rimborso o cessione a titolo oneroso, permuta o detenzione di cripto-attività, comunque denominate relative a cessioni
+poste in essere a decorrere dal 1°gennaio 2025, e in colonna 4 (Totale dei costi o dei valori di acquisto) il relativo costo di acquisto.
+Nel rigo T42 colonna 3 (Corrispettivo), indicare l’importo derivante dalla cessione avvenuta qualora il contribuente si sia avvalso del-
+l’opzione per la rideterminazione del valore di ciascuna cripto-attività posseduta alla data del 1° gennaio 2023 ai sensi dell’art. 1, comma
+133, della legge n. 197 del 2022 o alla data del 1° gennaio 2025 ai sensi dell’art. 1, comma 26, della legge n. 207 del 2024 e in co-
+lonna 4 (Costo o valore di acquisto rideterminato) il relativo costo di acquisto.
+          Si ricorda che nel caso di rideterminazione del valore d’acquisto delle cripto-attività, l’assunzione del valore “ridetermi-
+          nato” – in luogo del costo o del valore d’acquisto – non consente il realizzo di minusvalenze utilizzabili ai sensi del com-
+          ma 9-bis dell’articolo 68 del Tuir.
+
+Nel rigo T43 (Eccedenza minusvalenze anni precedenti), vanno indicate le minusvalenze degli anni precedenti indicate nel rigo T105
+del quadro T del Modello 730 2025 o nel rigo RT105 del quadro RT del Modello Redditi 2025 PF da portare in compensazione con le plu-
+svalenze indicate nella presente sezione.
+Nel rigo T44 (Eccedenza delle minusvalenze certificate dagli intermediari), colonna 2, devono essere indicate le eccedenze di mi-
+nusvalenze certificate dagli intermediari anche se relative ad anni precedenti ma non oltre il quarto (indicate in colonna 1).
+Nel rigo T45 (Eccedenza d’imposta sostitutiva risultante dalla precedente dichiarazione non compensata), indicare l’eccedenza
+d’imposta sostitutiva risultante dalla precedente dichiarazione fino a concorrenza dell’imposta sostitutiva. A tal fine si tiene conto delle ec-
+cedenze dell’imposta sostitutiva riportate nel rigo RX21, colonna 5 del quadro RX del Modello Redditi 2025 Persone fisiche.
+
+SEZIONE VII - Minusvalenze non compensate nell’anno
+In questa sezione vanno riportate le minusvalenze residue che non si sono potute compensare nel presente quadro. In particolare, indicare:
+ nel rigo T101 (Sezione I), colonne da 1 a 4 suddivise per ciascun periodo d’imposta, le eventuali quote residue delle minusvalenze ri-
+   sultanti dalla sezione I delle dichiarazioni Modello Redditi PF o dalla sezione I delle dichiarazioni Modello 730 relative ai periodi d’im-
+   posta 2021, 2022, 2023, 2024. Si specifica che, per il periodo d’imposta 2024, le eventuali quote residue delle minusvalenze risultanti
+   dalla sezione I del modello 730 sono esposte nel rigo 150, colonna 1 del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025;
+ nel rigo T102 (Sezione II) colonne da 1 a 4, le eventuali quote residue delle minusvalenze risultanti dalla sezione II delle dichiarazioni
+   Modello Redditi PF o dalla sezione II delle dichiarazioni Modello 730 relative ai periodi d’imposta 2021, 2022, 2023, 2024. Si specifica
+   che, per il periodo d’imposta 2024, le eventuali quote residue delle minusvalenze risultanti dalla sezione II del modello 730 sono espo-
+   ste nel rigo 150, colonna 2 del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025;
+ nel rigo T103 (Sezione III), colonne da 1 a 4, suddivise per ciascun periodo d’imposta, le eventuali quote residue delle minusvalenze ri-
+   sultanti dalla sezione III delle dichiarazioni Modello Redditi PF o dalla sezione III delle dichiarazioni Modello 730 relative ai periodi d’im-
+   posta 2021, 2022, 2023, 2024. Si specifica che, per il periodo d’imposta 2024, le eventuali quote residue delle minusvalenze risultanti
+   dalla sezione III del modello 730 sono esposte nel rigo 150, colonna 3 del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025;
+ nel rigo T104 (Sezione IV), colonne da 1 a 4, l’eventuale quota residua delle minusvalenze risultante dalla sezione IV delle dichiara-
+   zioni Modello Redditi PF o dalla sezione IV delle dichiarazioni Modello 730 relative ai periodi d’imposta 2021, 2022, 2023, 2024. Si spe-
+   cifica che, per il periodo d’imposta 2024, le eventuali quote residue delle minusvalenze risultanti dalla sezione IV del modello 730 sono
+   esposte nel rigo 150, colonna 4 del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025;
+ nel rigo T105 (Sezione V), le eventuali quote residue delle minusvalenze risultanti dalla sezione V delle dichiarazioni Modello Redditi
+   PF o dalla sezione V delle dichiarazioni Modello 730 relative ai periodi d’imposta 2023 e 2024. Si specifica che, per il periodo d’imposta
+   2024, le eventuali quote residue delle minusvalenze risultanti dalla sezione V del modello 730 sono esposte nel rigo 150, colonna 5 del
+   prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025.
+Nei righi T101 e T102 non devono essere indicate le minusvalenze certificate dagli intermediari.
+
+SEZIONE VIII - Riepilogo importi a credito
+Rigo T111 - Imposta a credito Sez. I e II
+Nel rigo T111, indicare:
+ in colonna 1 (Eccedenza precedente), l’ammontare delle eccedenze d’imposta sostitutiva risultanti dalla precedente dichiarazione e
+  riportate nel rigo RX20, colonna 5, del Modello Redditi 2025 o nel rigo 321 colonna 7 (o nel rigo 371 colonna 7 per il coniuge dichiarante)
+  del modello 730-3 2025;
+ in colonna 2 (Compensata nel Mod. F24), la parte dell’eccedenza compensata utilizzando il modello F24;
+Rigo T112 - Imposta a credito Sez. V
+Nel rigo T112, indicare in colonna 1 (Eccedenza precedente), l’ammontare delle eccedenze d’imposta sostitutiva risultanti dalla prece-
+dente dichiarazione e riportate nel rigo RX21, colonna 5, del Modello Redditi 2025.
+
+
+                                                                       131
+

@@ -1,0 +1,92 @@
+                                          MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ nei comuni di cui alla delibera CIPE 8 aprile 1987, n. 152, pubblicata nella             con riferimento alle dichiarazioni presentate negli anni precedenti, ma non
+   Gazzetta Ufficiale n. 93 del 22 aprile 1987, non compresi nei punti prece-              oltre quelle relative ai redditi 2015, sempreché per ciascuna delle annualità
+   denti;                                                                                  risulti accertata la morosità del conduttore nell’ambito del procedimento di
+ nei comuni di cui alla delibera CIPE 13 novembre 2003, pubblicata nella                  convalida dello sfratto conclusosi nel 2025.
+   Gazzetta Ufficiale n. 40 del 18 febbraio 2004, non compresi nei punti pre-
+   cedenti;                                                                                 Eccedenze risultanti dalla precedente dichiarazione
+ nei comuni della Campania e della Basilicata colpiti dagli eventi tellurici              Se il contribuente non fa valere l’eccedenza risultante dalla precedente di-
+   dei primi anni ottanta.                                                                 chiarazione nella dichiarazione dei redditi successiva o se questa non è
+Il sopracitato art. 8 della L. 431/98 al comma 4 dispone che il CIPE provveda              presentata perché ricorrono le condizioni di esonero, può chiederne il rim-
+ogni 24 mesi all’aggiornamento dell’elenco dei comuni ad alta densità abi-                 borso presentando un’apposita istanza agli uffici dell’Agenzia delle Entrate
+tativa. Al riguardo, si fa presente che, se in seguito all’aggiornamento pe-               competenti in base al domicilio fiscale.
+riodico operato dal CIPE, il comune ove è sito l’immobile non rientri più                  Resta fermo che se il contribuente nell’anno successivo a quello in cui dalla
+nell’elenco di quelli ad alta tensione abitativa, il locatore non è più ammesso            dichiarazione è emerso un credito, ricorrendo le condizioni di esonero, non
+a fruire dell’agevolazione fiscale prevista ai fini dell’Irpef sin dall’inizio del         presenta la dichiarazione dei redditi, può indicare il credito in questione nella
+periodo d’imposta in cui interviene la delibera del CIPE.                                  prima dichiarazione successivamente presentata.
+ Condizioni per essere considerati residenti                                               Eventi eccezionali
+Si considerano fiscalmente residenti in Italia le persone fisiche che, per la              I contribuenti nei confronti dei quali opera la sospensione dei termini relativi
+maggior parte del periodo d’imposta (ossia 183 giorni in un anno, o 184                    all’adempimento degli obblighi di natura tributaria sono identificati dai se-
+giorni in caso di anno bisestile):                                                         guenti codici:
+ hanno la residenza, ai sensi del codice civile, nel territorio dello Stato;              1 per i contribuenti vittime di richieste estorsive per i quali l’articolo 20,
+ hanno il domicilio, nella definizione resa dal medesimo articolo 2, comma                    comma 2, della legge 23 febbraio 1999, n. 44, ha disposto la proroga di
+   2, del TUIR, nel territorio dello Stato, secondo la quale per domicilio si in-              tre anni dei termini di scadenza degli adempimenti fiscali ricadenti entro
+   tende il luogo in cui si sviluppano, in via principale, le relazioni personali              un anno dalla data dell’evento lesivo, con conseguente ripercussione
+   e familiari della persona;                                                                  anche sul termine di presentazione della dichiarazione annuale;
+ sono presenti nel territorio dello Stato, tenuto conto anche delle frazioni              99 per i contribuenti colpiti da altri eventi eccezionali.
+   di giorno;                                                                              Ai predetti contribuenti che usufruiscono dell’assistenza fiscale non sono
+ sono iscritte nell’anagrafe della popolazione residente, condizione, que-                applicabili anche le eventuali proroghe dei termini per la presentazione delle
+   st’ultima, che non riveste più carattere di “presunzione assoluta” bensì di             dichiarazioni dei redditi. Infatti, l’applicazione di tali proroghe non è attuabile
+   “presunzione relativa” che ammette la prova contraria.                                  in un sistema complesso, quale quello dell’assistenza fiscale che vede coin-
+La residenza fiscale delle persone fisiche si considera in Italia al ricorrere,            volti, oltre al contribuente e all’amministrazione finanziaria, anche i sostituti
+per la maggior parte del periodo d’imposta, di uno dei quattro criteri tra loro            d’imposta, i Centri di assistenza fiscale e i professionisti.
+alternativi di collegamento indicati dall’articolo 2 del TUIR.
+Ai fini del computo della maggior parte del periodo d’imposta, si ha riguardo               Familiari a carico - Casi particolari di compilazione
+anche a periodi non consecutivi nel corso dell’anno, sommandoli, quindi,                      della casella F1
+tra loro. Pertanto, ai fini della residenza fiscale in Italia, non è necessario            Si precisa che, anche se le detrazioni per familiari a carico, non prevedono
+che i criteri di collegamento richiesti dalla norma ricorrano in modo conti-               una distinzione tra il primo figlio e i figli successivi, la casella F1 del prospetto
+nuativo ed ininterrotto, ma è sufficiente che si verifichino per 183 – o 184 in            “Familiari a carico” deve, comunque, essere compilata per consentire al sog-
+caso di anno bisestile – giorni nel corso di un anno solare.                               getto che presta l’assistenza fiscale l’applicazione al primo figlio in caso di
+La circolare n. 20/E del 4 novembre 2024 chiarisce che i criteri per essere
+                                                                                           mancanza del coniuge, della detrazione prevista per quest’ultimo se più fa-
+considerati fiscalmente residenti in Italia restano quelli previsti dall’articolo
+2 del TUIR (come illustrati nel precedente paragrafo) e non subiscono alcun                vorevole. Pertanto, se per il figlio non spettano le detrazioni per i figli a carico
+mutamento per coloro che svolgono un’attività lavorativa in smart working.                 (ad esempio perché nato a maggio 2025), la casella F1 non va compilata.
+In ogni caso, ai sensi della legislazione italiana, sono sempre considerati                Si precisa che il contribuente che convive con il figlio del coniuge deceduto
+residenti, salvo prova contraria, coloro che sono stati cancellati dalle ana-              beneficia solo della detrazione per figli a carico, senza possibilità di fruire
+grafi della popolazione residente in quanto emigrati in territori aventi un re-            della detrazione prevista per il coniuge a carico.
+gime fiscale privilegiato, individuati con DM 4 maggio 1999.                               Si illustrano i seguenti esempi relativi ad alcuni casi particolari:
+Per ulteriori approfondimenti si rinvia alla Circolare n. 20/E del 4 novembre              1. Presenza di due figli fiscalmente a carico, di cui il primo, con età pari o su-
+2024.                                                                                         periore a 21 anni ma inferiore a 30 anni, abbia contratto matrimonio il 31
+                                                                                              luglio 2025 e da tale data sia divenuto a carico del proprio coniuge.
+ Credito d’imposta per canoni di locazione non percepiti                                     Nel caso in esame il secondo figlio, di minore età anagrafica, riveste fiscal-
+L’art. 26 del Tuir dispone che per le imposte versate sui canoni venuti a sca-                mente per i primi sette mesi la qualifica di “secondo figlio”, mentre per i suc-
+denza e non percepiti, come da accertamento avvenuto nell’ambito del pro-                     cessivi cinque mesi, se ha età pari o superiore a 21 anni ma inferiore a 30
+cedimento giurisdizionale di convalida di sfratto per morosità, è riconosciuto                anni, esso assume la veste di “primo figlio”. Pertanto, ai fini della compi-
+un credito d’imposta di pari ammontare.                                                       lazione del prospetto “Familiari a carico” occorre compilare due caselle F1
+Per determinare il credito d’imposta spettante è necessario calcolare le im-                  e, conseguentemente, compilare due distinti prospetti del predetto modello:
+poste pagate in più relativamente ai canoni non percepiti riliquidando la di-                 uno per descrivere la situazione del primo periodo, indicando il codice fis-
+chiarazione dei redditi di ciascuno degli anni per i quali, in base                           cale del figlio che ha contratto matrimonio ed il numero dei mesi (7) sino a
+all’accertamento avvenuto nell’ambito del procedimento giurisdizionale di                     tale data; l’altro per rappresentare la situazione del secondo periodo, indi-
+convalida di sfratto per morosità del conduttore, sono state pagate maggiori                  cando il codice fiscale dell’altro figlio rimasto fiscalmente a carico ed il nu-
+imposte per effetto di canoni di locazione non riscossi.
+                                                                                              mero dei mesi (5) per i quali quest’ultimo viene considerato “primo figlio”.
+Nell’effettuare le operazioni di riliquidazione si deve tener conto della rendita
+catastale degli immobili e di eventuali rettifiche ed accertamenti operati dagli              Se il secondo figlio ha meno di 21 anni, considerato che dal 1° marzo
+uffici.                                                                                       2022 per questi figli non spettano più le detrazioni per figli a carico, occor-
+Ai fini del calcolo del credito d’imposta spettante non rileva, invece, quanto                rerà compilare una sola casella F1 e, pertanto, verrà compilato un solo
+pagato ai fini del contributo al servizio sanitario nazionale.                                prospetto del modello.
+                                                                                              In particolare, nel rigo 2 del prospetto dei familiari a carico, oltre a barrare
+Attenzione: l’eventuale successiva riscossione totale o parziale dei canoni                   la casella F1 e indicare la lettera C nella colonna 7, nella colonna 5 occor-
+per i quali si è usufruito del credito d’imposta come sopra determinato, com-                 rerà indicare il codice fiscale del figlio che ha contratto matrimonio. Nella
+porterà l’obbligo di dichiarare tra i redditi soggetti a tassazione separata
+                                                                                              colonna 6 andrà indicato il numero dei mesi per cui è stato a carico (7) e
+(salvo opzione per la tassazione ordinaria) il maggior reddito imponibile ri-
+determinato, anche nell’ipotesi di contratto di locazione per il quale il con-                nella colonna 10 il numero 7.
+tribuente abbia deciso di avvalersi dell’opzione per la “cedolare secca”.                     Nel rigo 3 andrà barrata la casella F e nella colonna 7 andrà indicata la
+Il credito d’imposta in questione può essere indicato nella prima dichiara-                   percentuale di detrazione spettante. Nella colonna 5 andrà indicato il
+zione dei redditi utile successiva alla conclusione del procedimento giuri-                   codice fiscale del secondo figlio; nella colonna 6 il numero dei mesi per cui
+sdizionale di convalida dello sfratto e comunque non oltre il termine ordinario               è stato a carico (12). La colonna 10 non andrà compilata poiché da marzo
+di prescrizione decennale.                                                                    2022 in poi, per lui, non spettano più le detrazioni per figli a carico.
+In ogni caso, qualora il contribuente non intenda avvalersi del credito d’im-              2. Contribuente con un unico figlio fiscalmente a carico al 50% per i primi 4
+posta nell’ambito della dichiarazione dei redditi, ha la facoltà di presentare                mesi ed al 100% per i successivi 8 mesi dell’anno.
+agli uffici finanziari competenti, entro i termini di prescrizione sopra indicati,            Qualora nel corso dell’anno 2025 si sia verificata una variazione della per-
+apposita istanza di rimborso.                                                                 centuale di spettanza della detrazione, per la compilazione del prospetto
+Per quanto riguarda i periodi d’imposta utili cui fare riferimento per la ride-               “Familiari a carico” occorre procedere come precisato nel caso prece-
+terminazione delle imposte e del conseguente credito, vale il termine di pre-                 dente e, quindi, utilizzare due distinti prospetti, ciascuno corrispondente ai
+scrizione ordinaria di dieci anni e, pertanto, si può effettuare detto calcolo                diversi periodi.
+
+
+                                                                                     136
+

@@ -1,0 +1,76 @@
+                                               MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+5. Chi può presentare il modello 730
+  Possono utilizzare il modello 730 precompilato o ordinario, i contribuenti che nel 2026 sono:
+   pensionati o lavoratori dipendenti (compresi i lavoratori italiani che operano all’estero per i quali il reddito è determinato sulla base della retribuzione
+    convenzionale definita annualmente con apposito decreto ministeriale);
+   persone che percepiscono indennità sostitutive di reddito di lavoro dipendente (es. integrazioni salariali, indennità di mobilità);
+   soci di cooperative di produzione e lavoro, di servizi, agricole e di prima trasformazione dei prodotti agricoli e di piccola pesca;
+   sacerdoti della Chiesa cattolica;
+   giudici costituzionali, parlamentari nazionali e altri titolari di cariche pubbliche elettive (consiglieri regionali, provinciali, comunali, ecc.);
+   persone impegnate in lavori socialmente utili;
+   lavoratori con contratto di lavoro a tempo determinato per un periodo inferiore all’anno. Questi contribuenti possono presentare il 730 precompilato diretta-
+    mente all’Agenzia delle entrate oppure possono rivolgersi:
+     – al sostituto d’imposta, se il rapporto di lavoro dura almeno dal mese di presentazione della dichiarazione al terzo mese successivo;
+     – a un Caf-dipendenti o a un professionista abilitato, se il rapporto di lavoro dura almeno dal mese di presentazione della dichiarazione al terzo mese
+       successivo e si conoscono i dati del sostituto d’imposta che dovrà effettuare il conguaglio;
+   personale della scuola con contratto di lavoro a tempo determinato. Questi contribuenti possono presentare il 730 precompilato direttamente all’Agen-
+    zia delle entrate oppure possono rivolgersi al sostituto d’imposta o a un Caf-dipendenti o a un professionista abilitato, se il contratto dura almeno dal
+    mese di settembre dell’anno 2025 al mese di giugno dell’anno 2026;
+   produttori agricoli esonerati dalla presentazione della dichiarazione dei sostituti d’imposta (Mod. 770), Irap e Iva;
+   persone che percepiscono alcune tipologie di redditi soggetti a tassazione separata e/o a imposta sostitutiva, nonché da rivalutazione del valore dei
+    terreni;
+   persone che percepiscono redditi derivanti da cessione di partecipazioni non qualificate, obbligazioni e altri strumenti che generano plusvalenze, non-
+    ché plusvalenze derivanti dalle cessioni di partecipazioni qualificate e dalla cessione di cripto-attività.
+
+I contribuenti sopra elencati possono presentare il modello 730 senza sostituto, precompilato o ordinario, indipendentemente dall’avere
+o meno, nel corso del 2026, un sostituto d’imposta tenuto a effettuare il conguaglio.
+Il modello 730 senza sostituto precompilato va presentato direttamente all’Agenzia delle entrate ovvero a un Caf o a un professionista abilitato.
+Il modello 730 senza sostituto ordinario va presentato a un Caf o a un professionista abilitato.
+In entrambi i casi nelle informazioni relative al contribuente va indicata la lettera “A” nella casella “730 senza sostituto” e nel riquadro “Dati del
+sostituto d’imposta che effettuerà il conguaglio” va barrata la casella “Mod. 730 dipendenti senza sostituto”. Se dalla dichiarazione emerge un
+credito, il rimborso viene erogato dall’Agenzia delle entrate. Se, invece, emerge un debito, il pagamento viene effettuato tramite il modello F24.
+Possono utilizzare il modello 730 precompilato o ordinario i contribuenti che nel 2025 hanno percepito almeno uno dei seguenti redditi:
+ redditi di lavoro dipendente e redditi assimilati a quelli di lavoro dipendente (es. co.co.co. e contratti di lavoro a progetto);
+ redditi dei terreni e dei fabbricati;
+ redditi di capitale;
+ redditi di lavoro autonomo per i quali non è richiesta la partita IVA (es. prestazioni di lavoro autonomo non esercitate abitualmente);
+ redditi diversi (es. redditi di terreni e fabbricati situati all’estero);
+ alcuni dei redditi assoggettabili a tassazione separata e a imposta sostituiva e i dati relativi alla rivalutazione dei terreni indicati nel qua-
+   dro M e le plusvalenze di natura finanziaria indicate nel quadro T.
+Inoltre, possono utilizzare il modello 730 anche coloro che adempiono agli obblighi relativi al monitoraggio delle attività estere di natura fi-
+nanziaria o patrimoniale a titolo di proprietà o di altro diritto reale, e/o che sono tenuti al pagamento delle relative imposte (IVAFE, IVIE e
+Imposta cripto-attività), compilando il quadro W.
+Chi presenta la dichiarazione per conto di persone incapaci, compresi i minori, o per il contribuente deceduto può utilizzare il modello
+730 se per questi ricorrono le condizioni descritte.
+I contribuenti sopra elencati che scelgono di utilizzare il modello REDDITI PF, devono presentarlo in via telematica all’Agenzia delle entrate.
+Coloro che nel 2025 e/o nel 2026 non sono residenti in Italia possono utilizzare il solo modello REDDITI PF (vedi in Appendice
+la voce “Condizioni per essere considerati residenti”).
+                                                                               CASI DI ESONERO
+  È esonerato dalla presentazione della dichiarazione il contribuente che possiede esclusivamente i redditi indicati nella prima colonna,
+  se si sono verificate le condizioni descritte nella seconda colonna.
+  L’esonero non si applica se il contribuente deve restituire, in tutto o in parte, il trattamento integrativo e/o la somma che non concorre alla formazione
+  del reddito complessivo.
+                                        TIPO DI REDDITO                                                                                   CONDIZIONI
+ Abitazione principale, relative pertinenze e altri fabbricati non locati (*)
+ Lavoro dipendente o pensione                                                                                       1. Redditi corrisposti da un unico sostituto d’imposta obbli-
+                                                                                                                       gato ad effettuare le ritenute di acconto o corrisposti da
+ Lavoro dipendente o pensione + Abitazione principale, relative pertinenze                                             più sostituti purché certificati dall’ultimo che ha effettuato
+ e altri fabbricati non locati (*)                                                                                     il conguaglio
+ Rapporti di collaborazione coordinata e continuativa compresi i lavori a progetto.
+ Sono escluse le collaborazioni di carattere amministrativo-gestionale di natura                                    2. Le detrazioni per coniuge e familiari a carico sono spettanti
+ non professionale rese in favore di società e associazioni sportive dilettantistiche                                  e non sono dovute le addizionali regionale e comunale
+ Redditi esenti.
+ Esempi: rendite erogate dall’Inail esclusivamente per invalidità permanente o per morte, alcune
+ borse di studio, pensioni di guerra, pensioni privilegiate ordinarie corrisposte ai militari di leva, pen-
+ sioni, indennità, comprese le indennità di accompagnamento e assegni erogati dal Ministero del-
+ l’Interno ai ciechi civili, ai sordi e agli invalidi civili, sussidi a favore degli hanseniani, pensioni sociali
+ Redditi soggetti ad imposta sostitutiva (diversi da quelli soggetti a cedolare secca).
+ Esempi: interessi sui BOT o sugli altri titoli del debito pubblico
+ Redditi soggetti a ritenuta alla fonte a titolo di imposta.
+ Esempi: interessi sui conti correnti bancari o postali; redditi derivanti da lavori socialmente utili
+ (*) L’esonero non si applica se il fabbricato non locato è situato nello stesso comune dell’abitazione principale. Abitazione principale e pertinenze per le quali non è dovuta l’Imu.
+
+
+                                                                                               6
+

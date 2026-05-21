@@ -1,0 +1,70 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+‘3’ credito di imposta sostitutiva IVAFE riportato nella colonna 7 del rigo 307 (o nella colonna 7 del rigo 357 per il coniuge dichiarante)
+     del Mod. 730-3/2026 originario;
+‘4’ credito di imposta sostitutiva redditi capitale fonte estera riportato nella colonna 7 del rigo 310 (o nella colonna 7 del rigo 360 per il
+     coniuge dichiarante) del Mod. 730-3/2026 originario;
+‘5’ credito di imposta sostitutiva mance settore turistico alberghiero riportato nella colonna 7 del rigo 311 (o nella colonna 7 del rigo 361
+     per il coniuge dichiarante) del Mod. 730-3/2026 originario;
+‘8’ credito di imposta sostitutiva su bonus e stock option riportato nella colonna 7 del rigo 314 (o nella colonna 7 del rigo 364 per il coniuge
+    dichiarante) del Mod. 730-3/2026 originario;
+‘9’ credito di imposta sostitutiva da attività di noleggio occasionale imbarcazioni e navi da diporto riportato nella colonna 7 del rigo 315
+     (o nella colonna 7 del rigo 365 per il coniuge dichiarante) del Mod. 730-3/2026 originario;
+‘10’ credito di imposta sostitutiva redditi da beni sequestrati riportato nella colonna 7 del rigo 316 (o nella colonna 7 del rigo 366 per il co-
+     niuge dichiarante) del Mod. 730-3/2026 originario;
+‘11’ credito di imposta sostitutiva sulle lezioni private riportato nella colonna 7 del rigo 317 (o nella colonna 7 del rigo 367 per il coniuge
+     dichiarante) del Mod. 730-3/2026 originario;
+‘13’ credito di imposta sostitutiva da plusvalenze assoggettate a imposta sostitutiva riportato nella colonna 7 del rigo 321 (o nella colonna
+     7 del rigo 371 per il coniuge dichiarante) del Mod. 730-3/2026 originario.
+
+SEZIONE IX - Altri Dati
+Rigo F11
+Nella colonna 1 (codice): indicare uno dei seguenti codici:
+‘1’ somma che non concorre alla formazione del reddito complessivo erogata e non spettante;
+‘2’ detrazioni incapienti rimborsate
+Colonna 2 (importo)
+Se in colonna 1 è indicato il codice ‘1’ (somma erogata e non spettante) e in presenza di una Certificazione Unica così compilata:
+ punto 718 della CU con il codice “2”;
+ punto 724 della Cu non compilato;
+ punto 725 della CU compilato
+riportare in tale colonna il solo importo indicato nel punto 725.
+Se in colonna 1 è indicato il codice ‘2’ (detrazioni incapienti rimborsate), indicare il credito riconosciuto dal sostituto d’imposta con ri-
+ferimento alla detrazione per canoni di locazione che non ha trovato capienza nell’imposta lorda, risultante dal punto 371 della Certifica-
+zione Unica 2026 (“Credito riconosciuto per canoni di locazione”).
+
+Rigo F14 - Eccedenza versamento imposte sostitutive
+Nella colonna 1 (codice imposta): indicare uno dei seguenti codici corrispondenti alle eccedenze di versamento da imposta sostitutiva:
+‘1’ eccedenza di versamento di imposta sostitutiva su cripto-attività;
+‘2’ eccedenza di versamento di imposta sostitutiva IVIE;
+‘3’ eccedenza di versamento di imposta sostitutiva IVAFE;
+‘4’ eccedenza di versamento di imposta sostitutiva redditi capitale fonte estera;
+‘5’ eccedenza di versamento di imposta sostitutiva da mance settore turistico alberghiero;
+‘6’ eccedenza di versamento di imposta sostitutiva su proventi delle obbligazioni non assoggettabili a imposta sostitutiva
+‘7’ eccedenza di versamento di imposta sostitutiva da proventi derivanti da depositi in garanzia;
+‘8’ eccedenza di versamento di imposta sostitutiva su bonus e stock option;
+‘9’ eccedenza di versamento di imposta sostitutiva da attività di noleggio occasionale imbarcazioni e navi da diporto;
+‘10’ eccedenza di versamento di imposta sostitutiva redditi da beni sequestrati;
+‘11’ eccedenza di versamento di imposta sostitutiva sulle lezioni private;
+‘12’ eccedenza di versamento di imposta sostitutiva pensionati esteri;
+‘13’ eccedenza di imposta sostitutiva da plusvalenze assoggettate a imposta sostitutiva;
+‘14’ eccedenza di versamento di imposta sostitutiva da plusvalenze assoggettate a imposta sostitutiva cripto-attività;
+‘15’ eccedenza di versamento di imposta sostitutiva frontalieri su retribuzioni svizzere.
+Nella colonna 2 (importo): indicare l’ammontare dell’eccedenze da versamento di imposta sostitutiva corrispondente al codice indicato
+in colonna 1.
+
+Rigo F15 (Importo esente imputato per trasparenza al socio IAP)
+Nella colonna indicare la somma dei redditi domenicali e/o agrari non imponibili ai fini Irpef attribuiti per trasparenza al socio IAP dalla so-
+cietà semplice che fruisce del regime agevolato previsto per imprenditori agricoli professionali. L’importo indicato non può essere supe-
+riore ad euro 12.500. Se superiore a tale importo, il reddito dominicale e/o agrario imponibile ai fini Irpef che eccede i 12.500 deve essere
+indicato nel quadro A, colonna 2, con il codice 11.
+
+11. QUADRO G - Crediti d’imposta
+In questo quadro vanno indicati:
+ i crediti d’imposta relativi ai fabbricati;
+ il credito d’imposta per il reintegro delle anticipazioni sui fondi pensione;
+ il credito d’imposta per i redditi prodotti all’estero;
+ il credito d’imposta per gli immobili colpiti dal sisma in Abruzzo;
+
+
+                                                                      106
+

@@ -1,0 +1,117 @@
+                                                                                  CODICI CATASTALI COMUNALI
+COD.                                    COD.                                      COD.                                        COD.                                  COD.
+COM.    COMUNE                  PROV.   COM.    COMUNE                    PROV.   COM.   COMUNE                       PROV.   COM.    COMUNE                PROV.   COM.    COMUNE                     PROV.
+
+A001   ABANO TERME               PD     A137   ALBAREDO D'ADIGE            VR     A271 ANCONA                            AN   A401   ARICCIA                 RM     A535   BACOLI                       NA
+A004   ABBADIA CERRETO           LO     A138   ALBARETO                    PR     A272 ANDALI                            CZ   A402   ARIELLI                 CH     A536   BADALUCCO                    IM
+A005   ABBADIA LARIANA           LC     A139   ALBARETTO DELLA TORRE       CN     A273 ANDALO VALTELLINO                 SO   A403   ARIENZO                 CE     A537   BADIA .ABTEI.                BZ
+A006   ABBADIA SAN SALVATORE     SI     A143   ALBAVILLA                   CO     A274 ANDALO                            TN   A405   ARIGNANO                TO     A538   BADIA PAVESE                 PV
+A007   ABBASANTA                 OR     A145   ALBENGA                     SV     A275 ANDEZENO                          TO   A407   ARITZO                  NU     A539   BADIA POLESINE               RO
+A008   ABBATEGGIO                PE     A146   ALBERA LIGURE               AL     A278 ANDORA                            SV   A409   ARIZZANO                VB     A540   BADIA CALAVENA               VR
+A010   ABBIATEGRASSO             MI     A149   ALBEROBELLO                 BA     A280 ANDORNO MICCA                     BI   A412   ARLENA DI CASTRO        VT     A541   BADIA TEDALDA                AR
+A013   ABRIOLA                   PZ     A150   ALBERONA                    FG     A281 ANDRANO                           LE   A413   ARLUNO                  MI     A542   BADOLATO                     CZ
+A014   ACATE                     RG     A153   ALBESE CON CASSANO          CO     A282 ANDRATE                           TO   A414   ARMENO                  NO     A544   BAGALADI                     RC
+A015   ACCADIA                   FG     A154   ALBETTONE                   VI     A283 ANDREIS                           PN   A415   ARMENTO                 PZ     A546   BAGHERIA                     PA
+A016   ACCEGLIO                  CN     A155   ALBI                        CZ     A284 ANDRETTA                          AV   A418   ARMO                    IM     A547   BAGNACAVALLO                 RA
+A017   ACCETTURA                 MT     A157   ALBIANO D'IVREA             TO     A285 ANDRIA                            BT   A419   ARMUNGIA                SU     A550   BAGNARIA                     PV
+A018   ACCIANO                   AQ     A158   ALBIANO                     TN     A286 ANDRIANO .ANDRIAN.                BZ   A421   ARNARA                  FR     A551   BAGNARA DI ROMAGNA           RA
+A019   ACCUMOLI                  RI     A159   ALBIATE                     MB     A287 ANELA                             SS   A422   ARNASCO                 SV     A552   BAGNARA CALABRA              RC
+A020   ACERENZA                  PZ     A160   ALBIDONA                    CS     A288 ANFO                              BS   A424   ARNAD                   AO     A553   BAGNARIA ARSA                UD
+A022   CERMES .TSCHERMS.         BZ     A161   ALBIGNASEGO                 PD     A290 ANGERA                            VA   A425   ARNESANO                LE     A555   BAGNASCO                     CN
+A023   ACERNO                    SA     A162   ALBINEA                     RE     A291 ANGHIARI                          AR   A427   AROLA                   VB     A557   BAGNATICA                    BG
+A024   ACERRA                    NA     A163   ALBINO                      BG     A292 ANGIARI                           VR   A429   ARONA                   NO     A560   BAGNI DI LUCCA               LU
+A025   ACI BONACCORSI            CT     A164   ALBIOLO                     CO     A293 ANGOLO TERME                      BS   A430   AROSIO                  CO     A561   MONTECATINI-TERME            PT
+A026   ACI CASTELLO              CT     A165   ALBISSOLA MARINA            SV     A294 ANGRI                             SA   A431   ARPAIA                  BN     A562   SAN GIULIANO TERME           PI
+A027   ACI CATENA                CT     A166   ALBISOLA SUPERIORE          SV     A295 ANGROGNA                          TO   A432   ARPAISE                 BN     A564   BAGNO A RIPOLI               FI
+A028   ACIREALE                  CT     A167   ALBIZZATE                   VA     A296 ANGUILLARA VENETA                 PD   A433   ARPINO                  FR     A565   BAGNO DI ROMAGNA             FC
+A029   ACI SANT'ANTONIO          CT     A171   ALBONESE                    PV     A297 ANGUILLARA SABAZIA                RM   A434   ARQUA' PETRARCA         PD     A566   BAGNOLI IRPINO               AV
+A032   ACQUAFONDATA              FR     A172   ALBOSAGGIA                  SO     A299 ANNICCO                           CR   A435   ARQUA' POLESINE         RO     A567   BAGNOLI DEL TRIGNO           IS
+A033   ACQUAFORMOSA              CS     A173   ALBUGNANO                   AT     A300 CASTELLO DI ANNONE                AT   A436   ARQUATA SCRIVIA         AL     A568   BAGNOLI DI SOPRA             PD
+A034   ACQUAFREDDA               BS     A175   ALBUZZANO                   PV     A301 ANNONE DI BRIANZA                 LC   A437   ARQUATA DEL TRONTO      AP     A569   BAGNOLO MELLA                BS
+A035   ACQUALAGNA                PU     A176   ALCAMO                      TP     A302 ANNONE VENETO                     VE   A438   ARRE                    PD     A570   BAGNOLO CREMASCO             CR
+A038   ACQUANEGRA SUL CHIESE     MN     A177   ALCARA LI FUSI              ME     A303 ANOIA                             RC   A439   ARRONE                  TR     A571   BAGNOLO PIEMONTE             CN
+A039   ACQUANEGRA CREMONESE      CR     A178   ALDENO                      TN     A304 ANTEGNATE                         BG   A440   ARZAGO D'ADDA           BG     A572   BAGNOLO DEL SALENTO          LE
+A040   ACQUAPENDENTE             VT     A179   ALDINO .ALDEIN.             BZ     A305 ANTEY-SAINT-ANDRE'                AO   A441   ARSAGO SEPRIO           VA     A573   BAGNOLO IN PIANO             RE
+A041   ACQUAPPESA                CS     A180   ALES                        OR     A306 ANTERIVO .ALTREI.                 BZ   A443   ARSIE'                  BL     A574   BAGNOLO DI PO                RO
+A043   ACQUARO                   VV     A181   ALESSANDRIA DELLA ROCCA     AG     A308 LA MAGDELEINE                     AO   A444   ARSIERO                 VI     A575   BAGNOLO SAN VITO             MN
+A044   ACQUASANTA TERME          AP     A182   ALESSANDRIA                 AL     A309 ANTICOLI CORRADO                  RM   A445   ARSITA                  TE     A576   BAGNONE                      MS
+A045   ACQUASPARTA               TR     A183   ALESSANDRIA DEL CARRETTO    CS     A310 FIUGGI                            FR   A446   ARSOLI                  RM     A577   BAGNOREGIO                   VT
+A047   ACQUAVIVA PICENA          AP     A184   ALESSANO                    LE     A312 ANTIGNANO                         AT   A447   ARTA TERME              UD     A578   BAGOLINO                     BS
+A048   ACQUAVIVA DELLE FONTI     BA     A185   ALEZIO                      LE     A313 ANTILLO                           ME   A448   ARTEGNA                 UD     A579   BAIA E LATINA                CE
+A049   ACQUAVIVA PLATANI         CL     A186   ALFANO                      SA     A314 ANTONIMINA                        RC   A449   ARTENA                  RM     A580   BAIANO                       AV
+A050   ACQUAVIVA COLLECROCE      CB     A187   ALFEDENA                    AQ     A315 ANTRODOCO                         RI   A451   ARTOGNE                 BS     A581   BAIARDO                      IM
+A051   ACQUAVIVA D'ISERNIA       IS     A188   ALFIANELLO                  BS     A317 ANTRONA SCHIERANCO                VB   A452   ARVIER                  AO     A584   BAIRO                        TO
+A052   ACQUI TERME               AL     A189   ALFIANO NATTA               AL     A318 ANVERSA DEGLI ABRUZZI             AQ   A453   ARZACHENA               SS     A586   BAISO                        RE
+A053   ACRI                      CS     A191   ALFONSINE                   RA     A319 ANZANO DEL PARCO                  CO   A454   ARZANA                  NU     A587   BALANGERO                    TO
+A054   ACUTO                     FR     A192   ALGHERO                     SS     A320 ANZANO DI PUGLIA                  FG   A455   ARZANO                  NA     A588   BALDICHIERI D'ASTI           AT
+A055   ADELFIA                   BA     A193   ALGUA                       BG     A321 ANZI                              PZ   A458   ARZERGRANDE             PD     A589   BALDISSERO D'ALBA            CN
+A056   ADRANO                    CT     A194   ALI'                        ME     A323 ANZIO                             RM   A459   ARZIGNANO               VI     A590   BALDISSERO CANAVESE          TO
+A057   ADRARA SAN MARTINO        BG     A195   ALIA                        PA     A324 ANZOLA DELL'EMILIA                BO   A460   ASCEA                   SA     A591   BALDISSERO TORINESE          TO
+A058   ADRARA SAN ROCCO          BG     A196   ALIANO                      MT     A325 ANZOLA D'OSSOLA                   VB   A461   ASCIANO                 SI     A592   BALESTRATE                   PA
+A059   ADRIA                     RO     A197   ALICE BEL COLLE             AL     A326 AOSTA                             AO   A462   ASCOLI PICENO           AP     A593   BALESTRINO                   SV
+A060   ADRO                      BS     A198   ALICE CASTELLO              VC     A327 APECCHIO                          PU   A463   ASCOLI SATRIANO         FG     A594   BALLABIO                     LC
+A061   AFFI                      VR     A200   ALIFE                       CE     A328 APICE                             BN   A464   ASCREA                  RI     A597   BALLAO                       SU
+A062   AFFILE                    RM     A201   ALI' TERME                  ME     A329 APIRO                             MC   A465   ASIAGO                  VI     A599   BALME                        TO
+A064   AFRAGOLA                  NA     A202   ALIMENA                     PA     A330 APOLLOSA                          BN   A466   ASIGLIANO VERCELLESE    VC     A600   BALMUCCIA                    VC
+A065   AFRICO                    RC     A203   ALIMINUSA                   PA     A332 APPIANO SULLA STRADA DEL VINO .EPPAN   A467   ASIGLIANO VENETO        VI     A601   BALOCCO                      VC
+A067   AGAZZANO                  PC     A204   ALLAI                       OR     AN DER.                                BZ   A468   SINALUNGA               SI     A603   BALSORANO                    AQ
+A068   AGEROLA                   NA     A205   ALLEIN                      AO     A333 APPIANO GENTILE                   CO   A470   ASOLA                   MN     A604   BALVANO                      PZ
+A069   AGGIUS                    SS     A206   ALLEGHE                     BL     A334 APPIGNANO                         MC   A471   ASOLO                   TV     A605   BALZOLA                      AL
+A070   AGIRA                     EN     A207   ALLERONA                    TR     A335 APPIGNANO DEL TRONTO              AP   A472   CASPERIA                RI     A606   BANARI                       SS
+A071   AGLIANA                   PT     A208   ALLISTE                     LE     A337 APRICA                            SO   A473   ASSAGO                  MI     A607   BANCHETTE                    TO
+A072   AGLIANO TERME             AT     A210   ALLUMIERE                   RM     A338 APRICALE                          IM   A474   ASSEMINI                CA     A609   VILLA VERDE                  OR
+A074   AGLIE'                    TO     A214   ALME'                       BG     A339 APRICENA                          FG   A475   ASSISI                  PG     A610   BANNIO ANZINO                VB
+A075   AGNA                      PD     A215   VILLA D'ALME'               BG     A340 APRIGLIANO                        CS   A476   ASSO                    CO     A612   BANZI                        PZ
+A076   AGNADELLO                 CR     A216   ALMENNO SAN BARTOLOMEO      BG     A341 APRILIA                           LT   A477   ASSOLO                  OR     A613   BAONE                        PD
+A077   AGNANA CALABRA            RC     A217   ALMENNO SAN SALVATORE       BG     A343 AQUARA                            SA   A478   ASSORO                  EN     A614   BARADILI                     OR
+A080   AGNONE                    IS     A218   ALMESE                      TO     A344 AQUILA D'ARROSCIA                 IM   A479   ASTI                    AT     A615   BARAGIANO                    PZ
+A081   VILLA LATINA              FR     A220   ALONTE                      VI     A345 L'AQUILA                          AQ   A480   ASUNI                   OR     A616   BARANELLO                    CB
+A082   AGNOSINE                  BS     A221   ALPETTE                     TO     A346 AQUILEIA                          UD   A481   ATELETA                 AQ     A617   BARANO D'ISCHIA              NA
+A083   AGORDO                    BL     A222   ALPIGNANO                   TO     A347 AQUILONIA                         AV   A482   ATELLA                  PZ     A618   BARANZATE                    MI
+A084   AGOSTA                    RM     A223   ALSENO                      PC     A348 AQUINO                            FR   A484   ATENA LUCANA            SA     A619   BARASSO                      VA
+A085   AGRA                      VA     A224   ALSERIO                     CO     A350 ARADEO                            LE   A485   ATESSA                  CH     A621   BARATILI SAN PIETRO          OR
+A087   AGRATE BRIANZA            MB     A225   ALTAMURA                    BA     A351 ARAGONA                           AG   A486   ATINA                   FR     A625   BARBANIA                     TO
+A088   AGRATE CONTURBIA          NO     A226   ALTARE                      SV     A352 ARAMENGO                          AT   A487   ATRANI                  SA     A626   BARBARA                      AN
+A089   AGRIGENTO                 AG     A227   ALTAVILLA MONFERRATO        AL     A354 ARBA                              PN   A488   ATRI                    TE     A628   BARBARANO ROMANO             VT
+A091   AGROPOLI                  SA     A228   ALTAVILLA IRPINA            AV     A355 TORTOLI'                          NU   A489   ATRIPALDA               AV     A629   BARBARESCO                   CN
+A092   AGUGLIANO                 AN     A229   ALTAVILLA MILICIA           PA     A357 ARBOREA                           OR   A490   ATTIGLIANO              TR     A630   BARBARIGA                    BS
+A093   AGUGLIARO                 VI     A230   ALTAVILLA SILENTINA         SA     A358 ARBORIO                           VC   A491   ATTIMIS                 UD     A631   BARBATA                      BG
+A094   AYAS                      AO     A231   ALTAVILLA VICENTINA         VI     A359 ARBUS                             SU   A492   ATZARA                  NU     A632   BARBERINO DI MUGELLO         FI
+A096   AICURZIO                  MB     A233   ALTIDONA                    FM     A360 ARCADE                            TV   A494   AUGUSTA                 SR     A634   BARBIANELLO                  PV
+A097   AIDOMAGGIORE              OR     A234   ALTILIA                     CS     A363 ARCE                              FR   A495   AULETTA                 SA     A635   BARBIANO .BARBIAN.           BZ
+A098   AIDONE                    EN     A235   ALTINO                      CH     A365 ARCENE                            BG   A496   AULLA                   MS     A637   BARBONA                      PD
+A100   AIELLI                    AQ     A236   ALTISSIMO                   VI     A366 ARCEVIA                           AN   A497   AURANO                  VB     A638   BARCELLONA POZZO DI GOTTO    ME
+A101   AIELLO DEL SABATO         AV     A237   ALTIVOLE                    TV     A367 ARCHI                             CH   A499   AURIGO                  IM     A640   BARCIS                       PN
+A102   AIELLO CALABRO            CS     A238   ALTO                        CN     A368 SAN NICOLO' D'ARCIDANO            OR   A501   AURONZO DI CADORE       BL     A643   BARD                         AO
+A103   AIELLO DEL FRIULI         UD     A239   ALTOFONTE                   PA     A369 ARCIDOSSO                         GR   A502   AUSONIA                 FR     A645   BARDELLO                     VA
+A105   AIETA                     CS     A240   ALTOMONTE                   CS     A370 ARCINAZZO ROMANO                  RM   A503   AUSTIS                  NU     A646   BARDI                        PR
+A106   AILANO                    CE     A241   ALTOPASCIO                  LU     A371 ARCISATE                          VA   A506   AVEGNO                  GE     A647   BARDINETO                    SV
+A107   AILOCHE                   BI     A242   ALVIANO                     TR     A372 ARCO                              TN   A507   AVELENGO .HAFLING.      BZ     A650   BARDOLINO                    VR
+A108   AYMAVILLES                AO     A243   ALVIGNANO                   CE     A373 ARCOLA                            SP   A508   AVELLA                  AV     A651   BARDONECCHIA                 TO
+A109   AIRASCA                   TO     A244   ALVITO                      FR     A374 ARCOLE                            VR   A509   AVELLINO                AV     A652   BAREGGIO                     MI
+A110   AIROLA                    BN     A245   ALZANO SCRIVIA              AL     A375 ARCONATE                          MI   A511   AVERARA                 BG     A653   BARENGO                      NO
+A111   AIROLE                    IM     A246   ALZANO LOMBARDO             BG     A376 ARCORE                            MB   A512   AVERSA                  CE     A655   BARESSA                      OR
+A112   AIRUNO                    LC     A249   ALZATE BRIANZA              CO     A377 ARCUGNANO                         VI   A514   AVETRANA                TA     A656   BARETE                       AQ
+A113   AISONE                    CN     A251   AMALFI                      SA     A379 ARDARA                            SS   A515   AVEZZANO                AQ     A657   BARGA                        LU
+A115   ALA' DEI SARDI            SS     A252   AMANDOLA                    FM     A380 ARDAULI                           OR   A516   AVIANO                  PN     A658   BARGAGLI                     GE
+A116   ALA                       TN     A253   AMANTEA                     CS     A382 ARDENNO                           SO   A517   AVIATICO                BG     A660   BARGE                        CN
+A117   ALA DI STURA              TO     A254   AMARO                       UD     A383 ARDESIO                           BG   A518   AVIGLIANA               TO     A661   BARGHE                       BS
+A118   ALAGNA                    PV     A255   AMARONI                     CZ     A385 ARDORE                            RC   A519   AVIGLIANO               PZ     A662   BARI                         BA
+A119   ALAGNA VALSESIA           VC     A256   AMASENO                     FR     A386 ARENA                             VV   A520   AVIO                    TN     A663   BARI SARDO                   NU
+A120   ALANNO                    PE     A257   AMATO                       CZ     A387 ARENA PO                          PV   A521   AVISE                   AO     A664   BARIANO                      BG
+A122   ALASSIO                   SV     A258   AMATRICE                    RI     A388 ARENZANO                          GE   A522   AVOLA                   SR     A665   BARICELLA                    BO
+A123   ALATRI                    FR     A259   AMBIVERE                    BG     A389 ARESE                             MI   A523   AVOLASCA                AL     A666   BARILE                       PZ
+A124   ALBA                      CN     A261   AMEGLIA                     SP     A390 AREZZO                            AR   A525   AZEGLIO                 TO     A667   BARISCIANO                   AQ
+A125   ALBA ADRIATICA            TE     A262   AMELIA                      TR     A391 ARGEGNO                           CO   A526   AZZANELLO               CR     A668   BARLASSINA                   MB
+A126   ALBAGIARA                 OR     A263   AMENDOLARA                  CS     A392 ARGELATO                          BO   A527   AZZANO D'ASTI           AT     A669   BARLETTA                     BT
+A127   ALBAIRATE                 MI     A264   AMENO                       NO     A393 ARGENTA                           FE   A528   AZZANO SAN PAOLO        BG     A670   BARNI                        CO
+A128   ALBANELLA                 SA     A265   AMOROSI                     BN     A394 ARGENTERA                         CN   A529   AZZANO MELLA            BS     A671   BAROLO                       CN
+A129   ALBANO SANT'ALESSANDRO    BG     A266   CORTINA D'AMPEZZO           BL     A396 ARGUELLO                          CN   A530   AZZANO DECIMO           PN     A673   BARONE CANAVESE              TO
+A130   ALBANO VERCELLESE         VC     A267   AMPEZZO                     UD     A397 ARGUSTO                           CZ   A531   AZZATE                  VA     A674   BARONISSI                    SA
+A131   ALBANO DI LUCANIA         PZ     A268   ANACAPRI                    NA     A398 ARI                               CH   A532   AZZIO                   VA     A676   BARRAFRANCA                  EN
+A132   ALBANO LAZIALE            RM     A269   ANAGNI                      FR     A399 ARIANO IRPINO                     AV   A533   AZZONE                  BG     A677   BARRALI                      SU
+A135   ALBAREDO PER SAN MARCO    SO     A270   ANCARANO                    TE     A400 ARIANO NEL POLESINE               RO   A534   BACENO                  VB     A678   BARREA                       AQ
+
+
+                                                                                                    -I-
+

@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+   591) è di ammontare inferiore a 3.000 si applica il limite dei 3.000; se la somma degli importi indicati nelle relative Certificazioni Uniche
+   (somma dei punti 572, 573, 578 e 579 delle Certificazioni Uniche con codice 3 nel punto 571 e/o somma dei punti 592, 593,598 e 599
+   delle Certificazioni Uniche con codice 3 nel punto 591) è di ammontare inferiore a 4.000 si applica il limite dei 4.000.
+   Al fine di consentire a chi presta l’assistenza fiscale di determinare il limite di volta in volta applicabile occorre compilare tanti moduli
+   quante sono le Certificazioni Uniche in possesso del contribuente;
+2) il contribuente ha percepito compensi da uno o più datori di lavoro e, quindi, è in possesso di uno o più modelli di Certificazione Unica
+   2026, nei quali in tutti o in parte risultano compilati i punti da 571 a 602 ma il datore di lavoro ha assoggettato questi compensi a tas-
+   sazione agevolata in mancanza dei requisiti previsti. Ad esempio, il lavoratore nell’anno 2024 aveva percepito un reddito di lavoro di-
+   pendente superiore a 80.000 euro e, pertanto, non era nelle condizioni per fruire della tassazione agevolata. In tal caso il lavoratore,
+   in dichiarazione, dovrà assoggettare a tassazione ordinaria i compensi ricevuti.
+Il contribuente può decidere di modificare la tassazione operata dal sostituto se ritiene quest’ultima meno vantaggiosa e si trova, ad esem-
+pio, in una delle seguenti condizioni:
+a) avere interesse ad assoggettare a tassazione ordinaria i compensi percepiti per premi di risultato ai quali il datore di lavoro ha applicato
+    l’imposta sostitutiva (punti 572, 576, 592 e 596 della Certificazione Unica 2026 compilati). In tal caso il soggetto che presta l’assistenza
+    fiscale farà concorrere alla formazione del reddito complessivo i suddetti compensi considerando le imposte sostitutive trattenute quali
+    ritenute Irpef a titolo d’acconto;
+b) avere interesse ad assoggettare a tassazione sostitutiva i compensi percepiti per premi di risultato che il datore di lavoro ha assogget-
+    tato a tassazione ordinaria (punto 578 e/o 598 della Certificazione Unica 2026 compilato). Condizione necessaria per esercitare tale
+    opzione è quella di aver percepito nell’anno 2024 un reddito di lavoro dipendente non superiore a 80.000 euro. In tal caso il soggetto
+    che presta l’assistenza fiscale non comprenderà nel reddito complessivo i suddetti compensi (entro il limite massimo di 3.000, 4.000
+    o 5.000 euro lordi) e calcolerà sugli stessi l’imposta sostitutiva del 5 per cento.
+
+          Si può fruire del regime agevolativo previsto per le somme percepite per premi di risultato solo se sono stati stipulati
+          contratti collettivi di secondo livello che, entro trenta giorni dalla stipula, sono stati depositati telematicamente presso
+          la competente Direzione territoriale del lavoro.
+
+L’indicazione nel rigo C4 delle somme percepite per premi di risultato è obbligatoria in quanto tale informazione consente la
+corretta determinazione del trattamento integrativo di cui al rigo C14. Pertanto, il presente rigo va sempre compilato in presenza
+di una Certificazione Unica 2026 nella quale risulti compilato il punto 571 e uno dei punti da 572 a 579. Se nella Certificazione
+Unica 2026 risultano compilati anche i punti da 591 a 602 occorrerà compilare un secondo rigo C4 utilizzando un ulteriore mo-
+dulo del quadro C.
+
+          In presenza di più modelli di Certificazione Unica non conguagliati o di modelli di Certificazione Unica non conguagliati
+          e altri conguagliati occorre compilare tanti moduli quante sono le Certificazioni Uniche in possesso del contribuente.
+          Occorre compilare più di un modulo anche nel caso in cui nella Certificazione Unica sono compilati i punti da 591 a 602.
+
+Colonna 1 (Tipologia limite): riportare il codice indicato nel punto 571 (o 591) della Certificazione Unica 2026.
+Nella Certificazione Unica è riportato:
+ il codice 1 se il limite dell’importo dei premi di risultato da assoggettare ad agevolazione è pari a 3.000 euro;
+ il codice 2 se il limite dell’importo dei premi di risultato da assoggettare ad agevolazione è pari a 4.000 euro poiché l’azienda coinvolge
+   pariteticamente i lavoratori nell’organizzazione del lavoro e se i contratti collettivi aziendali o territoriali sono stati stipulati fino al 24 aprile
+   2017 e sono ancora vigenti;
+ il codice 3 se il limite dell’importo dei premi di risultato da assoggettare ad agevolazione è pari a 5.000 euro.
+Colonna 2 (Somme tassazione ordinaria): indicare l’importo risultante dal punto 578 (o 598) del modello di Certificazione Unica 2026.
+Colonna 3 (Somme imposta sostitutiva): indicare l’importo risultante dal punto 572 (o 592) del modello di Certificazione Unica 2026.
+Colonna 4 (Ritenute imposta sostitutiva): indicare l’importo risultante dal punto 576 (o 596) del modello di Certificazione Unica 2026.
+Colonna 5 (Benefit): indicare l’importo risultante dal punto 573 (o 593) del modello di Certificazione Unica 2026.
+Colonna 6 (Benefit a tassazione ordinaria): indicare l’importo risultante dal punto 579 e/o 599 del modello di Certificazione Unica 2026.
+Colonne 7 (Tassazione ordinaria) e 8 (Tassazione sostitutiva):
+Le colonne 7 e 8 sono fra loro alternative e, pertanto, non è possibile barrarle entrambe.
+È obbligatoria la compilazione di una delle due caselle per esprimere la scelta per il trattamento fiscale delle somme percepite per premi
+di risultato, sia se si intenda modificare la tassazione operata dal datore di lavoro sia se si intenda confermarla. Se risultano compilate le
+sole colonne 1, 5 e/o 6, le colonne 7 e 8 possono non essere compilate.
+
+          In presenza di più modelli di Certificazione Unica non conguagliati o di modelli di Certificazione Unica non conguagliati
+          e altri conguagliati la scelta per il trattamento fiscale delle somme percepite per premi di risultato va effettuato solo sul
+          primo modulo compilato.
+
+Si ricorda che il datore di lavoro ha assoggettato questi compensi ad imposta sostitutiva tranne nel caso di espressa richiesta da parte
+del lavoratore per la tassazione ordinaria oppure nel caso in cui abbia verificato che quest’ultima sia più favorevole.
+Se si intende confermare la tassazione operata dal datore di lavoro, seguire le indicazioni di seguito riportate.
+ colonna 7: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 578 (e/o 598) (Premi di risultato assoggettati a
+  tassazione ordinaria) e, pertanto, si conferma la tassazione ordinaria delle somme percepite per premi di risultato;
+
+
+                                                                           41
+

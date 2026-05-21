@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+In questa sezione non vanno indicate le plusvalenze derivanti dalla cessione a titolo oneroso di partecipazioni non qualificate negoziate
+nei mercati regolamentati, in imprese o enti residenti o localizzati in Stati o territori a regime fiscale privilegiato. Tale esclusione vale anche
+per le partecipazioni qualificate negoziate nei mercati regolamentati realizzate a decorrere dal periodo d’imposta successivo a quello in
+corso al 31 dicembre 2018. Vanno inoltre indicati i proventi relativi a contratti stipulati con associanti non residenti le cui remunerazioni
+sono deducibili dal reddito dell’associante.
+La presente sezione, inoltre, va compilata per dichiarare le plusvalenze derivanti dalla cessione di quote di partecipazioni in organismi di
+investimento collettivo del risparmio immobiliari di diritto estero (OICR) non conformi alla direttiva 2011/61/UE del Parlamento europeo e
+del Consiglio, dell’8 giugno 2011 e il cui gestore non sia soggetto a forme di vigilanza, realizzate dai partecipanti, diversi da quelli indicati
+nel comma 3 dell’articolo 32 del decreto-legge 31 maggio 2010, n. 78, che possiedono quote di partecipazione in misura superiore al 5
+per cento del patrimonio dell’organismo. Tali plusvalenze concorrono alla formazione del reddito complessivo nella misura del 100 per
+cento del loro ammontare (art. 13, comma 7, del decreto legislativo n. 44 del 2014). Ai fini della individuazione delle partecipazioni qua-
+lificate e della determinazione delle plusvalenze e delle minusvalenze si rinvia a quanto illustrato nella sezione III.
+
+         Per ulteriori approfondimenti si rinvia alla voce di Appendice “Plusvalenze derivanti dalla cessione di partecipazioni in Paesi a re-
+         gime fiscale privilegiato o di OICR immobiliari esteri”.
+
+I righi da T31 a T35 devono essere utilizzati per il calcolo del reddito imponibile relativo alle plusvalenze derivanti dalla cessione di par-
+tecipazioni e/o quote, i cui corrispettivi sono stati percepiti nel corso del presente periodo d’imposta.
+Nel rigo T31 colonna 1 (Totale corrispettivi cessioni in Paesi a regime fiscale privilegiato), indicare il totale dei corrispettivi delle
+cessioni di partecipazioni in imprese o enti, residenti o localizzati in Stati o territori a regime fiscale privilegiato, non negoziate nei mercati
+regolamentati, ad eccezione delle cessioni aventi ad oggetto partecipazioni il cui costo sia stato rideterminato ai sensi dell’art. 5 della leg-
+ge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive modificazioni ed in colonna 2 (Totale costi o valori di
+acquisto in Paesi a regime fiscale privilegiato) il relativo costo di acquisto.
+
+Nel rigo T32, colonna 1 (Corrispettivo acquisto in Paesi a regime fiscale privilegiato), indicare l’importo derivante dalla cessione
+avvenuta qualora il contribuente si sia avvalso della rideterminazione e in colonna 2 il relativo costo di acquisto.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, va com-
+          pilato un rigo per ogni singola cessione.
+
+Nel rigo T33 colonna 1 (Totale corrispettivi cessioni da OICR immobiliari non conformi) indicare il totale dei corrispettivi delle ces-
+sioni di quote di partecipazioni in OICR immobiliari di diritto estero non conformi alla direttiva 2011/61/UE del Parlamento europeo e del
+Consiglio, dell’8 giugno 2011 e il cui gestore non sia soggetto a forme di vigilanza ed in colonna 2 (Totale costi o valori acquisto ces-
+sioni da OICR immobiliari non conformi) il relativo costo di acquisto.
+Si ricorda che nel caso di rideterminazione del valore d’acquisto di partecipazioni in società non quotate, qualificate e non qualificate ef-
+fettuata con perizia giurata di stima, l’assunzione del valore “rideterminato” – in luogo del costo del valore d’acquisto – non consente il
+realizzo di minusvalenze. Inoltre, in occasione di cessioni delle partecipazioni rivalutate, il confronto tra il corrispettivo di vendita e il valore
+di perizia non può dar luogo a minusvalenze fiscalmente rilevanti. Ciò vale anche nell’ipotesi di rideterminazione parziale del costo della
+partecipazione.
+Nel rigo T34 (Eccedenza minusvalenze anni precedenti), possono essere riportate le minusvalenze indicate nel rigo T104 del quadro
+T del Modello 730 2025 o nel rigo RT104 del quadro RT del Modello Redditi 2025 Persone fisiche, da portare in compensazione con le
+plusvalenze derivanti da partecipazioni della presente sezione.
+Nel rigo T35 (Imposta sostitutiva versata), indicare l’imposta sostitutiva pagata anche mediante un intermediario (imposta sostitutiva
+a credito) ai sensi dell’art. 5, comma 4, del decreto legislativo n. 461 del 1997, con riferimento a plusvalenze relative a partecipazioni di
+natura qualificata e non qualificata
+
+SEZIONE V - Plusvalenze derivanti dalla cessione di cripto-attività 26%
+Questa sezione va compilata per dichiarare le plusvalenze e gli altri proventi, realizzati entro il 31 dicembre 2025, per le quali è dovuta
+l’imposta sostitutiva nella misura del 26 per cento e i cui corrispettivi siano stati percepiti nel corso del presente periodo d’imposta.
+Tali plusvalenze subiscono un diverso trattamento fiscale a seconda del periodo in cui la cessione è stata effettuata; infatti, quelle realiz-
+zate al 31 dicembre 2024, concorrono alla formazione del reddito per importi che eccedono la soglia di 2.000 euro nel periodo d’imposta
+mentre le plusvalenze realizzate a decorrere dal 1° gennaio 2025 concorrono senza limite d’importo alla formazione del reddito (art. 1,
+comma 25, della legge n. 207 del 2024).
+Le plusvalenze di cui alla lett. c-sexies) del comma 1 dell’articolo 67 sono costituite dalla differenza tra il corrispettivo percepito ovvero il
+valore normale delle cripto-attività permutate e il costo o il valore di acquisto. Le plusvalenze sono sommate algebricamente alle relative
+minusvalenze; se le minusvalenze sono superiori alle plusvalenze, per un importo superiore a 2.000 euro (per cessioni poste in essere
+fino al 31dicembre 2024), l’eccedenza è riportata in deduzione integralmente dall’ammontare delle plusvalenze dei periodi successivi, ma
+non oltre il quarto, a condizione che sia indicata nella dichiarazione dei redditi relativa al periodo di imposta nel quale le minusvalenze
+sono state realizzate. Per le minusvalenze realizzate a decorrere dal 1° gennaio 2025 non rileva il predetto limite di 2.000 euro. Nel caso
+di acquisto per successione, si assume come costo il valore definito o, in mancanza, quello dichiarato agli effetti dell’imposta di succes-
+sione. Nel caso di acquisto per donazione si assume come costo il costo del donante. Il costo o valore di acquisto è documentato con
+elementi certi e precisi a cura del contribuente; in mancanza il costo è pari a zero. I proventi derivanti dalla detenzione di cripto-attività
+percepiti nel periodo di imposta sono assoggettati a tassazione senza alcuna deduzione.
+
+
+
+                                                                        130
+

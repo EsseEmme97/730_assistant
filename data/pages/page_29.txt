@@ -1,0 +1,71 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     Il codice ‘1’, relativo all’abitazione principale, può essere indicato anche nelle seguenti ipotesi:
+      quando la casa è la dimora principale soltanto dei familiari del contribuente, che lì risiedono;
+      nel caso in cui si trasferisce la propria dimora abituale per il ricovero permanente in istituti di ricovero o sanitari, purché la casa
+         non sia locata.
+     Se il contribuente possiede due immobili, uno adibito a propria abitazione principale e l’altro utilizzato da un proprio familiare, il codice
+     1 può essere indicato solo per l’immobile che il contribuente utilizza come abitazione principale.
+     Per le abitazioni principali e le pertinenze assoggettate a Imu (come ad esempio le abitazioni principali classificate nelle categorie
+     catastali A/1, A/8 e A/9) non sono dovute Irpef e addizionali. In questo caso nella colonna 12 “Casi particolari Imu” va indicato il
+     codice 2 e poiché il reddito dell’abitazione principale non concorre al reddito complessivo, non spetta la relativa deduzione;
+‘2’ immobile, ad uso abitativo, tenuto a disposizione oppure dato in uso gratuito (comodato) a persone diverse dai propri familiari (vedi
+     istruzioni al codice ‘10’). Si tratta, ad esempio, dell’immobile posseduto in aggiunta a quello adibito ad abitazione principale del pos-
+     sessore o dei suoi familiari;
+‘3’ immobile locato in regime di libero mercato, anche per periodi non superiori a 30 giorni, o “patti in deroga”, oppure concesso in
+     locazione a canone “concordato” in mancanza dei requisiti descritti nelle istruzioni relative al codice ‘8’. Nel caso di opzione per il re-
+     gime della cedolare secca va indicato il relativo codice in colonna 11 “Cedolare secca”, chi presta l’assistenza fiscale calcolerà sul
+     reddito imponibile la corrispondente imposta sostitutiva.
+     Il codice 3 va indicato anche se l’immobile, nel corso del periodo d’imposta, in parte è tenuto a disposizione e in parte concesso in
+     locazione in regime di libero mercato, anche per periodi non superiori a 30 giorni, o “patti in deroga”. Nel caso di opzione per il regime
+     della cedolare secca va indicato il relativo codice in colonna 11 “Cedolare secca”;
+‘4’ immobile locato in regime legale di determinazione del canone (equo canone). Nel caso di opzione per il regime della cedolare va
+     indicato il relativo codice in colonna 11 “Cedolare secca”, chi presta l’assistenza fiscale calcolerà sul reddito imponibile la corrispon-
+     dente imposta sostitutiva.
+     Il codice 4 va indicato anche se l’immobile, nel corso del periodo d’imposta, in parte è tenuto a disposizione e in parte concesso
+     in locazione in regime legale di determinazione del canone o “equo canone”. Nel caso di opzione per il regime della cedolare secca
+     va indicato il relativo codice in colonna 11 “Cedolare secca”. Chi presta l’assistenza fiscale calcolerà sul reddito imponibile la corri-
+     spondente imposta sostitutiva
+‘5’ pertinenza dell’abitazione principale (box, cantina, ecc.) iscritta in catasto con autonoma rendita. Sono considerate pertinenze le
+     unità immobiliari classificate o classificabili in categorie diverse da quelle ad uso abitativo, destinate ed effettivamente utilizzate in
+     modo durevole al servizio dell’abitazione principale (anche se non appartengono allo stesso fabbricato). Se la pertinenza è assog-
+     gettata ad Imu nella colonna 12 “Casi particolari Imu” va indicato il codice 2;
+‘8’  immobile situato in un comune ad alta densità abitativa concesso in locazione a canone “concordato” (art. 2, comma 3, art. 5,
+         comma 2 e art. 8 della legge n. 431 del 1998) in base agli accordi definiti in sede locale tra le organizzazioni dei proprietari e quelle
+         degli inquilini più rappresentative a livello nazionale. Nel caso di applicazione della tassazione ordinaria, l’indicazione di questo
+         codice comporta la riduzione del 30 per cento del reddito imponibile; nel caso di opzione per il regime della cedolare va indicato
+         il relativo codice in colonna 11 “Cedolare secca” e chi presta l’assistenza fiscale calcolerà sul reddito imponibile (non ridotto del
+         30 per cento) l’imposta sostitutiva con l’aliquota agevolata del 10 per cento;
+      immobile, dato in locazione a canone “concordato” con opzione per il regime della cedolare secca, situato in uno dei comuni per i
+         quali è stato deliberato, nei cinque anni precedenti il 28 maggio 2014, lo stato di emergenza a seguito del verificarsi di eventi ca-
+         lamitosi. Per i contratti stipulati nel 2020, se l’immobile è situato nei comuni di cui al periodo precedente con popolazione fino a
+         10.000 abitanti. Dal 2020 se situato nei comuni interessati dagli eventi sismici del 2016 in cui sia stata individuata una zona rossa.
+         In questi casi vanno compilate le caselle di colonna 11 “Cedolare secca” e di colonna 13 “Altri dati” e chi presta l’assistenza fiscale
+         calcolerà sul reddito imponibile l’imposta sostitutiva con l’aliquota agevolata del 10 per cento;
+‘9’ immobile che non rientra in nessuno dei casi individuati con i codici da 1 a 17. Ad esempio il codice ‘9’ va indicato nel caso di:
+      unità immobiliari prive di allacciamento alle reti dell’energia elettrica, acqua, gas, e di fatto non utilizzate, a condizione che tali cir-
+        costanze risultino da apposita dichiarazione sostitutiva di atto notorio da esibire o trasmettere a richiesta degli uffici;
+      pertinenza di immobile tenuto a disposizione;
+      immobile tenuto a disposizione in Italia da contribuenti che dimorano temporaneamente all’estero o se l’immobile è già utilizzato
+         come abitazione principale (o pertinenza di abitazione principale) nonostante il trasferimento temporaneo in altro comune;
+      immobile di proprietà condominiale (locali per la portineria, alloggio del portiere, autorimesse collettive, ecc), dichiarato dal singolo
+         condomino nel caso in cui la quota di reddito spettante sia superiore a euro 25,82;
+      abitazione o pertinenza data in uso gratuito a un terzo e da questo locata con il nuovo regime delle locazioni brevi;
+‘10’ abitazione o pertinenza data in uso gratuito a un proprio familiare a condizione che vi dimori abitualmente e ciò risulti dall’iscrizione
+     anagrafica oppure unità in comproprietà utilizzata come abitazione principale di uno o più comproprietari diversi dal dichiarante;
+‘11’ immobile in parte utilizzato come abitazione principale e in parte concesso in locazione in regime di libero mercato, anche per periodi
+     non superiori a 30 giorni, o “patti in deroga”.
+     Nel caso di opzione per il regime della cedolare secca va indicato il relativo codice in colonna 11 “Cedolare secca”, chi presta l’as-
+     sistenza fiscale calcolerà sul reddito imponibile la corrispondente imposta sostitutiva;
+‘12’ se:
+      l’immobile in parte utilizzato come abitazione principale e in parte concesso in locazione a canone “concordato” è situato in uno
+         dei comuni ad alta densità abitativa.
+         In questo caso se per il reddito da locazione si è optato per l’applicazione della tassazione ordinaria, l’indicazione di questo codice
+         comporta la riduzione del 30 per cento del reddito imponibile.
+         Se per il reddito da locazione si è optato per il regime della cedolare secca va indicato il relativo codice in colonna 11 “Cedolare sec-
+         ca” e chi presta l’assistenza fiscale calcolerà sul reddito imponibile (non ridotto del 30%) l’imposta sostitutiva con l’aliquota age-
+         volata del 10 per cento;
+
+
+                                                                       29
+

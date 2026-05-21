@@ -1,0 +1,70 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     batorio proposto ai sensi del comma 3 del medesimo articolo, formatisi con utili prodotti a partire dall’esercizio successivo a quello
+     in corso al 31 dicembre 2016 e fino all’esercizio in corso al 31 dicembre 2017;
+‘11’ in caso di utili e di altri proventi, che andrebbero indicati con il codice 2, per i quali il contribuente intenda far valere la sussistenza
+     sin dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir, per i soggetti
+     di cui all'art. 11, comma 2, della legge n. 212 del 2000 qualora non abbiano presentato l’istanza di interpello probatorio prevista dal
+     comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta favorevole, formatisi con utili prodotti a
+     partire dall’esercizio successivo a quello in corso al 31 dicembre 2016 e fino all’esercizio in corso al 31 dicembre 2017.
+Colonna 2 (redditi)
+Se nella colonna 1 è stato indicato il codice 1 o 4 o 7, riportare il 40 per cento della somma degli utili e degli altri proventi equiparati cor-
+risposti nell’anno 2025, desumibili dalla certificazione degli utili rilasciata dalla società emittente ai punti 28, 31, 34 e 37.
+Se nella colonna 1 è stato indicato il codice 5 o 6 o 8, riportare il 49,72 per cento della somma degli utili e degli altri proventi equiparati
+corrisposti nell’anno 2025, desumibili dalla certificazione degli utili ai punti 29, 32 e 35.
+Se nella colonna 1 è stato indicato il codice 9 o 10 o 11 riportare il 58,14 per cento della somma degli utili e degli altri proventi equiparati
+corrisposti nell’anno 2025 desumibili dalla relativa certificazione ai punti 30, 33 e 36.
+Se nella colonna 1 è stato indicato il codice 2 o 3, riportare il 100 per cento della somma degli utili e degli altri proventi equiparati corri-
+sposti nell’anno 2025, desumibili dalla certificazione degli utili nei punti da 28 a 37.
+Nella colonna 4 (ritenute) riportare l’importo complessivo delle ritenute d’acconto subite, indicato nel punto 41 della certificazione degli utili.
+Se sono state rilasciate più certificazioni contenenti utili e/o proventi con la stessa codifica, si deve compilare un solo rigo D1, riportando
+nella colonna 2 la somma dei singoli importi relativi agli utili e agli altri proventi equiparati e nella colonna 4 la somma delle ritenute. Se
+sono stati percepiti utili e/o proventi per i quali è necessario indicare diversi codici occorrerà compilare altri righi D1 utilizzando ulteriori
+moduli del quadro D.
+Rigo D2 - Altri redditi di capitale
+Nel rigo D2 vanno riportati gli altri redditi di capitale, percepiti nel 2025, al lordo delle eventuali ritenute a titolo di acconto.
+Nella colonna 1 (tipo di reddito) indicare uno dei seguenti codici:
+‘1’ in caso di interessi e di altri proventi derivanti da capitali dati a mutuo e da altri contratti (depositi e conti correnti) compresa la diffe-
+    renza tra la somma percepita alla scadenza e quella data a mutuo o in deposito o in conto corrente. Si precisa che questi interessi si
+    presumono percepiti, salvo prova contraria, alle scadenze e nella misura pattuita e che, se le scadenze non risultano stabilite per
+    iscritto, gli interessi si presumono percepiti per l’ammontare maturato nel periodo d’imposta. Se la misura degli interessi non è deter-
+    minata per iscritto, gli interessi devono essere calcolati al saggio legale;
+‘2’ in caso di rendite perpetue dovute come corrispettivo per il trasferimento di un immobile o per la cessione di un capitale, oppure im-
+    poste quali oneri al donatario (art. 1861 c.c.) e di prestazioni annue perpetue a qualsiasi titolo dovute, anche se disposte per testa-
+    mento (art. 1869 c.c.);
+‘3’ in caso di compensi percepiti per la prestazione di garanzie personali (fideiussioni) o reali (pegni o ipoteche) assunte in favore di terzi;
+‘4’ in caso di redditi corrisposti dalle società o dagli enti che hanno per oggetto la gestione, nell’interesse collettivo di una pluralità di sog-
+    getti, di masse patrimoniali costituite con somme di denaro o beni affidati da terzi o provenienti dai relativi investimenti, compresa la
+    differenza tra l’ammontare ricevuto alla scadenza e quello affidato in gestione. Devono essere, inoltre, inclusi i proventi derivanti da
+    organismi di investimento collettivo in valori mobiliari di diritto estero non conformi alle direttive comunitarie;
+‘5’ in caso di:
+     – altri interessi, esclusi quelli di natura compensativa, diversi da quelli sopra indicati;
+     – ogni altro provento in misura definita che deriva dall’impiego di capitale;
+     – altri proventi che derivano da altri rapporti che hanno per oggetto l’impiego del capitale esclusi i rapporti attraverso cui possono es-
+       sere realizzati differenziali positivi e negativi in dipendenza di un evento incerto;
+     – proventi che derivano da operazioni di riporto e pronti contro termine su titoli che concorrono a formare il reddito complessivo del
+       contribuente;
+     – proventi che derivano dal mutuo di titoli garantito che concorrono a formare il reddito complessivo del contribuente;
+     – interessi di mora;
+     – interessi per dilazione di pagamento relativi a redditi di capitale;
+‘6’ in caso di proventi conseguiti in sostituzione dei redditi di capitale, anche per effetto della cessione dei relativi crediti, e delle indennità
+    conseguite, anche in forma assicurativa, a titolo di risarcimento di danni consistenti nella perdita dei redditi stessi;
+‘7’ in caso di utili che derivano da contratti di associazione in partecipazione e cointeressenza di cui all’art. 44, comma 1 lett. f), del Tuir,
+    se dedotti dall’associante in base alle norme del Tuir vigenti prima della riforma dell’imposizione sul reddito delle società (D.Lgs.
+    344/2003);
+‘8’ in caso di redditi imputati per trasparenza dai fondi immobiliari diversi da quelli di cui al comma 3 dell’art. 32 del decreto legge 31 mag-
+    gio 2010, n. 78, ai partecipanti, diversi dai soggetti indicati nel suddetto comma 3, che possiedono quote di partecipazione in misura
+    superiore al 5 per cento del patrimonio del fondo alla data del 31 dicembre 2025 o se inferiore al termine del periodo di gestione del
+    fondo.
+Devono essere dichiarati nel presente rigo i redditi compresi nelle somme o nel valore normale dei beni attribuiti alla scadenza dei contratti
+e dei titoli per i quali sono stati indicati i codici 1, 4 e 7 se il periodo di durata dei contratti o dei titoli è inferiore a cinque anni; se invece il
+periodo di durata è superiore a cinque anni, questi redditi devono essere dichiarati nel rigo M2 della sezione I del quadro M, indicando il
+codice 4 (in questo caso i redditi saranno assoggettati a tassazione separata salvo opzione per la tassazione ordinaria).
+Nella colonna 2 (redditi) riportare l’importo del reddito relativo alla tipologia indicata in colonna 1.
+Nella colonna 4 (ritenute) indicare l’importo complessivo delle ritenute d’acconto subìte.
+Se sono stati percepiti proventi per i quali è necessario indicare diversi codici occorrerà compilare altri righi D2 utilizzando ulteriori moduli
+del quadro D.
+
+
+                                                                          51
+

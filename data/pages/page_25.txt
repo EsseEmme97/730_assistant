@@ -1,0 +1,68 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 11 (Produzione vegetali): la presente colonna è da compilarsi nel caso in cui il contribuente dichiari un reddito dominicale e
+agrario delle colture prodotte utilizzando immobili oggetto di censimento al catasto fabbricati, calcolato mediante l’applicazione alla su-
+perficie della particella catastale su cui insiste l’immobile della tariffa d’estimo più alta in vigore nella provincia in cui è censita la particella,
+incrementata del 400 per cento (art. 28, comma 4-ter, TUIR).
+In particolare, nella presente colonna indicare:
+ codice 1, nel caso in cui dal confronto tra la rendita catastale, rivalutata del 5 per cento, attribuita all’immobile destinato alle attività di-
+  rette alla produzione di vegetali di cui all’art. 32, comma 2, lett. b-bis), e il reddito dominicale delle colture, rivalutato dell’80 per cento
+  e del 30 per cento, quest'ultimo risulti più alto. In tal caso, in colonna 1 va indicato tale reddito dominicale non rivalutato;
+ codice 2, nel caso in cui dal predetto confronto risulti maggiore la rendita catastale dell'immobile, rivalutata del 5 per cento. In tal caso,
+  in colonna 1 va indicata tale rendita catastale non rivalutata.
+Si evidenzia che qualora l’immobile sia concesso in locazione e, successivamente, destinato all’attività di produzione di vege-
+tali dal locatario, quest’ultimo sarà tenuto a compilare la colonna 11 con il codice 1.
+
+         Per ulteriori chiarimenti si rimanda alla Circolare n. 12/E del 8 agosto 2025.
+
+
+6. QUADRO B - Redditi dei fabbricati e altri dati
+Devono utilizzare questo quadro:
+ i proprietari di fabbricati situati nello Stato italiano che sono o devono essere iscritti nel catasto dei fabbricati come dotati di rendita;
+ i titolari dell’usufrutto o altro diritto reale su fabbricati situati nel territorio dello Stato italiano che sono o devono essere iscritti nel catasto
+  fabbricati con attribuzione di rendita. In caso di usufrutto o altro diritto reale (es. uso o abitazione) il titolare della sola “nuda proprietà”
+  non deve dichiarare il fabbricato. Si ricorda che il diritto di abitazione (che si estende anche alle pertinenze della casa adibita ad abita-
+  zione principale) spetta, ad esempio, al coniuge superstite (art. 540 del Codice Civile);
+ i possessori di immobili che, secondo le leggi in vigore, non possono essere considerati rurali;
+ i soci di società semplici e di società ad esse equiparate, che producono reddito di fabbricati.
+Non producono reddito dei fabbricati e quindi non vanno dichiarati:
+ le costruzioni rurali utilizzate come abitazione che appartengono al possessore o all’affittuario dei terreni ed effettivamente adibite ad
+   usi agricoli. In tale caso il relativo reddito è già compreso in quello catastale del terreno. I requisiti per il riconoscimento della ruralità
+   dell’immobile, validi con decorrenza 1° dicembre 2007, sono contenuti nell’art. 9 del D.L. n. 557/93, come modificato dall’art. 42-bis del
+   D.L. n. 159/2007 e dall’art. 1, comma 275, della legge n. 244/2007. Le unità immobiliari che sulla base della normativa vigente non han-
+   no i requisiti per essere considerate rurali devono essere dichiarate utilizzando, in assenza di quella definitiva, la rendita presunta. Sono
+   comunque considerate produttive di reddito di fabbricati le unità immobiliari che rientrano nelle categorie A/1 e A/8 e quelle che hanno
+   caratteristiche di lusso;
+ le costruzioni che servono per svolgere le attività agricole comprese quelle destinate alla protezione delle piante, conservazione dei
+   prodotti agricoli, custodia delle macchine, degli attrezzi e delle scorte occorrenti per la coltivazione;
+ i fabbricati rurali destinati all’agriturismo;
+ le unità immobiliari, per cui sono state rilasciate licenze, concessioni o autorizzazioni per restauro, risanamento conservativo o ristruttura-
+   zione edilizia, per il solo periodo di validità del provvedimento, durante il quale l’unità immobiliare non deve essere comunque utilizzata;
+ gli immobili completamente adibiti a sedi aperte al pubblico di musei, biblioteche, archivi, cineteche ed emeroteche, quando il posses-
+   sore non ricava alcun reddito dall’utilizzo dell’immobile. Il contribuente in questo caso deve presentare una comunicazione all’ufficio
+   dell’Agenzia delle Entrate entro tre mesi dalla data in cui ha avuto inizio;
+ le unità immobiliari destinate esclusivamente all’esercizio del culto, nonché i monasteri di clausura, se non sono locati, e le loro pertinenze.
+Non vanno dichiarati, perché compresi nel reddito dominicale e agrario dei terreni su cui si trovano, i redditi dei fabbricati nelle zone rurali
+e non utilizzabili come abitazione alla data del 7 maggio 2004, che vengono ristrutturati nel rispetto della vigente disciplina edilizia dal-
+l’imprenditore agricolo proprietario, acquisiscono i requisiti di abitabilità, e sono concessi in locazione dall’imprenditore agricolo. Questa
+disciplina si applica solo per il periodo del primo contratto di locazione che deve avere una durata compresa tra cinque e nove anni (art.
+12 del D.Lgs. 29 marzo 2004, n. 99, in vigore dal 7 maggio 2004).
+Inoltre, non vanno dichiarati gli immobili che non sono oggetto di locazione utilizzati nello svolgimento delle attività dirette alla produzione
+di vegetali di cui all'art. 32, comma 2, lett. b-bis) del Tuir ai quali si applicano le disposizioni dell'art. 28, commi 4-ter e 4-quater del Tuir
+(art. 36, comma 3.1, del Tuir).
+Abitazione principale
+In generale, non è dovuta l’Imu per l’abitazione principale e le relative pertinenze (classificate nelle categorie catastali C/2, C/6, C/7, nella
+misura massima di un’unità pertinenziale per ciascuna delle categorie catastali) pertanto il relativo reddito concorre alla formazione del
+reddito complessivo ai fini Irpef. Tuttavia, è prevista una deduzione dal reddito complessivo di un importo fino all’ammontare della rendita
+catastale dell’unità immobiliare stessa e delle relative pertinenze.
+Diversamente, non sono dovute l’Irpef e le addizionali per le abitazioni principali e pertinenze per le quali è dovuta l’Imu per il 2025 (ad
+esempio abitazioni classificate nelle categorie catastali A/1, A/8 e A/9 - “abitazioni di lusso”). In queste ipotesi, poiché il reddito dell’abita-
+zione principale non concorre al reddito complessivo, non spetta la relativa deduzione. Nella colonna 12 “Casi particolari Imu” va indicato
+il codice 2.
+Fabbricati non locati
+In generale, l’Imu sostituisce l’Irpef e le relative addizionali dovute con riferimento ai redditi dei fabbricati non locati, compresi quelli concessi
+in comodato d’uso gratuito (codici ‘2’, ‘9’, ‘10’, ‘15’ nella colonna 2 dei righi da B1 a B5), i quali vanno comunque indicati nel quadro B.
+
+
+                                                                          25
+

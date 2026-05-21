@@ -1,0 +1,117 @@
+COD.                                      COD.                                    COD.                                      COD.                                      COD.
+COM.    COMUNE                    PROV.   COM.    COMUNE                  PROV.   COM.    COMUNE                    PROV.   COM.    COMUNE                    PROV.   COM.    COMUNE                       PROV.
+
+D614   FIRMO                       CS     D758   FRAMURA                   SP     D890   GAMALERO                    AL     E029   GIGNOD                      AO     E171   GREZZANA                       VR
+D615   FISCIANO                    SA     D759   FRANCAVILLA BISIO         AL     D891   GAMBARA                     BS     E030   GILDONE                     CB     E172   GRIANTE                        CO
+D617   FIUMALBO                    MO     D760   FRANCAVILLA D'ETE         FM     D892   GAMBARANA                   PV     E031   GIMIGLIANO                  CZ     E173   GRICIGNANO DI AVERSA           CE
+D619   FIUMARA                     RC     D761   FRANCAVILLA FONTANA       BR     D894   GAMBASCA                    CN     E033   GINESTRA                    PZ     E177   GRIGNASCO                      NO
+D621   FIUME VENETO                PN     D762   FRANCAVILLA ANGITOLA      VV     D895   GAMBASSI TERME              FI     E034   GINESTRA DEGLI SCHIAVONI    BN     E178   GRIGNO                         TN
+D622   FIUMEDINISI                 ME     D763   FRANCAVILLA AL MARE       CH     D896   GAMBATESA                   CB     E036   GINOSA                      TA     E179   GRIMACCO                       UD
+D623   FIUMEFREDDO DI SICILIA      CT     D764   FRANCAVILLA MARITTIMA     CS     D897   GAMBELLARA                  VI     E037   GIOI                        SA     E180   GRIMALDI                       CS
+D624   FIUMEFREDDO BRUZIO          CS     D765   FRANCAVILLA DI SICILIA    ME     D898   GAMBERALE                   CH     E038   GIOIA DEL COLLE             BA     E182   GRINZANE CAVOUR                CN
+D628   FIUMINATA                   MC     D766   FRANCAVILLA IN SINNI      PZ     D899   GAMBETTOLA                  FC     E039   GIOIA SANNITICA             CE     E184   GRISIGNANO DI ZOCCO            VI
+D629   FIVIZZANO                   MS     D767   FRANCICA                  VV     D901   GAMBOLO'                    PV     E040   GIOIA DEI MARSI             AQ     E185   GRISOLIA                       CS
+D630   FLAIBANO                    UD     D768   FRANCOFONTE               SR     D903   GANDELLINO                  BG     E041   GIOIA TAURO                 RC     E187   GRIZZANA MORANDI               BO
+D634   FLERO                       BS     D769   FRANCOLISE                CE     D905   GANDINO                     BG     E043   GIOIOSA MAREA               ME     E188   GROGNARDO                      AL
+D635   FLORESTA                    ME     D770   FRASCARO                  AL     D906   GANDOSSO                    BG     E044   GIOIOSA IONICA              RC     E189   GROMO                          BG
+D636   FLORIDIA                    SR     D771   FRASCAROLO                PV     D907   GANGI                       PA     E045   GIOVE                       TR     E191   GRONDONA                       AL
+D637   FLORINAS                    SS     D773   FRASCATI                  RM     D909   GARAGUSO                    MT     E047   GIOVINAZZO                  BA     E192   GRONE                          BG
+D638   FLUMERI                     AV     D774   FRASCINETO                CS     D910   GARBAGNA                    AL     E048   GIOVO                       TN     E193   GRONTARDO                      CR
+D639   FLUMINIMAGGIORE             SU     D775   FRASSILONGO               TN     D911   GARBAGNA NOVARESE           NO     E049   GIRASOLE                    NU     E195   GROPELLO CAIROLI               PV
+D640   FLUSSIO                     OR     D776   FRASSINELLE POLESINE      RO     D912   GARBAGNATE MILANESE         MI     E050   GIRIFALCO                   CZ     E196   GROPPARELLO                    PC
+D641   FOBELLO                     VC     D777   FRASSINELLO MONFERRATO    AL     D913   GARBAGNATE MONASTERO        LC     E052   GISSI                       CH     E199   GROSCAVALLO                    TO
+D643   FOGGIA                      FG     D780   FRASSINETO PO             AL     D915   GARDA                       VR     E053   GIUGGIANELLO                LE     E200   GROSIO                         SO
+D644   FOGLIANISE                  BN     D781   FRASSINETTO               TO     D917   GARDONE RIVIERA             BS     E054   GIUGLIANO IN CAMPANIA       NA     E201   GROSOTTO                       SO
+D645   FOGLIANO REDIPUGLIA         GO     D782   FRASSINO                  CN     D918   GARDONE VAL TROMPIA         BS     E055   GIULIANA                    PA     E202   GROSSETO                       GR
+D646   FOGLIZZO                    TO     D783   FRASSINORO                MO     D920   GARESSIO                    CN     E056   GIULIANO TEATINO            CH     E203   GROSSO                         TO
+D649   FOIANO DELLA CHIANA         AR     D784   FRASSO TELESINO           BN     D921   GARGALLO                    NO     E057   GIULIANO DI ROMA            FR     E204   GROTTAFERRATA                  RM
+D650   FOIANO DI VAL FORTORE       BN     D785   FRASSO SABINO             RI     D923   GARGAZZONE .GARGAZON.       BZ     E058   GIULIANOVA                  TE     E205   GROTTAGLIE                     TA
+D651   FOLGARIA                    TN     D786   UMBERTIDE                 PG     D924   GARGNANO                    BS     E060   GIUNGANO                    SA     E206   GROTTAMINARDA                  AV
+D652   FOLIGNANO                   AP     D787   FRATTA TODINA             PG     D925   GARLASCO                    PV     E061   GIURDIGNANO                 LE     E207   GROTTAMMARE                    AP
+D653   FOLIGNO                     PG     D788   FRATTA POLESINE           RO     D926   GARLATE                     LC     E062   GIUSSAGO                    PV     E208   GROTTAZZOLINA                  FM
+D654   FOLLINA                     TV     D789   FRATTAMAGGIORE            NA     D927   GARLENDA                    SV     E063   GIUSSANO                    MB     E209   GROTTE                         AG
+D655   FOLLO                       SP     D790   FRATTAMINORE              NA     D928   GARNIGA TERME               TN     E064   GIUSTENICE                  SV     E210   GROTTE DI CASTRO               VT
+D656   FOLLONICA                   GR     D791   FRATTE ROSA               PU     D930   GARZENO                     CO     E065   GIUSTINO                    TN     E212   GROTTERIA                      RC
+D660   FOMBIO                      LO     D793   FRAZZANO'                 ME     D931   GARZIGLIANA                 TO     E066   GIUSVALLA                   SV     E213   GROTTOLE                       MT
+D661   FONDACHELLI-FANTINA         ME     D794   FREGONA                   TV     D932   GASPERINA                   CZ     E067   GIVOLETTO                   TO     E214   GROTTOLELLA                    AV
+D662   FONDI                       LT     D796   FRESAGRANDINARIA          CH     D933   GASSINO TORINESE            TO     E068   GIZZERIA                    CZ     E215   GRUARO                         VE
+D665   FONNI                       NU     D797   FRESONARA                 AL     D934   GATTATICO                   RE     E069   GLORENZA .GLURNS.           BZ     E216   GRUGLIASCO                     TO
+D666   FONTAINEMORE                AO     D798   FRIGENTO                  AV     D935   GATTEO                      FC     E070   SESTA GODANO                SP     E217   GRUMELLO CREMONESE ED UNITI    CR
+D667   FONTANA LIRI                FR     D799   FRIGNANO                  CE     D938   GATTINARA                   VC     E071   GODEGA DI SANT'URBANO       TV     E219   GRUMELLO DEL MONTE             BG
+D668   FONTANELICE                 BO     D801   VILLA DI BRIANO           CE     D940   GAVARDO                     BS     E072   GODIASCO SALICE TERME       PV     E221   GRUMENTO NOVA                  PZ
+D670   FONTANAFREDDA               PN     D802   FRINCO                    AT     D942   GAVELLO                     RO     E074   GODRANO                     PA     E223   GRUMO APPULA                   BA
+D671   FONTANAROSA                 AV     D803   FRISA                     CH     D943   GAVERINA TERME              BG     E078   GOITO                       MN     E224   GRUMO NEVANO                   NA
+D672   FONTANELLA                  BG     D804   FRISANCO                  PN     D944   GAVI                        AL     E079   GOLASECCA                   VA     E226   GRUMOLO DELLE ABBADESSE        VI
+D673   FONTANELLATO                PR     D805   FRONT                     TO     D945   GAVIGNANO                   RM     E081   GOLFERENZO                  PV     E227   GUAGNANO                       LE
+D674   FONTANELLE                  TV     D807   FRONTINO                  PU     D946   GAVIRATE                    VA     E082   GOMBITO                     CR     E228   GUALDO                         MC
+D675   FONTANETO D'AGOGNA          NO     D808   FRONTONE                  PU     D947   GAVOI                       NU     E083   GONARS                      UD     E229   GUALDO CATTANEO                PG
+D676   FONTANETTO PO               VC     D810   FROSINONE                 FR     D948   GAVORRANO                   GR     E084   GONI                        SU     E230   GUALDO TADINO                  PG
+D677   FONTANIGORDA                GE     D811   FROSOLONE                 IS     D949   GAZOLDO DEGLI IPPOLITI      MN     E085   GONNOSFANADIGA              SU     E232   GUALTIERI                      RE
+D678   FONTANILE                   AT     D812   FROSSASCO                 TO     D951   GAZZADA SCHIANNO            VA     E086   GONNESA                     SU     E233   GUALTIERI SICAMINO'            ME
+D679   FONTANIVA                   PD     D813   FRUGAROLO                 AL     D952   GAZZANIGA                   BG     E087   GONNOSCODINA                OR     E234   GUAMAGGIORE                    SU
+D680   FONTE                       TV     D814   FUBINE MONFERRATO         AL     D956   GAZZO                       PD     E088   GONNOSTRAMATZA              OR     E235   GUANZATE                       CO
+D681   FONTECCHIO                  AQ     D815   FUCECCHIO                 FI     D957   GAZZO VERONESE              VR     E089   GONZAGA                     MN     E236   GUARCINO                       FR
+D682   FONTECHIARI                 FR     D817   FUIPIANO VALLE IMAGNA     BG     D958   GAZZOLA                     PC     E090   GORDONA                     SO     E237   GUARDABOSONE                   VC
+D683   FONTEGRECA                  CE     D818   FUMANE                    VR     D959   GAZZUOLO                    MN     E091   GORGA                       RM     E238   GUARDAMIGLIO                   LO
+D684   FONTENO                     BG     D819   FUMONE                    FR     D960   GELA                        CL     E092   GORGO AL MONTICANO          TV     E239   GUARDAVALLE                    CZ
+D685   FONTEVIVO                   PR     D821   FUNES .VILLNOESS.         BZ     D961   GEMMANO                     RN     E093   GORGOGLIONE                 MT     E240   GUARDA VENETA                  RO
+D686   FONZASO                     BL     D823   FURCI                     CH     D962   GEMONA DEL FRIULI           UD     E094   GORGONZOLA                  MI     E241   GUARDEA                        TR
+D688   FOPPOLO                     BG     D824   FURCI SICULO              ME     D963   GEMONIO                     VA     E096   GORIANO SICOLI              AQ     E242   GUARDIA PIEMONTESE             CS
+D689   FORANO                      RI     D825   FURNARI                   ME     D964   GENAZZANO                   RM     E098   GORIZIA                     GO     E243   GUARDIAGRELE                   CH
+D690   SAN GIOVANNI TEATINO        CH     D826   FURORE                    SA     D965   GENGA                       AN     E100   GORLAGO                     BG     E244   GUARDIALFIERA                  CB
+D691   FORCE                       AP     D827   FURTEI                    SU     D966   GENIVOLTA                   CR     E101   GORLA MAGGIORE              VA     E245   GUARDIA LOMBARDI               AV
+D693   FORCHIA                     BN     D828   FUSCALDO                  CS     D967   GENOLA                      CN     E102   GORLA MINORE                VA     E246   GUARDIA PERTICARA              PZ
+D694   FORCOLA                     SO     D829   FUSIGNANO                 RA     D968   GENONI                      SU     E103   GORLE                       BG     E248   GUARDIAREGIA                   CB
+D695   FORDONGIANUS                OR     D830   FUSINE                    SO     D969   GENOVA                      GE     E104   GORNATE-OLONA               VA     E249   GUARDIA SANFRAMONDI            BN
+D696   FORENZA                     PZ     D832   FUTANI                    SA     D970   GENURI                      SU     E106   GORNO                       BG     E250   GUARDISTALLO                   PI
+D697   FORESTO SPARSO              BG     D834   GABBIONETA BINANUOVA      CR     D971   GENZANO DI LUCANIA          PZ     E107   GORO                        FE     E251   GUARENE                        CN
+D700   FORGARIA NEL FRIULI         UD     D835   GABIANO                   AL     D972   GENZANO DI ROMA             RM     E109   GORRETO                     GE     E252   GUASILA                        SU
+D701   FORINO                      AV     D836   GABICCE MARE              PU     D974   GERA LARIO                  CO     E111   GORZEGNO                    CN     E253   GUASTALLA                      RE
+D702   FORIO                       NA     D839   GABY                      AO     D975   GERACE                      RC     E113   GOSALDO                     BL     E255   GUAZZORA                       AL
+D703   FORLI' DEL SANNIO           IS     D841   GADESCO PIEVE DELMONA     CR     D976   LOCRI                       RC     E114   GOSSOLENGO                  PC     E256   GUBBIO                         PG
+D704   FORLI'                      FC     D842   GADONI                    NU     D977   GERACI SICULO               PA     E115   GOTTASECCA                  CN     E258   GUDO VISCONTI                  MI
+D705   FORLIMPOPOLI                FC     D843   GAETA                     LT     D978   GERANO                      RM     E116   GOTTOLENGO                  BS     E259   GUGLIONESI                     CB
+D706   FORMAZZA                    VB     D844   GAGGI                     ME     D980   GERENZAGO                   PV     E118   GOVONE                      CN     E261   GUIDIZZOLO                     MN
+D707   FORMELLO                    RM     D845   GAGGIANO                  MI     D981   GERENZANO                   VA     E120   GOZZANO                     NO     E263   GUIDONIA MONTECELIO            RM
+D708   FORMIA                      LT     D847   GAGGIO MONTANO            BO     D982   GERGEI                      SU     E122   GRADARA                     PU     E264   GUIGLIA                        MO
+D709   FORMICOLA                   CE     D848   GAGLIANICO                BI     D983   GERMAGNANO                  TO     E124   GRADISCA D'ISONZO           GO     E265   SIZIANO                        PV
+D710   FORMIGARA                   CR     D849   GAGLIANO CASTELFERRATO    EN     D984   GERMAGNO                    VB     E125   GRADO                       GO     E266   GUILMI                         CH
+D711   FORMIGINE                   MO     D850   GAGLIANO ATERNO           AQ     D987   GERMIGNAGA                  VA     E126   GRADOLI                     VT     E269   GURRO                          VB
+D712   FORMIGLIANA                 VC     D851   GAGLIANO DEL CAPO         LE     D988   GEROCARNE                   VV     E127   GRAFFIGNANA                 LO     E270   GUSPINI                        SU
+D714   FORNACE                     TN     D852   GAGLIATO                  CZ     D990   GEROLA ALTA                 SO     E128   GRAFFIGNANO                 VT     E271   GUSSAGO                        BS
+D715   FORNELLI                    IS     D853   GAGLIOLE                  MC     D993   GERRE DE' CAPRIOLI          CR     E130   GRAGLIA                     BI     E272   GUSSOLA                        CR
+D717   TONEZZA DEL CIMONE          VI     D854   GAIARINE                  TV     D994   GESICO                      SU     E131   GRAGNANO                    NA     E273   HONE                           AO
+D718   FORNI AVOLTRI               UD     D855   GAIBA                     RO     D995   GESSATE                     MI     E132   GRAGNANO TREBBIENSE         PC     E274   JACURSO                        CZ
+D719   FORNI DI SOPRA              UD     D856   GAIOLA                    CN     D996   GESSOPALENA                 CH     E133   GRAMMICHELE                 CT     E280   IDRO                           BS
+D720   FORNI DI SOTTO              UD     D858   GAIOLE IN CHIANTI         SI     D997   GESTURI                     SU     E134   GRANA                       AT     E281   IGLESIAS                       SU
+D725   FORNO CANAVESE              TO     D859   GAIRO                     NU     D998   GESUALDO                    AV     E136   GRANAROLO DELL'EMILIA       BO     E282   IGLIANO                        CN
+D727   FORNOVO SAN GIOVANNI        BG     D860   GAIS .GAIS.               BZ     D999   GHEDI                       BS     E139   GRANDATE                    CO     E283   ILBONO                         NU
+D728   FORNOVO DI TARO             PR     D861   GALATI MAMERTINO          ME     E001   GHEMME                      NO     E141   GRANDOLA ED UNITI           CO     E284   ILLASI                         VR
+D730   FORTE DEI MARMI             LU     D862   GALATINA                  LE     E003   GHIFFA                      VB     E142   GRANITI                     ME     E285   ILLORAI                        SS
+D731   FORTEZZA .FRANZENSFESTE.    BZ     D863   GALATONE                  LE     E004   GHILARZA                    OR     E143   GRANOZZO CON MONTICELLO     NO     E287   IMBERSAGO                      LC
+D732   FORTUNAGO                   PV     D864   GALATRO                   RC     E006   GHISALBA                    BG     E144   GRANTOLA                    VA     E288   IMER                           TN
+D733   FORZA D'AGRO'               ME     D865   GALBIATE                  LC     E007   GHISLARENGO                 VC     E145   GRANTORTO                   PD     E289   IMOLA                          BO
+D734   FOSCIANDORA                 LU     D867   GALEATA                   FC     E008   GIACCIANO CON BARUCHELLA    RO     E146   GRANZE                      PD     E290   IMPERIA                        IM
+D735   FOSDINOVO                   MS     D868   GALGAGNANO                LO     E009   GIAGLIONE                   TO     E147   GRASSANO                    MT     E291   IMPRUNETA                      FI
+D736   FOSSA                       AQ     D869   GALLARATE                 VA     E010   GIANICO                     BS     E148   GRASSOBBIO                  BG     E292   INARZO                         VA
+D737   FOSSALTO                    CB     D870   GALLESE                   VT     E011   GIANO VETUSTO               CE     E149   GRATTERI                    PA     E295   INCISA SCAPACCINO              AT
+D738   FOSSACESIA                  CH     D871   GALLIATE LOMBARDO         VA     E012   GIANO DELL'UMBRIA           PG     E152   GRAVELLONA LOMELLINA        PV     E297   INCUDINE                       BS
+D740   FOSSALTA DI PIAVE           VE     D872   GALLIATE                  NO     E013   GIARDINELLO                 PA     E153   GRAVELLONA TOCE             VB     E299   INDUNO OLONA                   VA
+D741   FOSSALTA DI PORTOGRUARO     VE     D873   GALLIAVOLA                PV     E014   GIARDINI-NAXOS              ME     E154   GRAVERE                     TO     E301   INGRIA                         TO
+D742   FOSSANO                     CN     D874   GALLICANO                 LU     E015   GIAROLE                     AL     E155   GRAVINA IN PUGLIA           BA     E304   INTRAGNA                       VB
+D744   FOSSATO SERRALTA            CZ     D875   GALLICANO NEL LAZIO       RM     E016   GIARRATANA                  RG     E156   GRAVINA DI CATANIA          CT     E305   INTROBIO                       LC
+D745   FOSSATO DI VICO             PG     D876   GALLICCHIO                PZ     E017   GIARRE                      CT     E158   GRAZZANISE                  CE     E306   INTROD                         AO
+D746   MONTEBELLO JONICO           RC     D878   GALLIERA                  BO     E019   GIAVE                       SS     E159   GRAZZANO BADOGLIO           AT     E307   INTRODACQUA                    AQ
+D748   FOSSO'                      VE     D879   GALLIERA VENETA           PD     E020   GIAVENO                     TO     E160   GRECCIO                     RI     E309   INVERIGO                       CO
+D749   FOSSOMBRONE                 PU     D881   GALLINARO                 FR     E021   GIAVERA DEL MONTELLO        TV     E161   GRECI                       AV     E310   INVERNO E MONTELEONE           PV
+D750   FOZA                        VI     D882   GALLIO                    VI     E022   GIBA                        SU     E163   GREGGIO                     VC     E311   INVERSO PINASCA                TO
+D751   FRABOSA SOPRANA             CN     D883   GALLIPOLI                 LE     E023   GIBELLINA                   TP     E164   GREMIASCO                   AL     E313   INVERUNO                       MI
+D752   FRABOSA SOTTANA             CN     D884   GALLO MATESE              CE     E024   GIFFLENGA                   BI     E165   GRESSAN                     AO     E314   INVORIO                        NO
+D754   FRAGAGNANO                  TA     D885   GALLODORO                 ME     E025   GIFFONE                     RC     E167   GRESSONEY-LA-TRINITE'       AO     E317   INZAGO                         MI
+D755   FRAGNETO L'ABATE            BN     D886   GALLUCCIO                 CE     E026   GIFFONI SEI CASALI          SA     E168   GRESSONEY-SAINT-JEAN        AO     E320   JOLANDA DI SAVOIA              FE
+D756   FRAGNETO MONFORTE           BN     D888   GALTELLI'                 NU     E027   GIFFONI VALLE PIANA         SA     E169   GREVE IN CHIANTI            FI     E321   IONADI                         VV
+D757   FRAINE                      CH     D889   GALZIGNANO TERME          PD     E028   GIGNESE                     VB     E170   GREZZAGO                    MI     E323   IRGOLI                         NU
+
+
+                                                                                                    - VI -
+

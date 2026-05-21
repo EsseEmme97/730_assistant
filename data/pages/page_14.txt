@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Diritti dell’interessato
+L’interessato ha il diritto, in qualunque momento, di ottenere la conferma dell’esistenza o meno dei dati forniti anche attraverso la consul-
+tazione all’interno della propria area riservata, area Consultazioni del sito web dell’Agenzia delle Entrate.
+I diritti previsti dagli artt. 15 e ss. del Regolamento possono essere esercitati alternativamente tramite:
+ applicazione web disponibile nell’area riservata del sito dell’Agenzia delle entrate;
+ apposito form in area libera del sito dell’Agenzia delle entrate che guida l’utente nelle diverse fasi di redazione dell’istanza;
+ posta ordinaria o raccomandata a/r all’indirizzo Via Giorgione n.106 – 00147 Roma;
+ posta elettronica certificata all’indirizzo eserciziodiritti@pec.agenziaentrate.it.
+Qualora l’interessato ritenga che il trattamento sia avvenuto in modo non conforme al Regolamento (UE) 2016/679 e al D.Lgs. 196/2003 ha di-
+ritto di proporre reclamo innanzi all’Autorità Garante per la Protezione dei Dati Personali, ai sensi dell’art. 77 del Regolamento (UE). Ulteriori
+informazioni in ordine ai suoi diritti sulla protezione dei dati personali sono reperibili sul sito web del Garante per la Protezione dei Dati Personali
+all’indirizzo www.garanteprivacy.it.
+Consenso
+L’Agenzia delle Entrate, in quanto soggetto pubblico, non deve acquisire il consenso degli interessati per trattare i loro dati personali.
+Gli intermediari non devono acquisire il consenso degli interessati per il trattamento dei dati in quanto è previsto dalla legge; mentre sono
+tenuti ad acquisire il consenso degli interessati sia per trattare i dati relativi a particolari oneri deducibili o per i quali è riconosciuta la de-
+trazione d’imposta, alla scelta dell’otto per mille, del cinque per mille e del due per mille dell’Irpef, sia per poterli comunicare all’Agenzia
+delle Entrate, o ad altri intermediari.
+Tale consenso viene manifestato mediante la sottoscrizione della dichiarazione nonché la firma con la quale si effettua la scelta dell’otto
+per mille dell’Irpef, del cinque per mille e del due per mille dell’Irpef.
+Modifiche
+L’Agenzia delle entrate si riserva il diritto di apportare alla presente informativa, a propria esclusiva discrezione ed in qualunque momento,
+tutte le modifiche ritenute opportune o rese obbligatorie dalle norme di volta in volta vigenti, dandone adeguata pubblicità nella sezione
+dedicata del sito internet www.agenziaentrate.gov.it.
+La presente informativa viene data in via generale per tutti i titolari del trattamento sopra indicati.
+
+5. Rettifica del modello 730
+Modello 730 rettificativo
+Se il contribuente riscontra errori commessi dal soggetto che ha prestato l’assistenza fiscale deve comunicarglielo il prima possibile, per
+permettergli l’elaborazione di un Mod. 730 “rettificativo”.
+Modello 730 integrativo
+Se, invece, il contribuente si accorge di non aver fornito tutti gli elementi da indicare nella dichiarazione, le modalità di integrazione della
+dichiarazione originaria sono diverse a seconda che le modifiche comportino o meno una situazione a lui più favorevole.
+A. Integrazione della dichiarazione che comporta un maggiore credito, un minor debito o un’imposta invariata
+Se il contribuente si accorge di non aver fornito tutti gli elementi da indicare nella dichiarazione e l’integrazione e/o la rettifica comportano
+un maggiore credito o un minor debito (ad esempio, per oneri non indicati nel Mod. 730 originario) o un’imposta pari a quella determinata
+con il Mod. 730 originario (ad esempio per correggere dati che non modificano la liquidazione delle imposte), a sua scelta può:
+ presentare entro il 26 ottobre (dal momento che il 25 ottobre è domenica) un nuovo modello 730 completo di tutte le sue parti, indi-
+  cando il codice 1 nella relativa casella “730 integrativo” presente nel frontespizio. Il Mod. 730 integrativo deve essere comunque pre-
+  sentato a un Caf o a un professionista abilitato anche in caso di assistenza precedentemente prestata dal sostituto. Il contribuente che
+  presenta il Mod. 730 integrativo deve esibire la documentazione necessaria al Caf o al professionista abilitato per il controllo della con-
+  formità dell’integrazione che viene effettuata. Se l’assistenza sul Mod. 730 originario era stata prestata dal sostituto d’imposta occorre
+  esibire al Caf o al professionista abilitato tutta la documentazione;
+ presentare un modello REDDITI Persone fisiche 2026, utilizzando l’eventuale differenza a credito e richiedendone il rimborso. Il mo-
+  dello REDDITI Persone fisiche 2026 può essere presentato:
+  – entro il 2 novembre 2026, correttiva nei termini (dal momento che il 31 ottobre 2026 è sabato);
+  – oppure entro il termine previsto per la presentazione del modello REDDITI Persone fisiche 2026 relativo all’anno successivo (dichia-
+     razione integrativa);
+  – oppure entro il 31 dicembre del quinto anno successivo a quello in cui è stata presentata la dichiarazione (dichiarazione integrativa – art.
+     2, comma 8, del D.P.R. n. 322 del 1998). In questo caso l’importo a credito potrà essere utilizzato in compensazione, ai sensi dell’articolo
+     17 del decreto legislativo n. 241 del 1997, per eseguire il versamento di debiti maturati a partire dal periodo d’imposta successivo a quello
+     in cui è stata presentata la dichiarazione integrativa. Nella dichiarazione relativa al periodo d’imposta in cui è presentata la dichiarazione
+     integrativa è indicato il credito derivante dal minor debito o dal maggiore credito risultante dalla dichiarazione integrativa.
+B. Integrazione della dichiarazione in relazione esclusivamente ai dati del sostituto d’imposta
+Se il contribuente si accorge di non aver fornito tutti i dati per consentire di identificare il sostituto che effettuerà il conguaglio o di averli
+forniti in modo inesatto può presentare entro il 26 ottobre (dal momento che il 25 ottobre è domenica) un nuovo modello 730 per inte-
+grare e/o correggere tali dati. In questo caso dovrà indicare il codice 2 nella relativa casella “730 integrativo” presente nel frontespizio.
+Il nuovo modello 730 deve contenere, pertanto, le stesse informazioni del modello 730 originario, ad eccezione di quelle nuove indicate
+nel riquadro “Dati del sostituto d’imposta che effettuerà il conguaglio”.
+C. Integrazione della dichiarazione in relazione sia ai dati del sostituto d’imposta sia ad altri dati della dichiarazione da cui
+   scaturiscono un maggior importo a credito, un minor debito oppure un’imposta invariata
+Se il contribuente si accorge sia di non aver fornito tutti i dati che consentono di identificare il sostituto che effettuerà il conguaglio (o di
+averli forniti in modo inesatto) sia di non aver fornito tutti gli elementi da indicare nella dichiarazione e l’integrazione e/o la rettifica com-
+
+
+                                                                          14
+

@@ -1,0 +1,52 @@
+    SCADENZE*                                                        CAF O PROFESSIONISTA
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente entro il 31 maggio.
+                                 Verifica la conformità dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.
+   ENTRO IL 15 GIUGNO            Trasmette telematicamente all’Agenzia delle Entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni per le dichiarazioni presentate dal contribuente entro il 31 maggio.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate entro il 31 maggio.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 1° al 20 giugno.
+                                 Verifica la conformità dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.
+   ENTRO IL 29 GIUGNO            Trasmette telematicamente all’Agenzia delle Entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal contribuente dal 1° al 20 giugno.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 1° al 20 giugno.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 21 giugno al 15 luglio.
+                                 Verifica la conformità dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.
+   ENTRO IL 23 LUGLIO            Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 21 giugno al 15 luglio.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 21 giugno al 15 luglio.
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 16 luglio al 31 agosto.
+                                 Verifica la conformità dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.
+ENTRO IL 15 SETTEMBRE
+                                 Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 16 luglio al 31 agosto.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 16 luglio al 31 agosto.
+
+
+                                 Rilascia ricevuta dell’avvenuta presentazione della dichiarazione e della busta da parte del contribuente per le
+                                 dichiarazioni presentate dal contribuente dal 1° al 30 settembre.
+                                 Verifica la conformità dei dati esposti nella dichiarazione, effettua il calcolo delle imposte.
+ENTRO IL 30 SETTEMBRE            Trasmette telematicamente all’Agenzia delle entrate le dichiarazioni predisposte e il risultato finale delle dichiara-
+                                 zioni, per le dichiarazioni presentate dal 1° al 30 settembre.
+                                 Consegna al contribuente copia della dichiarazione Mod. 730 e il prospetto di liquidazione Mod. 730-3 per le dichia-
+                                 razioni presentate dal contribuente dal 1° al 30 settembre.
+
+
+                                 Verifica la conformità dei dati esposti nella dichiarazione integrativa, effettua il calcolo delle imposte e consegna
+ENTRO IL 10 NOVEMBRE             al contribuente copia della dichiarazione Mod. 730 integrativo e il prospetto di liquidazione Mod. 730-3 integrativo.
+                                 Trasmette telematicamente all’Agenzia delle Entrate le dichiarazioni integrative predisposte e il risultato finale
+                                 delle medesime dichiarazioni.
+
+* I termini che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.
+

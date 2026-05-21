@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 7: riportare l’imposta sostitutiva per R.I.T.A sospesa, indicata nelle annotazioni alla Certificazione Unica 2026 con il codice AX.
+
+         Per ulteriori informazioni vedere in Appendice la voce “Eventi eccezionali”.
+
+
+SEZIONE V - Misura degli acconti per l’anno 2026 e rateazione del saldo 2025
+Rigo F6: questo rigo deve essere compilato se si ritiene di non dover versare o di versare in misura inferiore a quanto calcolato da chi
+presta assistenza fiscale gli acconti dell’Irpef (colonna 1 o colonna 2), dell’addizionale comunale (colonna 3 o colonna 4) e della cedolare
+secca (colonna 5 o colonna 6) per l’anno 2026. Questa eventualità può verificarsi ad esempio per effetto di oneri sostenuti o per il venir
+meno di redditi. Inoltre, se il contribuente chiede di rateizzare il versamento di quanto eventualmente dovuto a saldo per il 2025 deve
+compilare la colonna 7.
+Colonna 1: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto Irpef per il 2026.
+Colonna 2: indicare la minore somma che deve essere trattenuta dal sostituto d’imposta se si ritiene che sia dovuto un minore acconto
+Irpef per il 2026 (in questo caso non deve essere barrata la casella di colonna 1).
+Colonna 3: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto dell’addizionale comunale per il 2026.
+Colonna 4: indicare la minore somma che deve essere trattenuta dal sostituto d’imposta se si ritiene che sia dovuto un minore acconto
+dell’addizionale comunale per il 2026 (in questo caso non deve essere barrata la casella di colonna 3).
+Colonna 5: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto della cedolare secca per il 2026.
+Colonna 6: indicare la minore somma che deve essere trattenuta dal sostituto d’imposta se si ritiene che sia dovuto un minore acconto
+della cedolare secca per il 2026 (in questo caso non deve essere barrata la casella di colonna 5).
+Colonna 7: indicare il numero delle rate compreso tra 2 e 6 (massimo 5 per i pensionati), in cui si vuole frazionare il versamento delle
+seguenti somme eventualmente dovute:
+ per il 2025: saldo dell’Irpef, delle addizionali regionale e comunale e della cedolare secca;
+ per il 2026: prima rata di acconto Irpef, acconto dell’addizionale comunale, prima rata di acconto della cedolare secca;
+ acconto del 20 per cento sui redditi soggetti a tassazione separata.
+Per effetto delle modifiche recate dal decreto legislativo n. 1 del 2024, il pagamento rateale delle suddette somme di saldo e acconto deve
+concludersi entro il 16 del mese di dicembre. Di conseguenza, il sostituto d’imposta che effettua le operazioni di conguaglio dovrà adeguare
+il numero di rate eseguibili affinché sia rispettato il suddetto termine, con l’effetto che l’ultima trattenuta potrà essere effettuata insieme alle
+ritenute operate nel mese di novembre, da versare entro il 16 dicembre, e provvederà a calcolare gli interessi dovuti per la rateazione, pari
+allo 0,33 per cento mensile.
+Nel caso di 730 senza sostituto, il numero di rate è compreso tra 2 e 7 (con le stesse scadenze previste per i pagamenti derivanti dal Mod.
+Redditi Persone fisiche 2026).
+Colonna 8: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto dell’imposta cripto-attività per il 2026.
+Colonna 9: indicare la minore somma che si intende versare con il modello F24 se si ritiene che sia dovuto un minore acconto dell’im-
+posta cripto-attività per il 2026 (in questo caso non deve essere barrata la casella di colonna 8).
+Colonna 10: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto dell’IVIE per il 2026.
+Colonna 11: indicare la minore somma che si intende versare con il modello F24 se si ritiene che sia dovuto un minore acconto dell’IVIE
+per il 2026 (in questo caso non deve essere barrata la casella di colonna 10).
+Colonna 12: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto dell’IVAFE per il 2026.
+Colonna 13: indicare la minore somma che si intende versare con il modello F24 se si ritiene che sia dovuto un minore acconto dell’IVAFE
+per il 2026 (in questo caso non deve essere barrata la casella di colonna 12).
+Colonna 14: barrare la casella se si ritiene di non dover versare alcuna somma a titolo di acconto sui compensi derivanti dall’attività di
+lezioni private e ripetizioni per il 2026.
+Colonna 15: indicare la minore somma che si intende versare con il modello F24 se si ritiene che sia dovuto un minore acconto sui com-
+pensi derivanti dall’attività di lezioni private e ripetizioni per il 2026 (in questo caso non deve essere barrata la casella di colonna 14).
+
+SEZIONE VI - Soglie di esenzione addizionale comunale
+Questa sezione deve essere compilata solo dai contribuenti che risiedono in uno dei comuni che hanno stabilito, con riferimento al-
+l’addizionale comunale dovuta per il 2025 e per l’acconto relativo al 2026, una soglia di esenzione in presenza di particolari condi-
+zioni che non possono essere ricavate dai dati presenti nel modello di dichiarazione (ad esempio la composizione del nucleo fa-
+miliare o l’ISEE – indicatore situazione economica equivalente) e che si trovano nelle condizioni previste dalla delibera che ha stabilito la
+soglia di esenzione.
+Le esenzioni deliberate dai Comuni sono consultabili sul sito “www.finanze.gov.it” (“fiscalità locale, addizionale comunale all’IRPEF”).
+Con la compilazione del rigo F7 il contribuente attesta il possesso dei requisiti previsti dalla delibera comunale per usufruire dell’agevo-
+lazione prevista.
+Rigo F7: indicare nella colonna 1 del rigo l’importo della soglia di esenzione deliberata dal comune con riferimento all’anno 2025. Nella
+colonna 2 va indicato il codice “1” in presenza di un’esenzione non collegata con il reddito imponibile o il codice “2” in presenza di altre
+agevolazioni. Le due colonne sono tra loro alternative.
+Indicare nella colonna 3 del rigo l’importo della soglia di esenzione deliberata dal comune con riferimento all’anno 2026. Nella colonna
+4 va indicato il codice “1” in presenza di un’esenzione non collegata con il reddito imponibile o il codice “2” in presenza di altre agevola-
+zioni. Le due colonne sono tra loro alternative.
+
+
+
+                                                                       104
+

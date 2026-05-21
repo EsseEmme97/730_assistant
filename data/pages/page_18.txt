@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Domicilio fiscale al 1° gennaio 2025
+Il rigo “Domicilio fiscale al 1/1/2025” va sempre compilato indicando il domicilio alla data del 1/1/2025.
+Se la residenza è variata, gli effetti della variazione decorrono dal sessantesimo giorno successivo a quello in cui essa si è verificata, per-
+tanto il contribuente che ha cambiato la propria residenza dovrà attenersi alle seguenti istruzioni per compilare il rigo relativo al domicilio
+fiscale al 1° gennaio 2025.
+Se la variazione è avvenuta a partire dal 3 novembre 2024 indicare il precedente domicilio; se invece la variazione è avvenuta entro il 2
+novembre 2024 indicare il nuovo domicilio. I contribuenti che si sono trasferiti in Italia nel corso dell’anno 2025 devono indicare il domicilio
+fiscale nel quale hanno trasferito la residenza.
+Si ricorda che non possono utilizzare il Mod. 730 i contribuenti che nel 2025 e/o nel 2026 non sono residenti in Italia (vedi in Appendice
+la voce “Condizioni per essere considerati residenti”).
+Domicilio fiscale al 1° gennaio 2026
+Il rigo “Domicilio fiscale al 1/1/2026” va compilato solo se il comune è diverso da quello al 1° gennaio 2025.
+Se la residenza è variata, il contribuente che ha cambiato la propria residenza dovrà attenersi alle seguenti istruzioni per compilare il rigo
+relativo al domicilio fiscale al 1° gennaio 2026.
+Se la variazione è avvenuta a partire dal 3 novembre 2025 indicare il precedente domicilio; se invece la variazione è avvenuta entro il 2
+novembre 2025 indicare il nuovo domicilio.
+Se la variazione è dovuta alla fusione, anche per incorporazione, di comuni preesistenti il rigo non va compilato.
+Casi particolari addizionale regionale
+La casella ‘Casi particolari addizionale regionale’ va compilata con il codice “1” esclusivamente da coloro che hanno il domicilio fiscale
+nel Veneto o nelle Marche e si trovano nelle condizioni riportate in Appendice alla voce “Addizionale regionale casi particolari”, al fine di
+fruire di un’aliquota agevolata. Coloro che hanno il domicilio fiscale nel Veneto richiedono l’agevolazione per se stessi indicano il codice 2.
+Dichiarazione presentata da soggetto diverso dal contribuente
+I soggetti tenuti a presentare la dichiarazione per conto del contribuente deceduto o per conto di persona incapace, compreso il minore,
+possono utilizzare il Mod. 730, purché il contribuente per il quale si presenta la dichiarazione abbia le condizioni per usare questo modello
+(vedi il paragrafo “Chi può presentare il Mod. 730”).
+Chi presenta la dichiarazione per conto di terzi deve compilare due moduli del frontespizio riportando in entrambi il codice fiscale del con-
+tribuente (deceduto o minore o tutelato o rappresentato o beneficiario) e quello del soggetto che presenta la dichiarazione per conto di
+altri ovvero il codice fiscale dell’erede o del rappresentante o tutore o amministratore di sostegno.
+Nel primo modulo del frontespizio del 730:
+ barrare la casella “Dichiarante”;
+ barrare la casella:
+   – ‘Tutelato/Rappresentato’ - nel caso di dichiarazione dei redditi presentata dal rappresentante legale per la persona incapace o dal-
+      l’amministratore di sostegno per la persona con limitata capacità di agire;
+   – ‘Minore’ - nel caso di dichiarazione presentata dai genitori per i redditi dei figli minori esclusi dall’usufrutto legale;
+   – ‘Deceduto’ - nel caso di dichiarazione dei redditi presentata dall’erede del contribuente deceduto. In tal caso occorre compilare con
+      la lettera “A” anche la casella “730 senza sostituto” presente nel frontespizio del modello 730 e barrare la casella “Mod. 730 dipen-
+      denti senza sostituto” presente nella sezione “Dati del sostituto d’imposta che effettuerà il conguaglio”;
+ riportare i dati anagrafici ed i redditi del contribuente cui la dichiarazione si riferisce.
+Nel secondo modulo del frontespizio del 730 è necessario:
+ barrare nel rigo “Contribuente”, la casella “Rappresentante o tutore o erede”. Per l’erede è necessario compilare anche la casella
+  “Data carica erede”;
+ compilare soltanto i riquadri “Dati anagrafici” e “Residenza anagrafica”, incluso il rigo “Telefono e posta elettronica”, riportando i dati
+  del rappresentante o tutore o amministratore di sostegno o erede. Non deve essere compilato il campo “data della variazione” e non
+  deve essere barrata la casella “Dichiarazione presentata per la prima volta”.
+Si ricorda che in questi casi non è possibile presentare una dichiarazione congiunta e che i redditi di chi presenta la dichiarazione non
+devono mai essere cumulati con quelli del soggetto per conto del quale viene presentata.
+In entrambi i modelli deve essere apposta la sottoscrizione della persona che presenta la dichiarazione.
+
+2. Familiari a carico
+In questo prospetto devono essere inseriti i dati relativi ai familiari che nel 2025 sono stati fiscalmente a carico del contribuente, al fine di
+fruire delle detrazioni dall’imposta per il coniuge, i figli o gli ascendenti a carico o delle altre agevolazioni previste per le persone indicate
+in questo prospetto. Queste detrazioni vengono calcolate dal soggetto che presta l’assistenza fiscale.
+Sono considerati familiari fiscalmente a carico i membri della famiglia che nel 2025 hanno posseduto un reddito complessivo uguale
+o inferiore a 2.840,51 euro, al lordo degli oneri deducibili. Sono considerati fiscalmente a carico i figli di età non superiore a 24 anni
+che nel 2025 hanno posseduto un reddito complessivo uguale o inferiore a 4.000 euro, al lordo degli oneri deducibili.
+Nel limite di reddito di 2.840,51 euro (o 4.000 euro) che il familiare deve possedere per essere considerato fiscalmente a carico, vanno
+computate anche le seguenti somme, che non sono comprese nel reddito complessivo:
+ il reddito dei fabbricati assoggettato alla cedolare secca sulle locazioni;
+ le retribuzioni corrisposte da Enti e Organismi Internazionali, Rappresentanze diplomatiche e consolari, Missioni, Santa Sede, Enti ge-
+  stiti direttamente da essa ed Enti Centrali della Chiesa Cattolica;
+ la quota esente dei redditi di lavoro dipendente prestato nelle zone di frontiera ed in altri Paesi limitrofi in via continuativa e come oggetto
+  esclusivo del rapporto lavorativo da soggetti residenti nel territorio dello Stato;
+
+
+                                                                       18
+

@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+
+         Per ulteriori chiarimenti e approfondimenti sulle locazioni brevi si possono consultare, sul sito internet dell’Agenzia delle Entrate
+         www.agenziaentrate.gov.it, il provvedimento del Direttore dell’Agenzia delle Entrate 12 luglio 2017, la circolare n. 24/E del 12 ot-
+         tobre 2017 e la Circolare n. 10/E del 10 maggio 2024.
+
+CASI PARTICOLARI
+Redditi da proprietà condominiali
+I locali per la portineria, l’alloggio del portiere e gli altri servizi di proprietà condominiale che hanno una rendita catastale autonoma devono
+essere dichiarati dal condomino solo se la quota di reddito che spetta per ciascuna unità immobiliare è superiore a 25,82 euro. L’esclu-
+sione non si applica per gli immobili concessi in locazione e per i negozi.
+Soci di cooperative edilizie
+I soci di cooperative edilizie non a proprietà indivisa assegnatari di alloggi, anche se non ancora titolari di mutuo individuale, devono di-
+chiarare il reddito dell’alloggio assegnato con verbale di assegnazione della cooperativa. Stesso obbligo vale per chi ha avuto in asse-
+gnazione uno degli alloggi riscattati o per i quali è previsto un patto di futura vendita da parte di Enti come lo IACP (Istituto Autonomo
+Case Popolari), ex INCIS (Istituto Nazionale Case per gli Impiegati dello Stato), ecc.
+Redditi di natura fondiaria e fabbricati situati all’estero
+I redditi derivanti dai lastrici solari e dalle aree urbane e i fabbricati situati all’estero devono essere dichiarati nel quadro D.
+Immobili in comodato
+Gli immobili concessi in comodato non devono essere dichiarati dal comodatario (es. un familiare che utilizza gratuitamente l’immobile)
+ma dal proprietario. In caso di locazioni brevi, il proprietario continua ad indicare nella propria dichiarazione dei redditi gli immobili con-
+cessi in comodato, mentre il reddito relativo alle locazioni poste in essere dal comodatario deve essere dichiarato dal comodatario stesso
+nel quadro D in quanto reddito diverso.
+Contratti di locazione di tipo “transitorio” e cedolare secca
+L’aliquota ridotta della cedolare secca si applica anche ai contratti transitori da 1 a 18 mesi, a condizione che si tratti di un contratto di lo-
+cazione a canone concordato relativo ad abitazioni ubicate nei comuni con carenze di disponibilità abitative o in quelli ad alta tensione
+abitativa. Per fruire dell’aliquota agevolata al 10% occorre indicare nella colonna 2 dei righi da B1 a B5 il codice ‘8’. In caso di tassazione
+ordinaria non spetta l’abbattimento del 30% e va utilizzato il codice ‘3’.
+
+COME SI COMPILA IL QUADRO B
+Il quadro è composto da due sezioni: la prima (B1-B5) va utilizzata per dichiarare i redditi dei fabbricati; la seconda (B11) va utilizzata per
+indicare i dati relativi ai contratti di locazione.
+
+SEZIONE I - Redditi dei fabbricati
+Per ciascun immobile va compilato un rigo del quadro B (da B1 a B5). Se nel corso del 2025 è variato l’utilizzo dell’immobile (abitazione
+principale, a disposizione, locata con tassazione ordinaria, locata con cedolare secca, ecc.) o la quota di possesso o se a seguito di calamità
+è stato distrutto o dichiarato inagibile, vanno compilati più righi, uno per ogni situazione, barrando la casella “Continuazione” di colonna 8.
+In questa sezione devono essere indicati:
+ i dati degli immobili non concessi in locazione (es. abitazione principale, immobili a disposizione o concessi in comodato d’uso gratuito).
+ i dati degli immobili concessi in locazione, sia se si intende assoggettare il reddito a tassazione ordinaria sia nel caso di opzione per il
+  regime della cedolare secca.
+Se i righi del prospetto non sono sufficienti per indicare tutti i fabbricati deve essere compilato un quadro aggiuntivo.
+Righi da B1 a B5
+Per ciascun immobile indicare i dati di seguito descritti.
+Colonna 1 (Rendita catastale): indicare la rendita catastale. La rivalutazione del 5 per cento della rendita verrà calcolata da chi presta
+l’assistenza fiscale. Per i fabbricati non censiti o con rendita non più adeguata indicare la rendita catastale presunta; se le rendite dei fab-
+bricati sono state aggiornate, va indicata la nuova rendita.
+Nel caso di immobile di interesse storico o artistico la rendita catastale va riportata nella misura ridotta del 50 per cento.
+I soci di società semplici e di società equiparate (ai sensi dell’art. 5 del Tuir) che producono reddito di fabbricati, devono indicare in questa
+colonna il reddito attribuito dalla società e non la rendita catastale e devono indicare nella colonna 2 “Utilizzo” il codice 16 o 17.
+Colonna 2 (Utilizzo): indicare uno dei codici di seguito elencati, che individuano l’utilizzo dell’immobile:
+‘1’ immobile utilizzato come abitazione principale. Si considera abitazione principale quella in cui il contribuente o i suoi familiari (co-
+     niuge, parenti entro il terzo grado e affini entro il secondo grado) dimorano abitualmente.
+     Per l’abitazione principale spetta la deduzione dal reddito complessivo fino all’ammontare della rendita catastale della casa e delle
+     sue pertinenze, calcolata tenendo conto della quota di possesso e del periodo dell’anno in cui la casa è stata adibita ad abitazione
+     principale. La deduzione spetta anche quando la casa è la dimora principale soltanto dei familiari del contribuente, che lì risiedono.
+     La deduzione viene calcolata da chi presta l’assistenza fiscale. È bene ricordare che la deduzione per l’abitazione principale compete
+     per una sola unità immobiliare, per cui se il contribuente possiede due immobili, uno adibito a propria abitazione principale e l’altro
+     utilizzato da un proprio familiare, la deduzione spetta esclusivamente per il reddito dell’immobile che il contribuente utilizza come
+     abitazione principale. La deduzione per l’abitazione principale spetta anche nel caso in cui si trasferisce la propria dimora abituale
+     per il ricovero permanente in istituti di ricovero o sanitari, purché la casa non sia locata.
+     Se l’unità immobiliare in parte è utilizzata come abitazione principale e in parte è concessa in locazione va indicato in questa colonna
+     il codice 11 o 12.
+
+
+                                                                       28
+

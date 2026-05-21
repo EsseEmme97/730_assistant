@@ -1,0 +1,79 @@
+                                           MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+                                                    TABELLA 5 - DETRAZIONI PER ASCENDENTI A CARICO
+                                                          (DA RAPPORTARE ALLA PERCENTUALE DI DETRAZIONE)
+La detrazione prevista per ciascun ascendente a carico è di 750,00 euro.
+                                                                   750 x (80.000 – reddito complessivo)         (1)
+                                                                                   80.000
+ (1) Il reddito complessivo è al netto dell’abitazione principale e relative pertinenze. Nel reddito complessivo è compreso anche il reddito dei fabbricati assoggettato al-
+     la cedolare secca sulle locazioni.
+
+
+                                     TABELLA 6 - DETRAZIONI PER REDDITI DI LAVORO DIPENDENTE E ASSIMILATI
+La detrazione per redditi di lavoro dipendente e assimilati indicati nella sez. 1 del quadro C, è rapportata al periodo di lavoro.
+                           REDDITO COMPLESSIVO (1)                                                                    IMPORTO DETRAZIONE (2) (4)
+     non superiore a euro 15.000                                                                                                 1.955 (3)
+                                                                                                           1.910 + 1.190 x (28.000 – reddito complessivo)
+     compreso tra euro 15.001 e 28.000
+                                                                                                                                 13.000
+
+     compreso tra euro 28.001 e 50.000                                                                                     50.000 – reddito complessivo
+                                                                                                                 1.910 x
+                                                                                                                                    22.000
+     oltre euro 50.000                                                                                                              0
+     (1) Il reddito complessivo è al netto dell’abitazione principale e relative pertinenze. Nel reddito complessivo è compreso anche il reddito dei fabbricati
+         assoggettato alla cedolare secca sulle locazioni.
+     (2) Se il risultato dei rapporti è maggiore di 0, lo stesso si assume nelle prime 4 cifre decimali.
+     (3) L’ammontare della detrazione effettivamente spettante non può essere inferiore a 690 euro per i rapporti di lavoro a tempo indeterminato e a 1.380
+         euro per i rapporti di lavoro a tempo determinato.
+     (4) La detrazione spettante è aumentata di un importo pari a 65 euro, se il reddito complessivo è compreso tra 25.001 euro e 35.000 euro.
+
+
+
+                                                     TABELLA 7 - DETRAZIONE PER I REDDITI DI PENSIONE
+La detrazione è rapportata al periodo di pensione nell’anno e non è cumulabile con quella prevista per i redditi di lavoro dipendente se riferito allo stesso periodo.
+
+                           REDDITO COMPLESSIVO (1)                                                                    IMPORTO DETRAZIONE (2) (4)
+
+     non superiore a euro 8.500                                                                                                  1.955 (3)
+                                                                                                                       1.255 (28.000 – reddito complessivo)
+                                                                                                              700 +
+     compreso tra euro 8.501 e 28.000                                                                                                  19.500
+
+                                                                                                                           50.000 – reddito complessivo
+                                                                                                                  700 x
+     compreso tra euro 28.001 e 50.000                                                                                                 22.000
+
+     oltre euro 50.000                                                                                                               0
+     (1) Il reddito complessivo è al netto dell’abitazione principale e relative pertinenze. Nel reddito complessivo è compreso anche il reddito dei fabbricati assoggettato
+         alla cedolare secca sulle locazioni.
+     (2) Se il risultato dei rapporti è maggiore di 0, lo stesso si assume nelle prime 4 cifre decimali.
+     (3) L’ammontare della detrazione effettivamente spettante non può essere inferiore a 713 euro.
+     (4) La detrazione spettante è aumentata di 50 euro, se il reddito complessivo è compreso tra 25.001 euro e 29.000 euro.
+
+
+
+    TABELLA 8 - DETRAZIONE PER REDDITI ASSIMILATI A QUELLI PER LAVORO DIPENDENTE INDICATI NELLA SEZIONE II, QUADRO C
+                              E PER ALTRI REDDITI INDICATI NEL QUADRO D, RIGO D3 E RIGO D5
+
+                           REDDITO COMPLESSIVO (1)                                                                    IMPORTO DETRAZIONE (2) (3)
+     non superiore a euro 5.500                                                                                                 1.265
+                                                                                                                    765 x (28.000 – reddito complessivo)
+     compreso tra euro 5.501 e 28.000                                                                         500 +
+                                                                                                                                   22.500
+                                                                                                                           50.000 – reddito complessivo
+     compreso tra euro 28.001 e 50.000                                                                            500 x
+                                                                                                                                      22.000
+
+     oltre euro 50.000                                                                                                               0
+
+     (1) Il reddito complessivo è al netto dell’abitazione principale e relative pertinenze. Nel reddito complessivo è compreso anche il reddito dei fabbricati
+         assoggettato alla cedolare secca sulle locazioni.
+     (2) Se il risultato dei rapporti è maggiore di 0, lo stesso si assume nelle prime 4 cifre decimali.
+     (3) La detrazione spettante è aumentata di 50 euro, se il reddito complessivo è compreso tra 11.001 euro e 17.000 euro.
+
+
+
+
+                                                                                     149
+

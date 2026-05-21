@@ -1,0 +1,71 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ ‘9’ per gli interessi relativi a mutui contratti nel 1997 per recupero edilizio.
+     La detrazione riguarda gli interessi passivi, gli oneri e le quote di rivalutazione dipendenti da clausole di indicizzazione per mutui (an-
+     che non ipotecari) contratti nel 1997 per effettuare interventi di manutenzione, restauro e ristrutturazione degli edifici.
+     La detrazione spetta su un importo massimo di 2.582,28 euro.
+     In caso di contitolarità del contratto o di più contratti di mutuo, questo limite si riferisce all’ammontare complessivo degli interessi,
+     oneri accessori e quote di rivalutazione sostenuti.
+     Se il contratto di mutuo è stipulato da un condominio, la detrazione spetta a ciascun condomino in base ai millesimi di proprietà.
+     L’importo deve comprendere gli interessi passivi sui mutui indicati nella sezione “Oneri detraibili” (punti da 341 a 352) della Certifi-
+     cazione Unica con il codice onere 9;
+‘10’ per gli interessi relativi a mutui ipotecari per la costruzione dell’abitazione principale per contratti stipulati fino al 31 dicembre
+     2021. La detrazione riguarda gli interessi passivi, gli oneri accessori e le quote di rivalutazione dipendenti da clausole di indicizza-
+     zione per mutui ipotecari contratti a partire dal 1998 e fino al 31 dicembre 2021 per la costruzione e la ristrutturazione edilizia di unità
+     immobiliari da adibire ad abitazione principale. Gli importi corrisposti per mutui ipotecari stipulati a partire dal 1° gennaio 2022 e fino
+     al 31 dicembre 2024 vanno indicati con il codice ‘46’. Con questo codice vanno indicati anche gli interessi relativi ai mutui per cui, in
+     tale periodo, è intervenuto un accollo/subentro/rinegoziazione. In questi casi per data di stipula del mutuo è da intendersi la data di
+     stipula del contratto di accollo/subentro/rinegoziazione/ del mutuo. Gli importi corrisposti per mutui ipotecari stipulati a partire dal 1°
+     gennaio 2025 vanno indicati con il codice ‘55’. Con questo codice vanno indicati anche gli interessi relativi ai mutui per cui dal 1°
+     gennaio 2025 è intervenuto un accollo/subentro/rinegoziazione. In questi casi per data di stipula del mutuo è da intendersi la data di
+     stipula del contratto di accollo/subentro/rinegoziazione/ del mutuo.
+     La detrazione è ammessa a condizione che la stipula del contratto di mutuo da parte del possessore a titolo di proprietà o di altro di-
+     ritto reale dell’unità immobiliare avvenga nei sei mesi antecedenti, o nei diciotto mesi successivi all’inizio dei lavori di costruzione.
+     La detrazione spetta su un importo massimo di 2.582,28 euro.
+     La detrazione è anche riconosciuta per gli interessi passivi corrisposti da soggetti appartenenti al personale in servizio permanente
+     delle Forze armate e Forze di polizia a ordinamento militare, nonché a quello dipendente dalle Forze di polizia a ordinamento civile,
+     per i mutui ipotecari relativi alla costruzione dell’unica abitazione di proprietà, a prescindere dal requisito della dimora abituale.
+     L’importo indicato con il codice ‘10’ deve comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri detraibili”
+     (punti da 341 a 352) della Certificazione Unica con il codice onere 10. Non possono essere indicate le spese sostenute nel 2025 che
+     nello stesso anno sono state rimborsate dal datore di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi
+     di beni e servizi non soggetti a tassazione - art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 10. L’importo
+     indicato con il codice ‘46’ deve comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri detraibili” (punti da
+     341 a 352) della Certificazione Unica con il codice onere ‘46’. Non possono essere indicate le spese sostenute nel 2025 che nello stes-
+     so anno sono state rimborsate dal datore di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi di beni
+     e servizi non soggetti a tassazione - art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 46. L’importo indi-
+     cato con il codice ‘55’ deve comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri detraibili” (punti da 341 a
+     352) della Certificazione Unica con il codice onere ‘55’. Non possono essere indicate le spese sostenute nel 2025 che nello stesso an-
+     no sono state rimborsate dal datore di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi di beni e ser-
+     vizi non soggetti a tassazione - art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 55.
+
+
+              Per ulteriori informazioni vedere in Appendice la voce “Mutuo ipotecario relativo alla costruzione e ristrutturazione edilizia
+              dell’abitazione principale”.
+
+‘11’ per gli interessi relativi a prestiti o mutui agrari stipulati fino al 31 dicembre 2021. Gli importi corrisposti per mutui agrari stipulati
+     a partire dal 1° gennaio 2022 e fino al 31 dicembre 2024 vanno indicati con il codice ‘47’. Con questo codice vanno indicati anche
+     gli interessi relativi ai mutui per cui, in tale periodo, è intervenuto un accollo/subentro/rinegoziazione. In questi casi per data di stipula
+     del mutuo è da intendersi la data di stipula del contratto di accollo/subentro/rinegoziazione/ del mutuo. Gli importi corrisposti per mu-
+     tui agrari stipulati a partire dal 1° gennaio 2025 vanno indicati con il codice ‘56’. Con questo codice vanno indicati anche gli interessi
+     relativi ai mutui per cui dal 1° gennaio 2025 è intervenuto un accollo/subentro/rinegoziazione. In questi casi per data di stipula del
+     mutuo è da intendersi la data di stipula del contratto di accollo/subentro/rinegoziazione/ del mutuo.
+     La detrazione riguarda gli interessi passivi e relativi oneri accessori, nonché le quote di rivalutazione dipendenti da clausole di indi-
+     cizzazione per prestiti e mutui agrari di ogni specie. La detrazione, indipendentemente dalla data di stipula del mutuo, viene calcolata
+     su un importo non superiore a quello dei redditi dei terreni dichiarati.
+     L’importo indicato con il codice ‘11’ deve comprendere gli interessi passivi sui mutui indicati nella sezione “Oneri detraibili” (punti da
+     341 a 352) della Certificazione Unica con il codice onere ‘11’. L’importo indicato con il codice ‘47’ deve comprendere gli interessi passivi
+     sui mutui indicati nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il codice onere ‘47’. L’importo indi-
+     cato con il codice ‘56’ deve comprendere gli interessi passivi sui mutui indicati nella sezione “Oneri detraibili” (punti da 341 a 352) della
+     Certificazione Unica con il codice onere ‘56’;
+‘12’ per le spese di istruzione sostenute per la frequenza di scuole dell’infanzia, del primo ciclo di istruzione e della scuola secondaria
+     di secondo grado del sistema nazionale di istruzione (articolo 1 della legge 10 marzo 2000, n. 62), per un importo annuo non supe-
+     riore a 1000 euro per ciascun alunno o studente. La detrazione spetta per le spese sostenute sia per i familiari fiscalmente a carico
+     sia per il contribuente stesso.
+     Se la spesa riguarda più di un alunno, occorre compilare più righi da E8 a E10 riportando in ognuno di essi il codice 12 e la spesa
+     sostenuta con riferimento a ciascun ragazzo.
+     L’importo deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il
+     codice onere 12. Non possono essere indicate le spese sostenute nel 2025 che nello stesso anno sono state rimborsate dal datore
+
+
+                                                                       64
+

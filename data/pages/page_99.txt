@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE V - Detrazioni per gli inquilini con contratto di locazione
+Sono previste delle detrazioni per gli inquilini che stipulano contratti di locazione di immobili adibiti ad abitazione principale. Queste de-
+trazioni vengono riconosciute e graduate in relazione all’ammontare del reddito complessivo (aumentato del reddito dei fabbricati locati
+assoggettati alla cedolare secca). Dal 2022 ai giovani fino ai 31 anni non compiuti è riconosciuta una detrazione per i primi 4 anni di lo-
+cazione di immobili o parti di essi da adibire a residenza. Le detrazioni saranno calcolate da chi presta l’assistenza fiscale sulla base degli
+importi indicati nella tabella 2 “Detrazioni per canoni di locazione”, riportata dopo l’Appendice.
+Se la detrazione risulta superiore all’imposta lorda, diminuita delle detrazioni per carichi di famiglia e delle altre detrazioni relative a par-
+ticolari tipologie di reddito, chi presta l’assistenza fiscale riconoscerà un credito pari alla quota della detrazione che non ha trovato ca-
+pienza nell’imposta.
+Le detrazioni non sono cumulabili, ma il contribuente ha la facoltà di scegliere quella a lui più favorevole. Se, invece, nel corso dell’anno
+il contribuente si trova in situazioni diverse, può beneficiare di più detrazioni. Per indicare nel rigo E71 più tipologie di detrazioni contrad-
+distinte da codici diversi, va compilato un quadro aggiuntivo per ogni codice ricordando di numerare progressivamente la casella “Mod.
+N.” posta in alto a destra del Modello. In tale caso la somma dei giorni indicati nelle colonne 2 del rigo E71 e nella colonna 1 del rigo E72
+non può essere superiore a 365.
+In relazione alle spese rimborsate e/o erogate dal datore di lavoro, indicate nella sezione “Rimborsi di beni e servizi non soggetti a tas-
+sazione - art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con i codici onere 96 e 97, il contribuente non potrà beneficiare delle
+agevolazioni previste.
+Con specifico riferimento alle detrazioni determinate forfetariamente, si precisa che le stesse spettano, sussistendo gli ulteriori requisiti
+previsti dalla norma, se l’importo del canone di locazione pagato dal lavoratore eccede l’importo rimborsato e/o erogato dal datore di la-
+voro, rimanendo, di conseguenza, una parte dello stesso a carico del lavoratore.
+Rigo E71 - Inquilini di alloggi adibiti ad abitazione principale
+Colonna 1 (Tipologia): indicare il codice relativo alla detrazione.
+‘1’ Detrazione per gli inquilini di alloggi adibiti ad abitazione principale. Questo codice deve essere indicato dai contribuenti che
+     hanno stipulato o rinnovato il contratto di locazione di immobili destinati ad abitazione principale, in base alla legge che disciplina le
+     locazioni di immobili ad uso abitativo (legge 9 dicembre 1998, n. 431).
+‘2’ Detrazione per gli inquilini di alloggi adibiti ad abitazione principale locati con contratti in regime convenzionale. Questo co-
+     dice deve essere indicato dai contribuenti intestatari di contratti di locazione di unità immobiliari adibite ad abitazione principale, sti-
+     pulati o rinnovati sulla base di appositi accordi definiti in sede locale fra le organizzazioni della proprietà edilizia e le organizzazioni
+     dei conduttori maggiormente rappresentative a livello nazionale (c.d. contratti convenzionali - art. 2, comma 3, e art. 4, commi 2 e 3
+     della legge n. 431 del 1998).
+      Si ricorda che per fruire di tale agevolazione, nel caso di contratti di locazione a canone concordato “non assistiti” occorre verificare
+      la necessità dell’attestazione rilasciata dalle organizzazioni firmatarie dell’accordo, con la quale viene confermata la rispondenza del
+      contenuto economico e normativo del contratto di locazione all’Accordo Territoriale. Per ulteriori informazioni si rimanda a quanto pre-
+      cisato nella circolare n. 7/E del 27 aprile 2018 dell’Agenzia delle Entrate.
+      In virtù della modifica introdotta dall’art. 7 del D.L. n. 73 del 2022, l’attestazione può essere fatta valere per tutti i contratti di locazione,
+      stipulati successivamente al suo rilascio, aventi il medesimo contenuto del contratto per cui è stata rilasciata, fino a che non interven-
+      gano eventuali variazioni delle caratteristiche dell’immobile o dell’accordo territoriale del comune a cui essa si riferisce.
+      In altri termini, qualora non sia intervenuto un nuovo accordo territoriale, oppure non siano variate le caratteristiche dell’immobile lo-
+      cato (superficie, posto auto, balconi, terrazze, ascensore, ecc.), la stipula di un nuovo contratto non richiede il rilascio di una nuova
+      attestazione atteso che non sono considerate rilevanti le variazioni del conduttore o del canone di locazione, purché rimanga entro il
+      limite stabilito dall’accordo territoriale indicato nell’attestazione stessa (confronta Circolare n. 15/E del 19 giugno 2023);
+‘4’ Detrazione per canoni di locazione spettante ai giovani per l’abitazione destinata a propria residenza. Questo codice va indicato
+     dai giovani di età compresa fra i 20 e i 31 anni non compiuti, che hanno stipulato un contratto di locazione, ai sensi della legge n. 431
+     del 1998, per l’unità immobiliare o per una porzione di essa da destinare a propria residenza purché il contratto sia stipulato prima del
+     compimento del trentunesimo anno d’età. In tal caso la detrazione spetta solo fino all’anno d’imposta in cui si sono compiuti i 31 anni.
+     Se i 31 anni sono compiuti il 1° gennaio 2025, per il 2025 la detrazione non spetta. Il requisito dell’età è soddisfatto se ricorre anche
+     per una parte dell’anno in cui si intende fruire della detrazione. È necessario che l’immobile affittato sia diverso dall’abitazione principale
+     dei genitori o di coloro cui sono affidati dagli organi competenti ai sensi di legge. La detrazione spetta per i primi quattro anni dalla stipula
+     del contratto. Ad esempio, se il contratto è stato stipulato nel 2025 la detrazione può essere fruita fino al 2028. La detrazione spetta
+     nella misura del 20% del canone di locazione fino ad un massimo di 2.000 euro. Essa non può essere inferiore a 991,60 euro.
+Colonna 2 (n. giorni): indicare il numero dei giorni nei quali l’unità immobiliare locata è stata adibita ad abitazione principale.
+Colonna 3 (percentuale): indicare la percentuale di detrazione spettante. Ad esempio, due contribuenti cointestatari del contratto di locazione
+dell’abitazione principale devono indicare ‘50’. Se il contratto di locazione è stato stipulato da una sola persona va, invece, indicato ‘100’.
+Colonna 4 (canone): indicare l’ammontare del canone di locazione. La colonna va compilata se in colonna 1 è indicato il codice ‘4’.
+Rigo E72 - Lavoratori dipendenti che trasferiscono la residenza per motivi di lavoro
+Questo rigo va compilato dai lavoratori dipendenti che hanno trasferito o trasferiscono la propria residenza nel comune di lavoro o in uno
+di quelli limitrofi nei tre anni antecedenti quello di richiesta della detrazione e siano titolari di qualunque tipo di contratto di locazione di
+unità immobiliari adibite ad abitazione principale situate nel nuovo comune di residenza a non meno di 100 Km di distanza dal precedente
+e comunque al di fuori della propria regione.
+La detrazione può essere fruita nei primi tre anni dal trasferimento della residenza. Ad esempio, se il trasferimento della residenza è av-
+venuto nel 2023, si può beneficiare della detrazione per gli anni d’imposta 2023, 2024 e 2025.
+La detrazione spetta esclusivamente ai lavoratori dipendenti anche se la variazione di residenza è la conseguenza di un contratto di la-
+voro appena stipulato. Sono esclusi i percettori di redditi assimilati a quelli di lavoro dipendente.
+
+
+                                                                          99
+

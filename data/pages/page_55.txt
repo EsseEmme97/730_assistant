@@ -1,0 +1,66 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+9. QUADRO E - Oneri e spese
+Nel quadro E vanno indicate le spese sostenute nell’anno 2025 che danno diritto a una detrazione d’imposta o a una deduzione dal reddito.
+Cos’è la detrazione
+Alcune spese, come ad esempio quelle sostenute per motivi di salute, per l’istruzione o per gli interessi sul mutuo dell’abitazione, possono
+essere utilizzate per diminuire l’imposta da pagare. In questo caso si parla di detrazioni. La misura di queste agevolazioni varia a seconda
+del tipo di spesa (19 per cento per le spese sanitarie, 36 per cento o 50 per cento per le spese di ristrutturazione edilizia, ecc.). In caso
+di incapienza, cioè quando l’imposta dovuta è inferiore alle detrazioni alle quali si ha diritto, la parte di detrazione che supera l’imposta
+non può essere rimborsata. Esiste un’eccezione per le detrazioni sui canoni di locazione (sezione V di questo quadro) per le quali, in al-
+cuni casi, si può avere il rimborso.
+Cos’è la deduzione
+Una serie di spese, come per esempio i contributi previdenziali e assistenziali obbligatori e volontari o le erogazioni liberali in favore degli
+enti non profit, può ridurre il reddito complessivo su cui calcolare l’imposta dovuta. In questo caso si parla di deduzioni.
+In entrambi i casi, chi presta l’assistenza fiscale (Caf, professionista o sostituto d’imposta) calcola l’importo della detrazione o della de-
+duzione e lo indica nel prospetto di liquidazione, Mod. 730-3, che rilascia al dichiarante dopo avere effettuato il calcolo delle imposte.
+Spese sostenute per familiari a carico
+Alcuni oneri e spese (ad esempio le spese sanitarie, i premi di assicurazione, le spese per la frequenza di corsi di istruzione secondaria e
+universitaria, i contributi previdenziali e assistenziali, le spese per l’abbonamento al trasporto pubblico, le spese in favore dei figli con di-
+sturbi specifici dell’apprendimento - DSA) danno diritto alla detrazione o alla deduzione anche se sono stati sostenuti nell’interesse delle
+persone fiscalmente a carico (v. le istruzioni del paragrafo 2 “Familiari a carico”). In questo caso, la detrazione o deduzione spetta anche
+se non si fruisce delle detrazioni per carichi di famiglia o perché il figlio ha meno di 21 anni o ha 30 anni o più, o perché i familiari a carico
+sono diversi da coniuge non legalmente ed effettivamente separato e ascendenti. Il documento che certifica la spesa deve essere intestato
+al contribuente o al figlio fiscalmente a carico. In quest’ultima ipotesi le spese devono essere suddivise tra i due genitori nella misura in cui
+sono state effettivamente sostenute. Se i genitori intendono ripartire le spese in misura diversa dal 50 per cento devono annotare la per-
+centuale di ripartizione nel documento che comprova la spesa. Se uno dei due coniugi è fiscalmente a carico dell’altro, l’intera spesa so-
+stenuta può essere attribuita al coniuge non a carico.
+Più in generale, la detrazione spetta al contribuente che ha sostenuto la spesa nell’interesse dei familiari a carico anche nell’ipotesi in cui
+i documenti di spesa siano intestati ad un altro familiare anch’esso fiscalmente a carico del soggetto che ha sostenuto la spesa, fermo
+restando le specifiche ipotesi in materia di acquisto di autovetture per persone con disabilità e spese per la frequenza di asili nido.
+Per i contributi e i premi versati alle forme pensionistiche complementari e individuali e ai fondi integrativi del Servizio sanitario nazionale
+versati nell’interesse delle persone fiscalmente a carico, la deduzione spetta per la sola parte da questi ultimi non dedotta.
+Spese sostenute per familiari non a carico con patologie esenti
+Le spese sanitarie sostenute nell’interesse dei familiari non a carico, con patologie che danno diritto all’esenzione dalla partecipazione
+alla spesa sanitaria pubblica (ticket), danno diritto alla detrazione per la parte che non trova capienza nell’imposta dovuta dal familiare
+non a carico (v. istruzioni del rigo E2).
+Spese sostenute dagli eredi
+Gli eredi hanno diritto alla detrazione d’imposta (oppure alla deduzione dal proprio reddito complessivo) per le spese sanitarie sostenute
+per il defunto dopo il decesso.
+Oneri sostenuti dalle società semplici
+I soci di società semplici hanno diritto di fruire, in misura proporzionale, secondo quanto stabilito dall’art. 5 del Tuir, della corrispondente
+detrazione di imposta (oppure della deduzione dal proprio reddito complessivo) per alcuni oneri sostenuti dalla società. Questi sono spe-
+cificati in Appendice alla voce “Oneri sostenuti dalle società semplici” e vanno indicati nei corrispondenti righi del quadro E.
+
+Riordino delle detrazioni
+La legge di Bilancio 2025 ha introdotto, per i soggetti con reddito complessivo superiore a 75.000 euro, specifici limiti per la fruizione delle
+detrazioni d’imposta (articolo 16-ter del Tuir, cd. Riordino delle detrazioni).
+In particolare, per tali soggetti, gli oneri e le spese detraibili, considerati complessivamente, sono ammessi in detrazione fino a un determi-
+nato ammontare, calcolato in ragione del reddito complessivo e del numero di figli fiscalmente a carico.
+Resta fermo che, nella determinazione dell’importo degli oneri e delle spese oggetto di “riordino”, devono essere rispettate le regole ordi-
+narie previste dalle singole disposizioni agevolative, ivi inclusi gli specifici limiti e le percentuali di detrazione.
+Ai fini del calcolo dell’ammontare massimo degli oneri e delle spese che danno diritto alla detrazione, è necessario determinare preliminar-
+mente, in ragione del reddito complessivo posseduto, il cd. “importo base” sul quale, poi, applicare il coefficiente individuato in relazione al
+numero dei figli fiscalmente a carico (vedere in Appendice la tabella 11 “Tabella riepilogativa dei massimali degli oneri e delle spese detraibili
+previsti ai sensi dell’articolo 16-ter del Tuir”).
+Il risultato così ottenuto determina l’ammontare massimo degli oneri e delle spese sul quale il contribuente deve calcolare l’im-
+porto della detrazione spettante.
+Al riguardo, si precisa che, in riferimento agli oneri detraibili in più annualità, nella determinazione del predetto ammontare massimo detrai-
+bile, rileva solo la rata di spesa riferita all’anno oggetto della dichiarazione.
+Ai fini del computo del massimale degli oneri e delle spese ammessi in detrazione, sono escluse le spese sanitarie e le spese che danno
+diritto a detrazioni forfetarie, nonché:
+ gli oneri detraibili sostenuti in dipendenza di prestiti o mutui contratti fino al 31 dicembre 2024;
+
+
+                                                                       55
+

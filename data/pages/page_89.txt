@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+    per gli interventi su edifici plurifamiliari o i condomini. In tal caso la detrazione è ripartita in 5 quote annuali e il limite di spesa è pari
+    a 1.500 euro per un numero massimo di otto colonnine, è pari a 1.200 euro per il numero delle colonnine eccedenti le prime otto.
+    L’agevolazione si intende riferita a una sola colonnina di ricarica per unità immobiliare. Per ulteriori informazioni vedere le istruzioni
+    alla sezione IV, dedicata alle spese per interventi finalizzati al risparmio energetico, e le voci d’appendice “Superbonus”. Per le spese
+    sostenute dal 1° gennaio 2022 al 31 dicembre 2023 la detrazione va ripartita in 4 quote annuali. Per le spese sostenute a partire dal
+    1° gennaio 2024 la detrazione va ripartita in 10 quote annuali.
+Rigo E57 - Spese per l’arredo degli immobili ristrutturati
+Ai contribuenti che fruiscono della detrazione prevista per gli interventi di recupero del patrimonio edilizio (sezione III-A), è riconosciuta
+una detrazione del 50 per cento per l’acquisto di mobili e di grandi elettrodomestici di classe non inferiore alla A+, nonché A per i
+forni, per le apparecchiature per le quali sia prevista l’etichetta energetica, finalizzati all’arredo dell’immobile oggetto di ristruttura-
+zione. Per le spese sostenute dal 2022 si deve tener conto delle nuove etichette energetiche previste per gli elettrodomestici e, pertanto,
+la detrazione spetta per l’acquisto di mobili e di grandi elettrodomestici, finalizzati all’arredo dell’immobile oggetto di ristrutturazione, di
+classe non inferiore alla classe A per i forni, alla classe E per le lavatrici, le lavasciugatrici e le lavastoviglie, alla classe F per i frigoriferi
+e i congelatori, per le apparecchiature per le quali sia prevista l’etichetta energetica. Le spese per l’acquisto di mobili e di grandi elettro-
+domestici sono computate, ai fini della fruizione della detrazione di imposta, indipendentemente dall’importo delle spese sostenute per i
+lavori di ristrutturazione.
+La detrazione spetta solo se sono state sostenute spese per i seguenti interventi di recupero del patrimonio edilizio:
+ manutenzione ordinaria effettuati sulle parti comuni di edificio residenziale;
+ manutenzione straordinaria, restauro, risanamento conservativo e ristrutturazione edilizia sulle parti comuni di edificio residenziale e
+   su singole unità immobiliari residenziali;
+ ricostruzione o ripristino dell’immobile danneggiato a seguito di eventi calamitosi;
+ ristrutturazione di interi fabbricati, da parte di imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che prov-
+   vedono entro sei mesi dal termine dei lavori all’alienazione o assegnazione dell’immobile.
+Ulteriori interventi riconducibili alla manutenzione straordinaria sono quelli finalizzati al risparmio energetico volti all’utilizzo di fonti rinno-
+vabili di energia e/o alla sostituzione di componenti essenziali degli impianti tecnologici.
+Nel caso di interventi effettuati sulle parti comuni condominiali è ammessa la detrazione solo per gli acquisti dei beni agevolati finalizzati
+all’arredo delle parti comuni (ad esempio, guardiole, appartamento del portiere).
+La data di inizio dei lavori di ristrutturazione deve essere anteriore a quella in cui sono sostenute le spese per l’acquisto di mobili e di
+grandi elettrodomestici, ma non è necessario che le spese di ristrutturazione siano sostenute prima di quelle per l’arredo dell’abitazione.
+Qualora l’acquisto dei mobili e grandi elettrodomestici è destinato ad un unico immobile facente parte di un edificio interamente ristruttu-
+rato da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, per data “inizio lavori” si intende la data di acquisto
+o di assegnazione dell’immobile.
+La detrazione spetta per le spese sostenute per l’acquisto di mobili o grandi elettrodomestici nuovi.
+In particolare, rientrano tra i grandi elettrodomestici: frigoriferi, congelatori, lavatrici, asciugatrici, lavastoviglie, apparecchi per la cottura,
+stufe elettriche, piastre riscaldanti elettriche, forni a microonde, apparecchi elettrici di riscaldamento, radiatori elettrici, ventilatori elettrici.
+È consentito portare in detrazione anche le spese di trasporto e di montaggio dei beni acquistati.
+La detrazione spetta su un ammontare massimo di 10.000 euro per le spese di arredo sostenute nel periodo compreso tra il 6 giugno 2013
+e il 31 dicembre 2016 se le spese per gli interventi di recupero del patrimonio edilizio sono state sostenute a decorrere dal 26 giugno 2012.
+A partire dall’anno d’imposta 2017 e fino al 31 dicembre 2020, la detrazione spetta su un ammontare massimo di 10.000 euro per le spese
+di arredo sostenute in ciascun anno, purché i connessi interventi di recupero del patrimonio edilizio siano iniziati non prima del 1° gennaio
+dell’anno precedente. Per gli interventi di ristrutturazione effettuati nel corso dell’anno d’imposta oggetto della dichiarazione ovvero iniziati
+nell’anno precedente e proseguiti nell’anno d’imposta oggetto della dichiarazione, nella definizione del limite di 10.000 euro concorrono
+anche le spese di arredo sostenute nell’anno precedente per le quali si è già fruito della detrazione.
+Ad esempio, la detrazione spetta su un ammontare massimo di 10.000 euro per le spese di arredo sostenute nel 2020 se gli interventi di
+recupero del patrimonio edilizio sono iniziati nel periodo compreso tra il 1° gennaio 2019 e il 31 dicembre 2020. Per gli interventi di ri-
+strutturazione effettuati nel 2019 ovvero iniziati nel 2019 e proseguiti nel 2020, nella definizione del limite di 10.000 euro concorrono an-
+che le spese di arredo sostenute nel 2019 per le quali si è già fruito della detrazione
+Dal 1° gennaio 2021 al 31 dicembre 2021, la detrazione spetta su un ammontare massimo di spesa non superiore a 16.000 euro.
+Dal 1° gennaio 2022 al 31 dicembre 2022, la detrazione spetta su un ammontare massimo di spesa non superiore a 10.000 euro.
+Dal 1° gennaio 2023 al 31 dicembre 2023, la detrazione spetta su un ammontare massimo di spesa non superiore a 8.000 euro.
+Dal 1° gennaio 2024 al 31 dicembre 2025, la detrazione spetta su un ammontare massimo di spesa non superiore a 5.000 euro.
+La detrazione è ripartita in 10 rate di pari importo. I limiti di spesa sono riferiti alla singola unità immobiliare, comprensiva delle pertinenze,
+o alla parte comune dell’edificio oggetto di ristrutturazione, a prescindere dal numero dei contribuenti che partecipano alla spesa.
+Il pagamento delle spese deve essere effettuato mediante bonifici bancari o postali (in tal caso non è necessario utilizzare l’apposito bo-
+nifico soggetto a ritenuta previsto per le spese di ristrutturazione edilizia) oppure mediante carte di credito o carte di debito. In questo ca-
+so, la data di pagamento è individuata nel giorno di utilizzo della carta di credito o di debito da parte del titolare, evidenziata nella ricevuta
+telematica di avvenuta transazione. Non è consentito, invece, effettuare il pagamento mediante assegni bancari, contanti o altri mezzi di
+pagamento.
+È necessario conservare la documentazione attestante l’effettivo pagamento (ricevute dei bonifici, ricevute di avvenuta transazione per
+i pagamenti mediante carte di credito o di debito, documentazione di addebito sul conto corrente) e le fatture di acquisto dei beni con la
+specificazione della natura, qualità e quantità dei beni e servizi acquisiti.
+È ammessa la detrazione anche per l’acquisto di mobili e grandi elettrodomestici acquistati con il finanziamento a rate.
+
+
+                                                                         89
+

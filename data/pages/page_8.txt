@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+7. La dichiarazione congiunta
+Se entrambi i coniugi possiedono solo redditi indicati nel precedente paragrafo “Chi può presentare il modello 730” e almeno uno dei due
+può utilizzare il modello 730, i coniugi possono presentare il modello 730 in forma congiunta.
+Non è possibile utilizzare la forma congiunta se si presenta la dichiarazione per conto di persone incapaci, compresi i minori e nel caso
+di decesso di uno dei coniugi avvenuto prima della presentazione della dichiarazione dei redditi.
+Nella dichiarazione congiunta va indicato come “dichiarante” il coniuge che ha come sostituto d’imposta il soggetto al quale viene pre-
+sentata la dichiarazione, oppure quello scelto per effettuare i conguagli d’imposta negli altri casi.
+In caso di dichiarazione in forma congiunta le schede per destinare l’8, il 5 e il 2 per mille dell’Irpef sono inserite dai coniugi in due
+distinte buste. Su ciascuna busta vanno riportati i dati del coniuge che esprime la scelta. Può anche essere utilizzata una normale busta
+di corrispondenza indicando “Scelta per la destinazione dell’otto, del cinque e del due per mille dell’Irpef”, il cognome, il nome e il codice
+fiscale del contribuente. La scheda deve essere consegnata anche se non viene espressa alcuna scelta, indicando il codice fiscale e i
+dati anagrafici.
+
+8. Rimborsi, trattenute e pagamenti
+A partire dalla prima retribuzione utile successiva al momento in cui il sostituto ha ricevuto il prospetto di liquidazione (in genere, dal mese
+di luglio) il datore di lavoro o l’ente pensionistico deve effettuare i rimborsi relativi all’Irpef e alle altre imposte risultanti dal modello 730-4 o
+trattenere le somme o le rate (se è stata richiesta la rateizzazione), dovute a titolo di saldo e primo acconto relativi all’Irpef, e alla cedolare
+secca, di addizionali regionale e comunale all’Irpef, di acconto del 20 per cento su taluni redditi soggetti a tassazione separata, di acconto
+all’addizionale comunale all’Irpef, imposta sostitutiva sui premi di risultato.
+Il sostituto d’imposta non esegue il versamento del debito o il rimborso del credito di ogni singola imposta o addizionale se l’importo che
+risulta dalla dichiarazione è uguale o inferiore a 12 euro.
+Per i pensionati queste operazioni, anche in caso di rateizzazione, sono effettuate a partire dal secondo mese successivo al momento in cui
+l’ente pensionistico ha ricevuto il prospetto di liquidazione (in genere, dal mese di agosto o settembre).
+Se la retribuzione erogata nel mese è insufficiente, la parte residua, maggiorata dell’interesse previsto per le ipotesi di incapienza, sarà
+trattenuta nei mesi successivi fino alla fine del periodo d’imposta.
+Nei casi previsti dalla legge, l’Agenzia delle entrate può effettuare controlli preventivi sul modello 730 presentato, entro quattro mesi dal
+termine previsto per la trasmissione della dichiarazione, ovvero dalla data della trasmissione, se questa è successiva a detto termine.
+Il rimborso che risulta spettante al termine delle operazioni di controllo preventivo è erogato dall’Agenzia delle entrate (con le stesse mo-
+dalità, di seguito descritte, previste nel caso di 730 presentato dai contribuenti privi di sostituto d’imposta) a partire dal mese di dicembre
+entro il sesto mese successivo al termine previsto per la trasmissione della dichiarazione, ovvero dalla data della trasmissione, se questa
+è successiva a detto termine.
+A novembre viene effettuata la trattenuta delle somme dovute a titolo di seconda o unica rata di acconto relativo all’Irpef e alla cedolare
+secca. Se il contribuente vuole che la seconda o unica rata di acconto relativo all’Irpef e alla cedolare secca sia trattenuta in misura minore
+rispetto a quanto indicato nel prospetto di liquidazione (perché, ad esempio, ha sostenuto molte spese detraibili e ritiene che le imposte
+dovute nell’anno successivo dovrebbero ridursi) oppure che non sia effettuata, deve comunicarlo per iscritto al sostituto d’imposta entro
+il 10 ottobre, indicando, sotto la propria responsabilità, l’importo che eventualmente ritiene dovuto.
+Nel caso di 730 precompilato o ordinario presentato con la modalità senza sostituto (in assenza del sostituto d’imposta oppure, in pre-
+senza del sostituto, per scelta del contribuente di avvalersi comunque di tale modalità):
+ se dalla dichiarazione presentata emerge un debito, il Caf o il professionista:
+    – trasmette il modello F24 in via telematica all’Agenzia delle Entrate;
+    – o, in alternativa, entro il decimo giorno antecedente la scadenza del termine di pagamento, consegna il modello F24 compilato al
+      contribuente, che effettua il pagamento presso qualsiasi sportello di banche convenzionate, uffici postali o agenti della riscossione
+      oppure, in via telematica, utilizzando i servizi online dell’Agenzia delle Entrate o del sistema bancario e postale. I versamenti devono
+      essere eseguiti con le stesse modalità ed entro i termini previsti nel caso di presentazione del modello REDDITI Persone fisiche.
+    Se il 730 precompilato senza sostituto è presentato direttamente all’Agenzia delle Entrate, nella sezione del sito internet dedicata al
+    730 precompilato il contribuente può eseguire il pagamento on line oppure stampare il modello F24 per effettuare il pagamento con le
+    modalità ordinarie;
+ se dalla dichiarazione presentata emerge un credito, il rimborso relativo all’Irpef e alle relative addizionali, quello relativo alla cedolare
+   secca e dell’imposta sostitutiva sui premi di risultato è eseguito, a partire dal mese di dicembre, direttamente dall’Amministrazione finan-
+   ziaria. Se il contribuente ha fornito all’Agenzia delle Entrate le coordinate del suo conto corrente bancario o postale (codice IBAN), il rim-
+   borso viene accreditato su quel conto. La richiesta di accredito può essere effettuata online tramite la specifica applicazione disponibile
+   sul sito internet www.agenziaentrate.gov.it (chi è già registrato ai servizi telematici può farlo attraverso il canale Fisconline) oppure utiliz-
+   zando l’apposito modello (disponibile sullo stesso sito internet), che, firmato digitalmente, può essere trasmesso via PEC a qualsiasi di-
+   rezione provinciale dell’Agenzia delle Entrate, o consegnato in formato cartaceo, con firma autografa, presso qualsiasi ufficio dell’Agenzia
+   delle Entrate, allegando copia di un documento di identità (in quest’ultimo caso, la consegna può essere effettuata anche da un’altra per-
+   sona, compilando la sezione del modello riservata alla delega e allegando copia di un documento di identità sia del delegante che del
+   delegato). Se non sono state fornite le coordinate del conto corrente, il rimborso è erogato tramite titoli di credito a copertura garantita
+   emessi da Poste Italiane S.p.A.
+Qualora, invece, il contribuente intenda utilizzare in compensazione (ex art. 17 del d.lgs. 9 luglio 1997, n. 241) i crediti relativi alle imposte
+sui redditi e alle relative addizionali, alle imposte sostitutive delle imposte sul reddito, è tenuto ad utilizzare esclusivamente i servizi tele-
+matici messi a disposizione dall’Agenzia delle entrate secondo modalità tecniche definite con apposito provvedimento del direttore della
+medesima Agenzia delle entrate (art. 37, comma 49-bis, del decreto-legge n. 223 del 2006, come modificato dall’art. 3, comma 2, del de-
+creto legge n. 124 del 2019).
+
+
+                                                                          8
+

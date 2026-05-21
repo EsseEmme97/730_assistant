@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Se in colonna 1 è stato indicato il codice ‘14’ (fondazioni ITS Academy), indicare il credito d’imposta residuo che è riportato nel rigo 157,
+colonna 21 (colonna 22 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, co-
+lonna 53, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘15’ (fondazioni ITS Academy in province con alta disoccupazione), indicare il credito d’im-
+posta residuo che è riportato nel rigo 157, colonna 23 (colonna 24 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod.
+730/2025, o quello indicato nel rigo RN47, colonna 54, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘16’ (mediazioni per la conciliazione di controversie civili e commerciali) indicare il credito d’im-
+posta residuo che è riportato nel rigo 157, colonna 25 (colonna 26 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025,
+o quello indicato nel rigo RN47, colonna 14, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘17’ (per negoziazione e arbitrato) indicare il credito d’imposta residuo che è riportato nel rigo
+157, colonna 27 (colonna 28 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47,
+colonna 15, del Mod. REDDITI PF 2025.
+Se in colonna 1 è stato indicato il codice ‘18’ (contributo unificato) indicare il credito d’imposta residuo che è riportato nel rigo 157, colonna
+29 (colonna 30 per il coniuge) del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o quello indicato nel rigo RN47, colonna 56, del
+Mod. REDDITI PF 2025.
+Colonna 4 (Rata/Spesa 2023): indicare l’importo della rata del credito d’imposta per bonifica ambientale (codice 4) riportato nel rigo
+159, colonna 1 (colonna 3 per il coniuge), del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o l’ammontare indicato nel rigo
+RN32, colonna 6, del Mod. REDDITI PF 2024, se in colonna 1 è indicato il codice 4 (bonifica ambientale). Se in colonna 1 è indicato il co-
+dice '14' o '15', indicare l'importo delle erogazioni liberali effettuate nel 2023.
+Colonna 5 (Rata/Spesa 2024): indicare l’importo della rata del credito d’imposta per bonifica ambientale (codice 4) riportato nel rigo
+159, colonna 2 (colonna 4 per il coniuge), del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o l’ammontare indicato nel rigo
+RN32 colonna 6 del Mod. REDDITI PF 2025. Se in colonna 1 è indicato il codice '11' (social bonus), indicare l'importo della rata riportato
+nel rigo 158, colonna 2 (colonna 4 per il coniuge), del prospetto di liquidazione (Mod. 730-3) del Mod. 730/2025, o l’ammontare indicato nel
+rigo RN32 colonna 13 del Mod. REDDITI PF 2025. Se in colonna 1 è indicato il codice '14' o '15', indicare l'importo delle erogazioni liberali
+effettuate nel 2024.
+Colonna 6 (di cui compensato in F24): se in colonna 1 è stato indicato il codice ‘6’ (incremento dell’occupazione), ‘8’ (videosorveglianza),
+‘9’ (sanificazione e acquisto dispositivi di protezione), ‘10’ (depuratori acqua e riduzione consumo di plastica), ‘14’ (fondazioni ITS Aca-
+demy), ‘15’ (fondazioni ITS Academy in province con alta disoccupazione), ‘16’ mediazioni per la conciliazione di controversie civili e com-
+merciali), ‘17’ (negoziazione e arbitrato) e ’18’ (contributo unificato) indicare il credito d’imposta utilizzato in compensazione nel modello
+F24 fino alla data di presentazione della dichiarazione.
+
+12. QUADRO I - Imposte da compensare
+Questo quadro può essere compilato dal contribuente che sceglie di utilizzare l’eventuale credito che risulta dal modello 730/2026 per pagare,
+mediante compensazione nel Mod. F24, le imposte non comprese nel modello 730 che possono essere versate con il Mod. F24.
+In conseguenza di questa scelta il contribuente non otterrà il rimborso corrispondente alla parte del credito che ha chiesto di compensare
+per pagare le altre imposte.
+Per utilizzare in compensazione il credito che risulta dal 730, il contribuente deve compilare e presentare il modello di pagamento F24
+esclusivamente mediante i servizi telematici messi a disposizione dall’Agenzia delle entrate, nei termini di cui all’art. 3, comma 1, del
+decreto-legge 26 ottobre 2019, n. 124.
+Il presente quadro può essere compilato anche nel caso di modello 730 presentato dai lavoratori dipendenti privi di un sostituto d’imposta
+che possa effettuare il conguaglio.
+Per utilizzare in compensazione un credito di importo superiore a 5.000 euro (articolo 3 del decreto-legge n. 50 del 2017) è necessario
+richiedere l’apposizione del visto di conformità (Legge di stabilità 2014, art. 1, comma 574).
+Rigo I1
+Nella casella 1 indicare l’ammontare delle imposte che si intende versare con il modello F24 utilizzando il credito che risulta dal modello
+730 con riferimento alle imposte principali (Irpef, Addizionali regionali e comunali, Cedolare secca).
+Se dalla dichiarazione risulta un credito superiore all’importo indicato nella casella 1, la parte eccedente del credito sarà rimborsata dal
+sostituto d’imposta (per la parte che eccede il debito derivante dalle imposte sostitutive di cui al rigo C16 del quadro C, nonché di quelle
+relative ai redditi indicati nei quadri M, T e W); se, invece, il credito che risulta dalla dichiarazione è inferiore all’importo indicato nella ca-
+sella 1, il contribuente potrà utilizzare il credito in compensazione, ma sarà tenuto a versare la differenza (sempre con il Mod. F24).
+In alternativa alla compilazione della casella 1, è possibile barrare la casella 2 se si intende utilizzare in compensazione con il modello
+F24 l’intero importo del credito che risulta dalla dichiarazione per il versamento delle altre imposte. In questo caso l’intero credito non sarà
+rimborsato dal sostituto d’imposta.
+L’importo del credito che può effettivamente essere utilizzato in compensazione per il pagamento delle altre imposte (importo che
+potrebbe non coincidere con quello indicato nel quadro I) è riportato nel prospetto modello 730-3/2026 consegnato al contribuente da chi
+presta l’assistenza, in particolare nei righi da 501 a 506 (da 551 a 556 per il coniuge).
+In questi righi sono riportate anche le informazioni relative al codice tributo, all’anno di riferimento, al codice regione e al codice comune,
+da utilizzare per la compilazione del modello F24.
+In caso di presentazione della dichiarazione in forma congiunta, i coniugi possono scegliere autonomamente se e in quale misura uti-
+lizzare il credito che risulta dalla liquidazione della propria dichiarazione per il pagamento delle imposte dovute da ciascuno di essi. Per-
+tanto, non è consentito utilizzare il credito di un coniuge per il pagamento delle imposte dovute dall’altro coniuge.
+In caso di presentazione del modello 730 integrativo, il contribuente che nel modello 730 originario ha compilato il quadro I, rigo I1, e
+che, entro la data di presentazione del modello 730 integrativo, ha già utilizzato in compensazione nel modello F24 il credito che risulta
+
+
+                                                                       115
+

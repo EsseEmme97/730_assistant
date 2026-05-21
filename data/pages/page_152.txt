@@ -1,0 +1,91 @@
+                                                        MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+                         TABELLA 11 - TABELLA RIEPILOGATIVA DEI MASSIMALI DEGLI ONERI E DELLE SPESE DETRAIBILI PREVISTI
+                                    AI SENSI DEL NUOVO ARTICOLO 16-TER DEL TUIR (RIORDINO DELLE DETRAZIONI)
+
+             REDDITO                         IMPORTO BASE                                               IMPORTO MASSIMO ONERI E SPESE AMMESSI IN DETRAZIONE
+
+                                                                                                                                                                                                   Tre o più figli
+                                                                               Nessun figlio a carico                   Un figlio a carico                    Due figli a carico                 o almeno un figlio
+                                                                                 (coefficiente 0,5)                     (coefficiente 0,7)                   (coefficiente 0,85)               con disabilità a carico
+                                                                                                                                                                                                  (coefficiente 1)
+Superiore a 75.000 euro fi-
+                                                 14.000 euro                           7.000 euro                            9.800 euro                          11.900 euro                           14.000 euro
+   no a 100.000 euro
+
+      Oltre i 100.000 euro                        8.000 euro                           4.000 euro                            5.600 euro                           6.800 euro                            8.000 euro
+
+
+
+       TABELLA 12 - INTERVENTI SUPERBONUS (110% - 65%) - RECUPERO DEL PATRIMONIO EDILIZIO - NUMERO RATE 10 (DAL 1/1/2024)
+
+                                                                                                                                                                                                LIMITE DI SPESA 1
+                                                                                                                                                1             LIMITE DI SPESA 1                  CON COLONNA
+CODICE                                         TIPOLOGIA INTERVENTO                                                      LIMITE DI SPESA
+                                                                                                                                                                    110%                      MAGGIORAZIONE SISMA
+                                                                                                                                                                                                 BARRATA 110%
+
+                Adozione di misure antisismiche su edifici ricadenti nelle zone sismiche ad alta
+       5
+                pericolosità (detrazione del 50%) e nella zona sismica 3
+
+                Adozione di misure antisismiche su edifici ricadenti nelle zone sismiche ad alta
+       6        pericolosità e nella zona sismica 3, dalla cui adozione derivi una riduzione del                                 96.000                               96.000                              144.000
+                rischio sismico che determini il passaggio aduna classe di rischio inferiore
+                Adozione di misure antisismiche su edifici ricadenti nelle zone sismiche ad alta
+       7        pericolosità e nella zona sismica 3, dalla cui adozione derivi una riduzione del
+                rischio sismico che determini il passaggio a due classi di rischio inferiore
+
+                Adozione di misure antisismiche sulle parti comuni di edifici condominiali ricadenti                Quota parte di (euro 96.000          Quota parte di (euro 96.000          Quota parte di (euro 144.000
+                nelle zone sismiche ad alta pericolosità e nella zona sismica 3, dalla cui adozione                 moltiplicati per il numero           moltiplicati per il numero           moltiplicati per il numero
+       8
+                derivi una riduzione del rischio sismico che determini il passaggio ad una classe di                delle unità immobiliari che          delle unità immobiliari che          delle unità immobiliari che
+                rischio inferiore                                                                                   compongono l'edificio)               compongono l'edificio)               compongono l'edificio)
+
+                Adozione di misure antisismiche sulle parti comuni di edifici condominiali ricadenti                Quota parte di (euro 96.000          Quota parte di (euro 96.000          Quota parte di (euro 144.000
+                nelle zone sismiche ad alta pericolosità e nella zona sismica 3, riferite a costruzioni             moltiplicati per il numero           moltiplicati per il numero           moltiplicati per il numero
+       9
+                adibite ad abitazione o ad attività produttive, dalla cui adozione derivi una riduzione             delle unità immobiliari che          delle unità immobiliari che          delle unità immobiliari che
+                del rischio sismico che determini il passaggio a due classi di rischio inferiore                    compongono l'edificio)               compongono l'edificio)               compongono l'edificio)
+                Acquisto di unità immobiliari facenti parte di edifici ricostruiti ricadenti nelle zone
+                classificate a rischio sismico 1, 2 e 3 ai sensi dell’ordinanza del Presidente del
+      10        Consiglio dei ministri n. 3519 del 28 aprile 2006, pubblicata nella Gazzetta Ufficiale
+                n. 108 dell’11 maggio 2006, la cui ricostruzione ha comportato il passaggio ad una
+                classe di rischio inferiore
+                                                                                                                                 96.000                               96.000                              144.000
+                Acquisto di unità immobiliari facenti parte di edifici ricostruiti ricadenti nelle zone
+                classificate a rischio sismico 1, 2 e 3 ai sensi dell’ordinanza del Presidente del
+      11        Consiglio dei ministri n. 3519 del 28 aprile 2006, pubblicata nella Gazzetta Ufficiale
+                n. 108 dell’11 maggio 2006, la cui ricostruzione ha comportato il passaggio a due
+                classi di rischio inferiore
+                Installazione di impianti solari fotovoltaici connessi alla rete elettrica su edifici esi-
+                stenti, eseguita congiuntamente a uno degli interventi “trainanti” di isolamento ter-
+                mico delle superfici opache (codici 30 e 31 della sezione IV del quadro E) o di so-
+      16                                                                                                                                                              48.000
+                stituzione degli impianti di climatizzazione (codici 32 e 33 nella sezione IV del
+                quadro E) o antisismici in zona sismica 1, 2 e 3 che danno diritto all’applicazione
+                dell’aliquota del 110% (codici da 5 a 11)
+                Installazione di sistemi di accumulo integrati negli impianti solari fotovoltaici agevolati
+      17                                                                                                                                                              48.000
+                se contestuale o successiva agli interventi di cui al codice 16
+                Quota di spese corrispondente alla potenza fino a 20kW sostenute dal 1° luglio
+                2020 per gli impianti a fonte rinnovabile gestiti da condomini che aderiscono alle
+      18                                                                                                                                                              48.000
+                configurazioni energetiche di cui all’articolo 42-bis del decreto-legge 30 dicembre
+                2019, n. 162, convertito, con modificazioni, dalla legge 28 febbraio 2020, n. 8
+                Interventi di eliminazione delle barriere eseguiti congiuntamente ad almeno uno
+                degli interventi di cui agli interventi sismabonus (codici da 5 a 11) o agli interventi
+                trainanti superbonus (codici 30, 31, 32 e 33 della sezione IV-Spese per interventi fi-
+      20        nalizzati al risparmio energetico), salvo che l'edificio sia sottoposto ad almeno uno                            96.000                               96.000
+                dei vincoli previsti dal codice dei beni culturali e del paesaggio, o gli interventi
+                di cui ai codici 30, 31, 32 e 33 della sezione IV-Spese per interventi finalizzati al ri-
+                sparmio energetico siano vietati da regolamenti edilizi, urbanistici e ambientali
+ 1
+     Il limite di spesa è annuale (salvo che si tratti di lavori che sono la prosecuzione di quelli iniziati in anni precedenti) e riguarda il singolo immobile. In caso di effettuazione sul medesimo edificio di interventi di
+     natura diversa (ad esempio manutenzione straordinaria e sismabonus), il limite di spesa è unico in quanto riferito all’immobile.
+
+
+
+
+                                                                                                              152
+

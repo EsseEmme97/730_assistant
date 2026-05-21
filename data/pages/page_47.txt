@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo C16 - Tassazione agevolata mance
+Il rigo C16 può essere utilizzato dai lavoratori dipendenti delle strutture ricettive e delle imprese di somministrazione di cibi e bevande
+(art. 5, legge 25 agosto 1991, n. 287) del settore privato che nel 2025 hanno percepito somme dai clienti a titolo di liberalità (mance), an-
+che attraverso mezzi di pagamento elettronici e che nell’anno d’imposta 2024 hanno percepito redditi da lavoro dipendente non superiore
+a 75.000 euro. Ai fini del calcolo del limite reddituale previsto devono essere inclusi tutti i redditi di lavoro dipendente conseguiti dal lavo-
+ratore, compresi quelli derivanti da attività lavorativa diversa da quella svolta nel settore turistico-alberghiero e della ristorazione.
+Salvo rinuncia scritta del lavoratore, il sostituto d’imposta assoggetta le mance a una tassazione sostitutiva dell’Irpef e delle addizionali
+regionali e comunali con l’aliquota del 5 per cento.
+Questa tassazione agevolata può essere applicata su un ammontare delle mance non superiore al 30 per cento della somma di tutti i
+redditi di lavoro dipendente percepiti nell’anno per le prestazioni di lavoro rese nel settore turistico-alberghiero e della ristorazione, ivi
+comprese le mance, anche se derivanti da rapporti di lavoro intercorsi con datori di lavoro diversi. La parte eccedente il menzionato limite
+deve essere assoggettata a tassazione ordinaria.
+In generale l’imposta sostitutiva è applicata direttamente dal sostituto d’imposta (in tal caso risulta compilato il punto 652 “Mance assog-
+gettate ad imposta sostitutiva” della Certificazione Unica 2026 e il punto 653 “Imposta sostitutiva” o il punto 654 “Imposta sostitutiva so-
+spesa”), tranne nei casi di espressa rinuncia in forma scritta da parte del lavoratore.
+Il contribuente può decidere, però, di modificare la tassazione operata dal sostituto se ritiene quest’ultima meno vantaggiosa e si trova,
+ad esempio, in una delle seguenti condizioni:
+a) avere interesse ad assoggettare a tassazione ordinaria le mance percepite che invece il datore di lavoro ha assoggettato a imposta sosti-
+    tutiva (punto 652 della Certificazione Unica 2026 compilato). In tal caso il soggetto che presta l’assistenza fiscale farà concorrere alla for-
+    mazione del reddito complessivo i suddetti compensi considerando le imposte sostitutive trattenute quali ritenute Irpef a titolo d’acconto;
+b) avere interesse ad assoggettare a tassazione sostitutiva le mance percepite che il datore di lavoro ha assoggettato a tassazione ordi-
+    naria (punto 654 della Certificazione Unica 2026 compilato). Condizione necessaria per esercitare tale opzione è quella di aver perce-
+    pito nell’anno 2024 un reddito di lavoro dipendente non superiore a 75.000 euro. In tal caso il soggetto che presta l’assistenza fiscale
+    non comprenderà nel reddito complessivo i suddetti ammontari (entro il limite massimo dato dalla somma di tutti gli importi indicati nella
+    colonna 2 del presente rigo di tutti i moduli compilati) e calcolerà sugli stessi l’imposta sostitutiva del 5 per cento.
+
+         Per ulteriori approfondimenti si rinvia alla circolare n. 26/E del 29 agosto 2023 e alla circolare n. 4/E del 16 maggio 2025
+
+          L’importo delle mance assoggettato ad imposta sostitutiva rileva in tutte le ipotesi in cui le vigenti disposizioni, per il
+          riconoscimento della spettanza o per la determinazione, in favore del lavoratore, di deduzioni, detrazioni o benefici a
+          qualsiasi titolo facciano riferimento al possesso di requisiti reddituali.
+L’indicazione nel rigo C16 delle mance percepite e assoggettate ad imposta sostitutiva è obbligatoria in quanto tale informazione
+consente la corretta determinazione del trattamento integrativo di cui al rigo C14.
+Colonna 1 (Reddito settore turistico): indicare l’importo indicato nel punto 651 della Certificazione Unica.
+Colonna 2 (Somme tassazione ordinaria): indicare l’importo indicato nel punto 655 della Certificazione Unica.
+Colonna 3 (Somme imposta sostitutiva): indicare l’importo indicato nel punto 652 della Certificazione Unica.
+Colonna 4 (Ritenute imposta sostitutiva): indicare l’importo indicato nel punto 653 della Certificazione Unica.
+Colonne 5 (Tassazione ordinaria) e 6 (Tassazione sostitutiva):
+Le colonne 5 e 6 sono fra loro alternative e, pertanto, non è possibile barrarle entrambe.
+È obbligatoria la compilazione di una delle due caselle per esprimere la scelta per il trattamento fiscale delle mance percepite, sia se si
+intenda modificare la tassazione operata dal datore di lavoro sia se si intenda confermarla.
+In presenza di più modelli di Certificazione Unica non conguagliati o di modelli di Certificazione Unica non conguagliati e altri
+conguagliati la scelta per il trattamento fiscale delle mance percepite va effettuato solo sul primo modulo compilato.
+In presenza di più modelli di Certificazione Unica non conguagliati o di modelli di Certificazione Unica non conguagliati e altri
+conguagliati occorre compilare tanti moduli quante sono le Certificazioni Uniche in possesso del contribuente.
+Si ricorda che il datore di lavoro ha assoggettato queste somme ad imposta sostitutiva tranne nel caso di espressa richiesta da parte del
+lavoratore per la tassazione ordinaria.
+Se si intende confermare la tassazione operata dal datore di lavoro, seguire le indicazioni di seguito riportate.
+ colonna 5: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 655 e, pertanto, si conferma la tassazione ordinaria
+  delle mance percepite dal personale impiegato nel settore ricettivo e di somministrazione di pasti e bevande;
+ colonna 6: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 652 e, pertanto, si conferma la tassazione con im-
+  posta sostitutiva delle mance percepite dal personale impiegato nel settore ricettivo e di somministrazione di pasti e bevande.
+Se si intende modificare la tassazione operata dal datore di lavoro, seguire le indicazioni di seguito riportate:
+ colonna 5: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 652 e, pertanto, si sceglie la tassazione ordinaria
+  delle mance percepite dal personale impiegato nel settore ricettivo e di somministrazione di pasti e bevande che il datore di lavoro ha
+  assoggettato ad imposta sostitutiva;
+ colonna 6: barrare la casella se nella Certificazione Unica 2026 è compilato il punto 655 e, pertanto, si sceglie di assoggettare ad im-
+  posta sostitutiva le mance percepite dal personale impiegato nel settore ricettivo e di somministrazione di pasti e bevande che il datore
+  di lavoro ha assoggettato a tassazione ordinaria.
+Colonna 7 (Assenza requisiti): se si intende modificare la tassazione agevolata operata dal datore di lavoro perché non si è in
+possesso dei requisiti previsti dalla norma (ad esempio, nel caso di tassazione agevolata delle mance, ad esempio, perché nell’anno
+precedente sono state percepite somme superiori ad importo 75.000 euro) barrare la presente casella.
+
+
+                                                                       47
+

@@ -1,0 +1,68 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE III - Versamenti e residui IVIE
+Il rigo W7 deve essere compilato dal contribuente per indicare:
+ in colonna 2, (Eccedenza dichiarazione precedente) riportare l’eventuale credito dell’imposta sul valore degli immobili posseduti all’este-
+   ro che risulta dalla dichiarazione relativa ai redditi 2024, indicato nella colonna 7 del rigo 304 (o nella colonna 7 del rigo 354 per il coniuge
+   dichiarante) del modello 730-3 2025 o nella colonna 5 del rigo RX25 del Mod. REDDITI PF 2025;
+ in colonna 3, (Eccedenza compensata modello F24), indicare l’importo sul valore degli immobili posseduti all’estero eventualmente
+   compensata utilizzando il modello F24;
+ in colonna 4, (Acconti versati), indicare l’ammontare complessivo degli importi versati con il modello F24 indicando i codici tributo 4044
+   (primo acconto) e 4045 (secondo acconto) e l’anno 2025.
+SEZIONE IV - Versamenti e residui Imposta cripto-attività
+Il rigo W8 deve essere compilato dal contribuente per indicare:
+ in colonna 2, (Eccedenza dichiarazione precedente cripto-attività) riportare l’eventuale credito dell’imposta sul valore delle cripto-attività
+   possedute all’estero che risulta dalla dichiarazione relativa ai redditi 2024, indicato nella colonna 7 del rigo 301 (o nella colonna 7 del
+   rigo 351 per il coniuge dichiarante) del modello 730-3 2025 o nella colonna 5 del rigo RX27 del Mod. REDDITI PF 2025;
+ in colonna 3, (Eccedenza compensata modello F24 cripto-attività), indicare l’importo dell’eccedenza dell’imposta sulle cripto-attività
+   eventualmente compensata utilizzando il modello F24;
+ in colonna 4, (Acconti versati), indicare l’ammontare complessivo degli importi versati con il modello F24 indicando i codici tributo 1728
+   (primo acconto) e 1729 (secondo acconto) e l’anno 2025.
+
+15. QUADRO M - Redditi soggetti a tassazione separata e a imposta sostitutiva. Rivalutazione
+                            dei terreni
+In questo quadro devono essere indicati alcuni redditi soggetti a tassazione separata, nonché alcuni redditi di capitale percepiti all’estero,
+ai quali si applica la disposizione dell’art. 18 del Tuir, i redditi di capitale sui quali non è stata applicata l’imposta sostitutiva, i valori dei ter-
+reni rideterminati ai sensi dell’art. 2 del decreto-legge 24 dicembre 2002, n. 282, e successive modificazioni, i valori dei beni sequestrati
+da parte del curatore giudiziario, i compensi da lezioni private e ripetizioni sui quali è applicata l’imposta sostitutiva e i redditi per i quali
+è possibile esercitare l’opzione prevista dall’art. 24-ter del Tuir.
+In caso di plusvalenza da “exit tax” (applicata in alcune ipotesi di trasferimento all’estero della residenza fiscale) l’opzione per la tassa-
+zione separata va esercitata nel quadro TR del Modello Redditi PF.
+Si ricorda, inoltre, che gli interessi moratori e quelli per dilazione di pagamento, inerenti ai crediti sui quali sono maturati, sono imponibili
+secondo il regime tributario applicabile ai crediti ai quali detti interessi si riferiscono.
+Si rammenta, altresì, che sui redditi soggetti a tassazione separata (artt. 7, comma 3, e 17 del Tuir) da indicare nella dichiarazione dei
+redditi e non soggetti a ritenuta alla fonte è dovuto il versamento di un acconto pari al 20 per cento.
+Il quadro si articola in tre sezioni.
+Nella prima sezione indicare tutti i redditi soggetti a tassazione separata.
+Nella seconda sezione indicare i redditi soggetti a imposizione sostitutiva, i redditi per i quali il contribuente può esercitare l’opzione per
+l’imposta sostitutiva prevista sui redditi delle persone fisiche titolari di redditi da pensione di fonte estera che trasferiscono la propria re-
+sidenza fiscale nel Mezzogiorno (art. 24-ter del Tuir) e i redditi derivanti da imprese estere partecipate.
+Nella terza sezione indicare altri dati (premi per assicurazione sulla vita in caso di riscatto del contratto, rivalutazione dei terreni e redditi
+derivanti da procedure di pignoramento).
+
+SEZIONE I - Redditi a tassazione separata
+Rigo M1 - Indennità e anticipazioni
+Nel rigo M1 indicare:
+A) le indennità, compresi gli acconti e le anticipazioni, percepite per la cessazione di rapporti di agenzia delle persone fisiche;
+B) le indennità, compresi gli acconti e le anticipazioni, percepite per la cessazione da funzioni notarili;
+C) le indennità, compresi gli acconti e le anticipazioni, percepite da lavoratori subordinati sportivi al termine dell’attività sportiva se
+    non rientranti fra le indennità indicate nell’art. 17, comma 1, lett. a) del Tuir.
+Ciò premesso, indicare:
+ nella colonna 1 (Tipo), la lettera corrispondente al tipo di reddito secondo l’elencazione sopra riportata;
+ nella colonna 2 (Anno), l’anno di insorgenza del diritto a percepire i redditi ovvero, in caso di anticipazioni, l’anno 2025;
+ nella colonna 3 (Reddito nell’anno), l’ammontare dell’indennità, degli acconti e delle anticipazioni;
+ nella colonna 4 (Reddito totale), la somma degli importi percepiti nel 2025 e in anni precedenti relativamente allo stesso rapporto ov-
+  vero, in mancanza di precedenti erogazioni, l’importo di colonna 3;
+ nella colonna 5 (Ritenute nell’anno), l’ammontare delle ritenute d’acconto subite nel 2025 (comprese quelle eventualmente sospese);
+ nella colonna 6 (Ritenute totali), la somma delle ritenute di colonna 5 e quelle eventualmente subite in anni precedenti (comprese quelle
+  eventualmente sospese);
+ nella colonna 7 (Opzione tassazione ordinaria), barrare la casella in caso di opzione per la tassazione ordinaria. In caso di precedenti
+  anticipazioni o acconti deve essere comunque mantenuto lo stesso regime di tassazione originariamente prescelto.
+Rigo M2 - Indennità plusvalenze e redditi
+Nel rigo M2 indicare i redditi, le indennità e le plusvalenze di seguito elencate (si ricorda che per i seguenti redditi il contribuente ha la fa-
+coltà di optare per la tassazione ordinaria):
+1) le indennità spettanti a titolo di risarcimento, anche in forma assicurativa, dei danni consistenti nella perdita di redditi relativi a più anni;
+
+
+                                                                          119
+

@@ -1,0 +1,73 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Nei righi da W1 a W5:
+ nella colonna 1 (Codice titolo possesso) indicare il codice che contraddistingue a che titolo i beni sono detenuti:
+  ‘1’ proprietà
+  ‘2’ usufrutto
+  ‘3’ nuda proprietà
+  ‘4’ altro (altro diritto reale, beneficiario di trust, ecc.)
+ nella colonna 2 (Tipo contribuente) va indicato il codice 1 se il contribuente è un soggetto delegato al prelievo o alla movimentazione
+  del conto corrente oppure il codice 2 se il contribuente risulta il titolare effettivo;
+ nella colonna 3 (Codice individuazione bene) indicare il codice di individuazione del bene, rilevato dalla tabella 19 e denominata “Co-
+  dici investimenti all’estero e attività estere di natura finanziaria” posta in Appendice.
+ nella colonna 4 (Codice Stato estero) indicare il codice dello Stato estero, rilevato dalla tabella 10 “Elenco Paesi e Territori esteri” po-
+  sta in Appendice; tale codice non è obbligatorio nel caso di compilazione per dichiarare “valute virtuali”;
+ nella colonna 5 (Quota di possesso) indicare la quota di possesso (in percentuale) dell’investimento;
+ nella colonna 6 (Criterio determin. valore) indicare il codice che contraddistingue il criterio di determinazione del valore:
+  ‘1’valore di mercato;
+  ‘2’ valore nominale;
+  ‘3’ valore di rimborso;
+  ‘4’ costo d’acquisto;
+  ‘5’ valore catastale;
+  ‘6’ valore dichiarato nella dichiarazione di successione o in altri atti;
+ nella colonna 7 (Valore iniziale) indicare il valore all’inizio del periodo d’imposta o al primo giorno di detenzione dell’attività;
+ nella colonna 8 (Valore finale) indicare il valore al termine del periodo di imposta ovvero al termine del periodo di detenzione dell’at-
+  tività. Per i conti correnti e libretti di risparmio va indicato il valore medio di giacenza;
+ nella colonna 9 (Valore massimo c/c paesi non collaborativi) indicare l’ammontare massimo che il prodotto finanziario ha raggiunto
+  nel corso del periodo d’imposta se il prodotto riguarda conti correnti e libretti di risparmio detenuti in Paesi non collaborative;
+ nella colonna 10 (Giorni IVAFE - Cripto-attività) indicare il numero di giorni di detenzione per i beni per i quali è dovuta l’IVAFE o l’im-
+  posta sulle cripto-attività (il campo è da compilare solo nel caso in cui sia dovuta l’IVAFE ovvero l’imposta sulle cripto-attività);
+ nella colonna 11 (Mesi IVIE) indicare il numero di mesi di possesso per i beni per i quali è dovuta l’IVIE; si considerano i mesi in cui il
+  possesso è durato almeno 15 giorni (il campo è da compilare solo nel caso in cui sia dovuta l’IVIE);
+ nella colonna 12 (Credito d’imposta) riportare il credito d’imposta pari al valore dell’imposta patrimoniale versata nello Stato in cui è
+  situato l’immobile o prodotto finanziario nonché cripto attività. L’importo indicato in questa colonna non può comunque essere superiore
+  all’ammontare dell’imposta dovuta;
+ nella colonna 13 (Detrazioni IVIE) riportare la detrazione di 200 euro rapportata al periodo dell’anno durante il quale l’immobile e re-
+  lative pertinenze sono state adibite ad abitazione principale. Se l’unità immobiliare è adibita ad abitazione principale da più soggetti
+  passivi la detrazione spetta a ciascuno di essi proporzionalmente alla quota per la quale la destinazione medesima si verifica (il campo
+  è da compilare solo nel caso in cui sia dovuta l’IVIE);
+ nella colonna 14 (Codice) va indicato un codice per indicare la compilazione di uno o più quadri reddituali conseguenti al cespite in-
+  dicato oggetto di monitoraggio ovvero se il bene è infruttifero. In particolare, indicare:
+  ‘1’ compilazione quadro D, rigo D4 codici 5 e 8;
+  ‘2’ compilazione quadro M, rigo M31;
+  ‘3’ compilazione quadro T;
+  ‘4’ compilazione contemporanea di due o tre ipotesi descritte con i codici precedenti;
+  ‘5’ nel caso in cui i redditi relativi ai prodotti finanziari verranno percepiti in un successivo periodo d’imposta ovvero se i predetti prodotti
+       finanziari sono infruttiferi. In questo caso è opportuno che gli interessati acquisiscano dagli intermediari esteri documenti o attesta-
+       zioni da cui risulti tale circostanza;
+ nella colonna 15 (Quota partecipazione - IVAFE) indicare la percentuale di partecipazione nella società o nell’entità giuridica nel caso
+  in cui il contribuente risulti titolare effettivo;
+ barrare la colonna 16 (Solo monitoraggio) nel caso in cui il contribuente adempia ai soli obblighi relativi al monitoraggio fiscale, ma
+  per qualsiasi ragione non è tenuto alla liquidazione della IVIE, dell’IVAFE ovvero dell’imposta sul valore delle cripto-attività;
+ nella colonna 17 (Codice fiscale società o altra entità giuridica in caso di titolare effettivo - IVAFE) inserire il codice fiscale o il
+  codice identificativo della società o altra entità giuridica nel caso in cui il contribuente risulti titolare effettivo (in questo caso la colonna
+  2 va compilata con il codice 2 e la colonna 15 va compilata con la percentuale relativa alla partecipazione);
+ nelle colonne 18 e 19 (Codice fiscale altri contestatari) inserire i codici fiscali degli altri soggetti che a qualsiasi titolo sono tenuti alla
+  compilazione della presente sezione nella propria dichiarazione dei redditi. Barrare la colonna 20 (Presenza più cointestatari) nel
+  caso in cui i cointestatari siano più di due;
+ nella colonna 21 (Regime fiscalità privilegiata) deve essere barrata nel caso di prodotti finanziari detenuti in stati o territori a regime
+  fiscale privilegiato.
+
+SEZIONE II - Versamenti e residui IVAFE
+Il rigo W6 va compilato dal contribuente come di seguito indicato:
+ in colonna 2 (Eccedenza dichiarazione precedente) riportare l’eventuale credito dell’imposta sul valore delle attività finanziarie pos-
+   sedute all’estero che risulta dalla dichiarazione relativa ai redditi 2024, indicato nella colonna 7 del rigo 307 (o nella colonna 7 del rigo
+   357 per il coniuge dichiarante) del modello 730-3 2025 o nella colonna 5 del rigo RX26 del Mod. REDDITI PF 2025;
+ in colonna 3, (Eccedenza compensata modello F24), indicare l’importo dell’eccedenza di IVAFE eventualmente compensata utiliz-
+   zando il modello F24;
+ in colonna 4, (Acconti versati), indicare l’ammontare complessivo degli importi versati con il modello F24 indicando i codici tributo
+   4047 (primo acconto) e 4048 (secondo acconto) e l’anno 2025.
+
+
+                                                                       118
+

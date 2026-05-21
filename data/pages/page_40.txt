@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 4 (Altri dati): indicare uno dei seguenti codici che identifica la fonte estera dei redditi indicati nelle colonne precedenti (la com-
+pilazione di questa colonna è riservata ai soli contribuenti residenti in Italia che percepiscono redditi prodotti all’estero. Vedere in Appen-
+dice la voce “Stipendi, redditi e pensioni prodotti all’estero”):
+‘1’ redditi di fonte estera se nella colonna 1 è indicato il codice 1 o 2;
+‘2’ pensione ai superstiti di fonte estera se nella colonna 1 è indicato il codice 1 o 7;
+‘5’ redditi prodotti in euro dai residenti a Campione d’Italia. Il codice può essere utilizzato se si hanno i requisiti per fruire di tale age-
+    volazione e se nella colonna 1 non è indicato il codice 4;
+‘6’ redditi prodotti all’estero in via continuativa e come oggetto esclusivo del rapporto e determinati sulla base delle retribuzioni
+    convenzionali definite annualmente dal Ministero del Lavoro e delle Politiche sociali (art. 51, comma 8-bis, del Tuir, v. punto 2 della
+    voce d’Appendice “Stipendi, redditi e pensioni prodotti all’estero”).
+Rigo C4 - Somme per premi di risultato e welfare aziendale
+Questo rigo va compilato solo dai lavoratori dipendenti del settore privato, titolari di contratto di lavoro subordinato a tempo determinato
+o indeterminato per fruire della tassazione agevolata prevista per le somme percepite per premi di risultato e welfare aziendale.
+Possono fruire della tassazione agevolata per le somme percepite per premi di risultato e welfare aziendale i lavoratori dipendenti che
+nel periodo compreso tra il 1° gennaio e il 31 dicembre 2025 hanno percepito compensi per premi di risultato o somme erogate sotto for-
+ma di partecipazione agli utili d’impresa e che nell’anno d’imposta 2024 abbiano percepito redditi da lavoro dipendente d’importo non su-
+periore a 80.000 euro.
+Dall’anno d’imposta 2016 è stato reintrodotto un sistema di tassazione agevolata per le retribuzioni premiali derivanti da contratti collettivi
+aziendali o territoriali i cui limiti a partire dall’anno d’imposta 2017 sono d’importo complessivamente non superiore a 3.000 euro (in questo
+caso risultano compilati con il codice 1 i punti 571 e/o 591 della Certificazione Unica 2026). Il limite di 3.000 euro trova applicazione anche
+nel caso in cui l’azienda coinvolge pariteticamente i lavoratori nell’organizzazione del lavoro in base a contratti collettivi aziendali o terri-
+toriali stipulati dopo il 24 aprile 2017.
+Se l’azienda, invece, ha coinvolto pariteticamente i lavoratori nell’organizzazione del lavoro (in questo caso risultano compilati con il co-
+dice 2 i punti 571 e/o 591 della Certificazione Unica 2026) in base a contratti collettivi aziendali o territoriali stipulati fino al 24 aprile 2017
+e ancora vigenti, il limite per fruire della tassazione agevolata è di 4.000 euro.
+Per l’anno 2025, in caso di distribuzione ai lavoratori dipendenti di una quota degli utili di impresa non inferiore al 10% degli utili complessivi,
+effettuata in esecuzione di contratti collettivi aziendali o territoriali, il limite dell'importo complessivo soggetto all'imposta sostitutiva è elevato
+da 3.000 euro a 5.000 euro lordi (in questo caso risultano compilati con il codice 3 i punti 571 e/o 591 della Certificazione Unica 2026).
+Tale sistema prevede che le retribuzioni premiali siano erogate:
+ sotto forma di compensi per premi di risultato o di partecipazione agli utili dell’impresa e in tal caso sono assoggettate ad un’imposta
+   sostitutiva del 5 per cento;
+ o, a richiesta del lavoratore e purché previsto dalla contrattazione di secondo livello, sotto forma di benefit, intendendosi tali le presta-
+   zioni, opere, servizi corrisposti al dipendente in natura o sotto forma di rimborso spese aventi finalità che è possibile definire, sintetica-
+   mente, di rilevanza sociale. I benefit non sono assoggettati ad alcuna imposizione entro i limiti dell’importo del premio agevolabile;
+ o, a scelta del lavoratore, sotto forma di auto aziendali, prestiti, alloggi o fabbricati concessi in uso o comodato o servizi di trasporto fer-
+   roviario di persone. Il valore di tali benefit, determinato ai sensi dell’art. 51, comma 4 del Tuir, è assoggettato a imposizione ordinaria,
+   non è possibile assoggettarli a tassazione sostitutiva.
+In generale l’imposta sostitutiva è applicata direttamente dal sostituto d’imposta (in tal caso risultano compilati i punti 572 e/o 592 “Premi
+di risultato assoggettati ad imposta sostitutiva” della Certificazione Unica 2026 e i punti 576 e/o 596 “Imposta sostitutiva” o 577 e/o 597
+“Imposta sostitutiva sospesa”), tranne nei casi di espressa rinuncia in forma scritta da parte del lavoratore oppure perché il datore di lavoro
+ha verificato che la tassazione ordinaria è più favorevole per il lavoratore (in tal caso risultano compilati i punti 578 e/o 598).
+Di conseguenza possono verificarsi le seguenti situazioni particolari:
+1) il contribuente ha percepito compensi per premi di risultato da più datori di lavoro ed è in possesso di più modelli di Certifica-
+    zione Unica tutti non conguagliati oppure è in possesso di modelli di Certificazione Unica non conguagliati e altri conguagliati. Il con-
+    tribuente, pertanto, potrebbe aver fruito della tassazione agevolata su un ammontare di compensi superiore al limite previsto. In sede
+    di presentazione della dichiarazione dei redditi occorre, quindi, procedere al conguaglio degli importi indicati nelle varie Certificazioni
+    Uniche in possesso del contribuente in modo da assoggettare a tassazione ordinaria l’ammontare dei compensi percepiti che eccede
+    il limite dei 3.000 euro (fino a 4.000 se l’azienda coinvolge pariteticamente i lavoratori nell’organizzazione del lavoro in base a contratti
+    collettivi aziendali o territoriali stipulati fino al 24 aprile 2017 e ancora vigenti o fino a 5.000 in caso di distribuzione ai lavoratori dipen-
+    denti di una quota degli utili di impresa non inferiore al 10% degli utili complessivi, effettuata in esecuzione di contratti collettivi aziendali
+    o territoriali).
+    Nell’eventualità in cui il contribuente sia in possesso anche di Certificazioni Uniche rilasciate da aziende che coinvolgono paritetica-
+    mente i lavoratori nell’organizzazione del lavoro, il limite fino a 4.000 euro può essere applicato solo se l’importo o la somma degli im-
+    porti dei compensi percepiti per premi di risultato indicati in tali Certificazioni Uniche (somma dei punti 572, 573, 578 e 579 delle Cer-
+    tificazioni Uniche con codice 2 nel punto 571 e/o somma dei punti 592, 593,598 e 599 delle Certificazioni Uniche con codice 2 nel punto
+    591) è di ammontare superiore ai 3.000 euro. In tal caso la tassazione agevolata sarà applicata solo sui premi di risultato che nelle
+    Certificazioni Uniche sono individuati con il codice 2. Diversamente si applica sempre il limite dei 3.000 euro.
+    Invece, nell’eventualità in cui il contribuente sia in possesso anche di Certificazioni Uniche rilasciate dal sostituto che ha distribuito ai
+    lavoratori dipendenti una quota degli utili d’impresa non inferiore al 10 per cento degli utili complessivi sottoforma di premi di risultato,
+    il limite fino a 5.000 euro può essere applicato solo se l’importo o la somma degli importi dei compensi percepiti per premi di risultato
+    indicati in tali Certificazioni Uniche (somma dei punti 572, 573, 578 e 579 delle Certificazioni Uniche con codice 3 nel punto 571 e/o
+    somma dei punti 592, 593,598 e 599 delle Certificazioni Uniche con codice 3 nel punto 591) è di ammontare superiore ai 4.000 euro.
+    Diversamente, se la somma degli importi indicati nelle relative Certificazioni Uniche (somma dei punti 572, 573, 578 e 579 delle Cer-
+    tificazioni Uniche con codice 3 nel punto 571 e/o somma dei punti 592, 593,598 e 599 delle Certificazioni Uniche con codice 3 nel punto
+
+
+                                                                          40
+

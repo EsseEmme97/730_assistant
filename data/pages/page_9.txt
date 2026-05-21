@@ -1,0 +1,66 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+A prescindere dalla tipologia di compensazione effettuata, resta fermo l’obbligo di presentare il modello F24 “a saldo zero” esclusivamente
+attraverso i predetti servizi telematici resi disponibili dall’Agenzia delle entrate nel caso in cui siano effettuate delle compensazioni, ai sen-
+si dell’art. 11, comma 2, lett. a), del D.L. n. 66 del 2014 (cfr. risoluzione n. 110/E del 31 dicembre 2019).
+
+Nel caso di 730 precompilato o ordinario in cui siano presenti anche redditi da attività lavorative nel settore turistico (rigo C16), nonché
+redditi indicati nei quadri M, T e/o W:
+ se dalla liquidazione delle relative imposte sostitutive emerge un debito, il Caf o il professionista:
+  – trasmette il modello F24 in via telematica all’Agenzia delle Entrate;
+  – o, in alternativa, entro il decimo giorno antecedente la scadenza del termine di pagamento, consegna il modello F24 compilato al con-
+     tribuente, che effettua il pagamento presso qualsiasi sportello di banche convenzionate, uffici postali o agenti della riscossione oppure,
+     in via telematica, utilizzando i servizi online dell’Agenzia delle Entrate o del sistema bancario e postale. I versamenti devono essere
+     eseguiti con le stesse modalità ed entro i termini previsti nel caso di presentazione del modello REDDITI Persone fisiche;
+  Se il 730 precompilato senza sostituto è presentato direttamente all’Agenzia delle Entrate, nella sezione del sito internet dedicata al 730
+  precompilato il contribuente può eseguire il pagamento on line oppure stampare il modello F24 per effettuare il pagamento con le mo-
+  dalità ordinarie;
+ se dalla liquidazione delle relative imposte sostitutive emerge un credito, la parte di credito non destinata a essere utilizzata in compen-
+  sazione nel modello F24 è rimborsata direttamente dall’Amministrazione finanziaria. L’erogazione del rimborso avviene in capo al sog-
+  getto dichiarante, anche nel caso di dichiarazione congiunta. Se il contribuente ha fornito all’Agenzia delle Entrate le coordinate del suo
+  conto corrente bancario o postale (codice IBAN), il rimborso viene accreditato su quel conto. La richiesta di accredito può essere effet-
+  tuata online tramite la specifica applicazione disponibile sul sito internet www.agenziaentrate.gov.it (chi è già registrato ai servizi telematici
+  può farlo attraverso il canale Fisconline) oppure utilizzando l’apposito modello (disponibile sullo stesso sito internet), che, firmato digital-
+  mente, può essere trasmesso via PEC a qualsiasi direzione provinciale dell’Agenzia delle Entrate, o consegnato in formato cartaceo, con
+  firma autografa, presso qualsiasi ufficio dell’Agenzia delle Entrate, allegando copia di un documento di identità (in quest’ultimo caso, la
+  consegna può essere effettuata anche da un’altra persona, compilando la sezione del modello riservata alla delega e allegando copia di
+  un documento di identità sia del delegante che del delegato). Se non sono state fornite le coordinate del conto corrente, il rimborso è ero-
+  gato tramite titoli di credito a copertura garantita emessi da Poste Italiane S.p.A.;
+ per il pagamento con il modello F24 degli eventuali importi a debito derivanti dall’insieme delle imposte sostitutive di cui al rigo C16 del
+  quadro C, nonché di quelle relative ai redditi indicati nei quadri M, T e W il soggetto che presta l’assistenza fiscale provvede a utilizzare
+  prioritariamente gli eventuali importi a credito derivanti dalle medesime imposte sostitutive e, per l’eventuale debito residuo, i crediti de-
+  rivanti dalle singole imposte principali: Irpef, Addizionali regionali e comunali, e Cedolare Secca. In caso di presentazione del modello
+  730 in forma congiunta l’utilizzo dei crediti in compensazione con modello F24 in caso di debiti derivanti dalle predette imposte sostitutive
+  avviene separatamente per il Dichiarante e per il Coniuge.
+
+
+II. ASPETTI GENERALI
+1. Come è composto il modello
+A) MODELLO 730 BASE
+ Frontespizio
+  Informazioni relative al contribuente (in particolare codice fiscale, dati anagrafici, residenza e domicilio fiscale), dati dei familiari a ca-
+  rico e del sostituto d’imposta.
+ Firma della dichiarazione
+ Quadro A (redditi dei terreni)
+  Redditi che derivano dal possesso dei terreni.
+ Quadro B (redditi dei fabbricati)
+  Redditi che derivano dal possesso dei fabbricati, anche se si tratta dell’abitazione principale.
+ Quadro C (redditi di lavoro dipendente e assimilati)
+  Redditi di lavoro dipendente e di pensione. Redditi assimilati a quelli di lavoro dipendente. Le ritenute relative all’Irpef, alle addizionali
+  regionale e comunale, le ritenute relative all’imposta sostitutiva sulla R.I.T.A.. I dati relativi al trattamento integrativo, alla somma che
+  non concorre alla formazione del reddito complessivo e all’ulteriore detrazione dall’imposta lorda e alla detrazione per il comparto si-
+  curezza e difesa. I dati relativi alle mance percepite dal personale impiegato nel settore ricettivo e di somministrazione di alimenti e be-
+  vande e alle misure fiscali per il welfare aziendale (es. erogazioni in natura, esenzione fiscale per somme corrisposte ai neoassunti in
+  relazione a fabbricati).
+ Quadro D (altri redditi)
+  Redditi di capitale, redditi di lavoro autonomo non derivante da attività professionale e redditi diversi (es. redditi di terreni e fabbricati
+  situati all’estero, redditi da sublocazioni brevi).
+ Quadro E (oneri e spese detraibili e oneri deducibili)
+  Spese che danno diritto a una detrazione d’imposta e spese che possono essere sottratte dal reddito complessivo (oneri deducibili).
+ Quadro F (acconti, ritenute, eccedenze e altri dati)
+  Acconti relativi all’Irpef, all’addizionale comunale e alla cedolare secca sulle locazioni. Ritenute diverse da quelle indicate nei quadri C
+  e D. Crediti o eccedenze di versamento derivanti dalle dichiarazioni degli anni precedenti.
+
+
+                                                                         9
+

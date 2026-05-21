@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+portano un maggior importo a credito, un minor debito oppure un’imposta pari a quella determinata con il modello 730 originario, il con-
+tribuente può presentare entro il 26 ottobre (dal momento che il 25 ottobre è domenica) un nuovo modello 730 per integrare e/o cor-
+reggere questi dati, indicando il codice 3 nella relativa casella “730 integrativo” presente nel frontespizio.
+D. Integrazione della dichiarazione che comporta un minor credito o un maggior debito
+Se il contribuente si accorge di non aver fornito tutti gli elementi da indicare nella dichiarazione e l’integrazione o la rettifica comporta un
+minor credito o un maggior debito deve utilizzare il modello REDDITI Persone fisiche 2026.
+Il modello REDDITI Persone fisiche 2026 può essere presentato:
+ entro il 2 novembre 2026, correttiva nei termini (dal momento che il 31 ottobre 2026 è sabato). In questo caso, se dall’integrazione
+   emerge un importo a debito, il contribuente dovrà procedere al contestuale pagamento del tributo dovuto, degli interessi calcolati al tas-
+   so legale con maturazione giornaliera e della sanzione in misura ridotta secondo quanto previsto dall’art. 13 del D.Lgs. n. 472 del 1997
+   (ravvedimento operoso);
+ entro il termine previsto per la presentazione del modello REDDITI relativo all’anno successivo (dichiarazione integrativa). In questo
+   caso se dall’integrazione emerge un importo a debito, il contribuente dovrà pagare contemporaneamente il tributo dovuto, gli interessi
+   calcolati al tasso legale con maturazione giornaliera e le sanzioni in misura ridotta previste in materia di ravvedimento operoso;
+ entro il 31 dicembre del quinto anno successivo a quello in cui è stata presentata la dichiarazione (dichiarazione integrativa – art. 2,
+   comma 8, del D.P.R. n. 322 del 1998). In questo caso se dall’integrazione emerge un importo a debito, il contribuente dovrà pagare
+   contemporaneamente il tributo dovuto, gli interessi calcolati al tasso legale con maturazione giornaliera e le sanzioni in misura ridotta
+   previste in materia di ravvedimento operoso.
+La presentazione di una dichiarazione integrativa non sospende le procedure avviate con la consegna del modello 730 e, quindi,
+non fa venir meno l’obbligo da parte del datore di lavoro o dell’ente pensionistico di effettuare i rimborsi o trattenere le somme
+dovute in base al modello 730.
+
+6. Redditi o contributi da dichiarare con il modello REDDITI Persone fisiche
+I contribuenti che presentano il Mod. 730/2026 devono, inoltre, presentare:
+ il quadro RM del Mod. REDDITI Persone fisiche 2026 se hanno percepito nel 2025 indennità di fine rapporto da soggetti che non ri-
+   vestono la qualifica di sostituto d’imposta;
+ il quadro RU e, ove necessario in relazione alla tipologia del credito d’imposta utilizzato, anche il quadro RS del Modello REDDITI
+   Persone fisiche 2026 da parte degli agricoltori in regime di esonero (articolo 34, comma 6, D.P.R. n. 633 del 1972), se nel corso del
+   2025 hanno usufruito di crediti d’imposta da utilizzare esclusivamente in compensazione nel modello F24.
+I quadri RM, RU e RS devono essere presentati, insieme al frontespizio del Mod. REDDITI Persone fisiche 2026, nei modi e nei termini
+previsti per la presentazione dello stesso Mod. REDDITI 2026.
+Resta inteso che i contribuenti, in alternativa alla dichiarazione dei redditi presentata con le modalità appena descritte, possono utilizzare
+integralmente il Mod. REDDITI Persone fisiche 2026.
+
+7. Altre informazioni utili
+Locazioni brevi
+A partire dal 1° giugno 2017 è stata introdotta un’apposita disciplina fiscale per i contratti di locazioni di immobili ad uso abitativo, situati
+in Italia, la cui durata non supera i 30 giorni e stipulati da persone fisiche al di fuori dell’esercizio di attività d’impresa (cd. Contratto loca-
+zione breve).
+Il reddito derivante da tali locazioni brevi costituisce reddito fondiario per il proprietario dell’immobile o per il titolare di altro diritto reale e
+va indicato nel quadro B; per il sublocatore o il comodatario, invece, costituisce reddito diverso e va indicato nel quadro D.
+Dall’anno d’imposta 2021 il regime fiscale delle locazioni brevi è riconosciuto solo in caso di destinazione alla locazione breve di non più
+di 4 appartamenti per ciascun periodo d’imposta. Negli altri casi, l’attività di locazione da chiunque esercitata si presume svolta in forma
+imprenditoriale ai sensi dell’art. 2082 del codice civile in base al quale è imprenditore chi esercita professionalmente un’attività economica
+organizzata al fine della produzione o dello scambio di beni o di servizi. Pertanto, se nel corso del 2025 sono stati destinati a locazione
+breve più di 4 appartamenti, non può essere utilizzato il modello 730, ma va utilizzato il modello REDDITI PF. Il Comune di Venezia può
+autonomamente individuare i limiti massimi e i presupposti per la destinazione degli immobili residenziali ad attività di locazione breve.
+Unioni civili
+In base a quanto stabilito dall’art. 1, comma 20, della legge n. 76 del 2016, le parole “coniuge”, “coniugi” o termini equivalenti si intendono
+riferiti anche ad ognuna delle parti dell’unione civile tra persone dello stesso sesso.
+Imu, Imi, Imis e Ilia
+La legge di stabilità 2016 prevede che dal periodo d’imposta 2014 si applicano anche all’imposta municipale immobiliare (Imi) della pro-
+vincia di Bolzano e all’imposta immobiliare semplice (Imis) della provincia di Trento le disposizioni relative all’Imu riguardo la sostituzione
+dell’imposta sul reddito delle persone fisiche e delle relative addizionali. Pertanto, nelle istruzioni al modello 730 i riferimenti all’Imu si in-
+tendono effettuati anche all’Imi e all’Imis.
+La legge di bilancio 2023 dispone che dal 1° gennaio 2023 si applicano anche all’imposta locale immobiliare autonoma (ILIA) della Re-
+gione Friuli Venezia Giulia le disposizioni relative all’Imu riguardo la sostituzione dell’imposta sul reddito delle persone fisiche e delle re-
+lative addizionali. Pertanto, nelle istruzioni al modello 730 i riferimenti all’Imu si intendono effettuati anche all’ILIA.
+Certificazione Unica 2026
+Le istruzioni del modello 730 fanno riferimento alla Certificazione Unica rilasciata dal sostituto d’imposta.
+Se è stata rilasciata una Certificazione Unica 2025 perché il rapporto di lavoro si è interrotto prima che fosse disponibile la Certificazione
+Unica 2026, il sostituto d’imposta è comunque tenuto a rilasciare una nuova Certificazione Unica, entro il 16 marzo 2026, che deve essere
+utilizzata per la compilazione del modello 730.
+
+
+
+                                                                         15
+

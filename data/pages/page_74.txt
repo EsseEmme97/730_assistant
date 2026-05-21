@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     tinuando a corrispondere in proprio il contributo previsto senza alcun onere a carico del datore di lavoro. Tali versamenti devono es-
+     sere d’importo complessivo non superiore a 3.615,20 euro. Nella verifica del limite di 3.615,20 euro concorre anche l’importo indi-
+     cato con il codice ‘6’;
+‘21’ per gli altri oneri deducibili.
+     Tra questi oneri, diversi da quelli contraddistinti dai precedenti codici, rientrano:
+      gli assegni periodici (rendite, vitalizi, ecc.) corrisposti dal dichiarante in base a un testamento o a una donazione modale e, nella
+        misura in cui risultano da provvedimenti dell’autorità giudiziaria, gli assegni alimentari versati ai familiari (indicati nell’art. 433 del
+        codice civile);
+      i canoni, livelli, censi e altri oneri gravanti sui redditi degli immobili che concorrono a formare il reddito complessivo, compresi i contributi
+        ai consorzi obbligatori per legge o in dipendenza di provvedimenti della pubblica amministrazione, esclusi i contributi agricoli unificati.
+        Sono deducibili anche i contributi obbligatori relativi ad immobili non locati e non affittati, il cui reddito non concorre al complessivo in
+        conseguenza dell’effetto di sostituzione dell’Irpef da parte dell’Imu, sempreché il contributo obbligatorio non sia stato già considerato
+        nella determinazione della rendita catastale. La deduzione dei contributi ai consorzi obbligatori non è invece ammessa in relazione
+        agli immobili ad uso abitativo locati con opzione per la cedolare secca (vedi risoluzione n. 44/E del 4 luglio 2013);
+      le indennità per la perdita dell’avviamento corrisposte per disposizioni di legge al conduttore in caso di cessazione della locazione
+        di immobili urbani non adibiti ad abitazione;
+      le somme che non avrebbero dovuto concorrere a formare i redditi di lavoro dipendente e assimilati e che, invece, sono state as-
+        soggettate a tassazione;
+      il 50 per cento delle imposte sul reddito dovute per gli anni anteriori al 1974 (esclusa l’imposta complementare) iscritte nei ruoli la
+        cui riscossione ha avuto inizio nel 2025 (art. 20, comma 2, del decreto del Presidente della Repubblica 4 febbraio 1988, n. 42);
+      le erogazioni liberali per oneri difensivi delle persone che fruiscono del patrocinio legale gratuito dello Stato;
+      il 50 per cento delle spese sostenute dai genitori adottivi per l’espletamento delle procedure di adozione di minori stranieri (per
+        maggiori informazioni vedere in Appendice la voce “Adozione di minori stranieri”).
+Righi da E27 a E30 - Contributi e premi per forme pensionistiche complementari e individuali e ai sottoconti PEPP: in questi righi
+vanno indicati i contributi versati alle forme pensionistiche complementari, relativi sia a fondi negoziali sia a fondi, e ai sottoconti di prodotti
+pensionistici individuali paneuropei (PEPP).
+
+          Il contribuente non è tenuto alla compilazione dei righi da E27 a E30 se non ha contributi per previdenza complemen-
+          tare da far valere in dichiarazione. Questa situazione si verifica se, in assenza di ulteriori versamenti per contributi o
+          premi non dedotti, relativi ad altre forme di previdenza integrativa, non è indicato alcun importo al punto 413 della Cer-
+          tificazione Unica 2026.
+
+I contributi versati a forme pensionistiche complementari, comprese quelle istituite negli Stati membri dell’Unione europea e negli Stati
+aderenti all’Accordo sullo spazio economico europeo, e i contributi versati ai sottoconti italiani di PEPP, inclusi quelli esteri, sono deducibili
+dal reddito complessivo per un importo complessivo non superiore a 5.164,57 euro.
+Il limite non si applica ai contribuenti iscritti alle forme pensionistiche per le quali è stato accertato lo squilibrio finanziario e approvato il
+piano di riequilibrio da parte del ministero del Lavoro e della Previdenza sociale, che possono dedurre tutti i contributi versati nell’anno
+d’imposta.
+Per consentire a chi presta l’assistenza fiscale di determinare la deduzione effettivamente spettante, il contribuente deve compilare il rigo
+corrispondente alla forma pensionistica a cui risulta iscritto. Se il contribuente ha aderito a più di un fondo pensione o anche a sottoconti
+di PEPP, versando contributi per i quali è applicabile un diverso limite di deducibilità, deve compilare più di un rigo.
+Rigo E27 - Contributi a deducibilità ordinaria: indicare, entro il limite di 5.164,57 euro, le somme versate alle forme pensionistiche
+complementari relative sia a fondi negoziali sia alle forme pensionistiche individuali e le somme versati ai sottoconti PEPP; nel suddetto
+limite si devono considerare i versamenti a carico del contribuente e del datore di lavoro. Per i contributi versati a fondi negoziali e ai sot-
+toconti PEPP tramite il sostituto di imposta, se nel punto 411 della Certificazione Unica è indicato il codice 1, i dati da indicare sono quelli
+riportati nei punti 412 e 413 della Certificazione Unica. Per i contributi versati ai fondi negoziali, nonché alle forme pensionistiche indivi-
+duali, senza il tramite del sostituto di imposta, si dovrà indicare l’ammontare dei versamenti di cui si richiede la deduzione.
+Dall’anno d’imposta 2018 anche i dipendenti pubblici compilano questo rigo per indicare tutti i contributi versati ai fondi pensione, inclusi
+i fondi negoziali a essi riservati, e i contributi ai sottoconti PEPP.
+In particolare:
+ colonna 1: riportare l’importo dei contributi che il datore di lavoro ha dedotto dall’imponibile, indicato nel punto 412 della Certificazione
+   Unica. Se è stato compilato il punto 421 della Certificazione Unica – previdenza per familiari a carico – la cifra da riportare nella colonna
+   1 è pari alla differenza tra gli importi indicati nei seguenti punti della Certificazione Unica: punto 412 e punto 422 (contributo dedotto
+   dal reddito e riferito alla previdenza complementare per familiari a carico);
+ colonna 2: riportare l’importo degli oneri di previdenza complementare dei quali si chiede la deduzione in dichiarazione:
+   – contributi versati tramite il sostituto di imposta, indicati nel punto 413 della Certificazione Unica. Se è stato compilato il punto 421
+     della Certificazione Unica – previdenza per familiari a carico – la cifra da riportare nella colonna 2 è pari alla differenza tra gli importi
+     indicati nei seguenti punti della Certificazione Unica: punto 413 e punto 423 (contributo non dedotto dal reddito e riferito alla previ-
+     denza complementare per familiari a carico);
+   – somme versate sia ai fondi negoziali e sia alle forme pensionistiche individuali senza il tramite del sostituto di imposta.
+Rigo E28 - Contributi versati da lavoratori di prima occupazione: i lavoratori di prima occupazione, successiva al 1° gennaio 2007,
+oppure i contribuenti che a quella data non avevano una posizione contributiva aperta presso un qualsiasi ente di previdenza obbliga-
+
+
+                                                                          74
+

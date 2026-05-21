@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 2 (Titolo): indicare uno dei seguenti codici:
+‘1’ proprietario del terreno non concesso in affitto;
+‘2’ proprietario del terreno concesso in affitto in regime legale di determinazione del canone (regime vincolistico);
+‘3’ proprietario del terreno concesso in affitto in assenza di regime legale di determinazione del canone (regime di libero mercato);
+‘4’ conduttore del fondo (diverso dal proprietario) o affittuario;
+‘5’ socio di società semplice, in relazione al reddito dominicale e/o agrario imponibile ai fini Irpef attribuito dalla società che non fruisce
+      del regime agevolato previsto per imprenditori agricoli professionali. Il reddito dominicale va indicato in colonna 1 e il reddito agrario
+      va riportato in colonna 3. Non vanno indicati giorni e percentuale di possesso;
+‘6’ partecipante dell’impresa familiare agricola diverso dal titolare. Indicare nella colonna 3 la quota del reddito agrario imputata dall’im-
+      presa familiare. Il partecipante dell’impresa familiare che è anche proprietario del terreno deve riportare, secondo le regole ordinarie,
+      reddito dominicale (colonna 1), giorni e percentuale di possesso;
+‘7’ titolare dell’impresa agricola individuale non in forma di impresa familiare;
+‘10’ socio di società semplice, in relazione al reddito dominicale e agrario non imponibile ai fini Irpef attribuito dalla società. Gli importi
+      vanno indicati rispettivamente nelle colonne 1 e 3. Non vanno indicati giorni e percentuale di possesso;
+‘11’ socio di società semplice, in relazione al reddito dominicale e/o agrario imponibile ai fini Irpef attribuito dalla società che fruisce del
+      regime agevolato previsto per imprenditori agricoli professionali. Il reddito dominicale va indicato in colonna 1 e il reddito agrario va
+      riportato in colonna 3. Non vanno indicati giorni e percentuale di possesso e non va barrata la colonna 10.
+Il reddito dominicale e/o agrario non imponibile ai fini Irpef attribuito per trasparenza al socio IAP dalla società semplice che fruisce del
+regime agevolato previsto per imprenditori agricoli professionali va indicato nel rigo F15 (quadro F).
+Se il proprietario del terreno o il conduttore del fondo è anche il titolare dell’impresa agricola individuale non in forma di impresa familiare,
+può essere indicato indifferentemente il codice 1 o 7, oppure 4 o 7.
+Colonna 4: indicare il periodo di possesso del terreno espresso in giorni (365 se per l’intero anno). Se vengono utilizzati più righi per
+indicare le diverse situazioni relative ad un solo terreno, la somma dei giorni indicati nei singoli righi non può essere superiore a 365.
+Colonna 5: indicare la percentuale di possesso espressa in percentuale (100 se per intero).
+Colonna 6 (Canone di affitto in regime vincolistico): in caso di terreno dato in affitto in regime legale di determinazione del canone
+(regime vincolistico), indicare il canone risultante dal contratto, rapportato al periodo di colonna 4.
+Colonna 7 (Casi particolari): indicare uno dei seguenti codici:
+‘2’ perdita per eventi naturali di almeno il 30 per cento del prodotto ordinario del fondo nell’anno, se il possessore danneggiato ha presentato
+     denuncia all’ufficio del Territorio (ex ufficio tecnico erariale) entro tre mesi dalla data in cui si è verificato o, se la data non è esattamente
+     determinabile, almeno 15 giorni prima dell’inizio del raccolto. In tale situazione i redditi dominicale e agrario sono esclusi dall’Irpef;
+‘3’ terreno in conduzione associata;
+‘4’ terreno dato in affitto per usi agricoli a giovani che non hanno ancora compiuto i quaranta anni, aventi la qualifica di coltivatore diretto
+     o di imprenditore agricolo professionale o che acquisiscano tali qualifiche entro due anni dalla firma del contratto di affitto che deve
+     avere durata uguale o superiore a cinque anni (vedi in Appendice la voce “Agevolazioni imprenditoria giovanile in agricoltura”);
+‘6’ se ricorrono contemporaneamente le condizioni specificate al codice 2 e al codice 4.
+Se nella colonna 7 è presente uno di questi codici, chi presta l’assistenza fiscale riconosce l’agevolazione e lo comunica nel riquadro ri-
+servato ai messaggi del modello 730-3.
+Colonna 8 (Continuazione): se nel corso del 2025 si sono verificate diverse situazioni per uno stesso terreno (variazioni di quote di pos-
+sesso, terreno dato in affitto, acquisto o perdita della qualifica di coltivatore diretto o IAP, ecc.), occorre compilare un rigo per ogni situa-
+zione, indicando nella colonna 4 il relativo periodo. In questi casi, va barrata la casella di colonna 8 per indicare che si tratta dello stesso
+terreno del rigo precedente.
+Se la percentuale di possesso del reddito dominicale è diversa da quella del reddito agrario, ad esempio nell’ipotesi in cui solo una parte
+del terreno è concessa in affitto, nonché in alcune delle ipotesi indicate in Appendice alla voce “Società semplici e imprese familiari in
+agricoltura”, occorre compilare due distinti righi senza barrare la casella di colonna 8.
+Colonna 9 (IMU non dovuta): barrare la casella se il terreno rientra tra le ipotesi di esenzione descritte nel paragrafo “Terreni esenti Imu”.
+In tali casi sul reddito dominicale del terreno sono dovute l’Irpef e le relative addizionali anche se il terreno non è affittato.
+Se i dati del singolo terreno sono esposti su più righi la casella di questa colonna va barrata solo sul primo dei righi compilati, in quanto
+si riferisce all’intero periodo d’imposta.
+Colonna 10 (Coltivatore diretto o IAP): barrare la casella nel caso di coltivatore diretto o di imprenditore agricolo professionale (IAP)
+iscritto nella previdenza agricola. Se tale condizione è riferita solo ad una parte dell’anno è necessario compilare due distinti righi, bar-
+rando la casella “Continuazione” e la casella “Coltivatore diretto o IAP”; quest’ultima solo nel rigo relativo al periodo nel quale si è verificata
+tale condizione.
+Se nell’anno d’imposta si sono verificate diverse situazioni per uno stesso terreno (variazioni di quote di possesso, terreno dato in affitto,
+ecc.), la presente casella va barrata in tutti i righi per i quali sussiste la condizione agevolativa.
+Il familiare del coltivatore diretto titolare di impresa agricola può barrare la casella di colonna 10 se è iscritto alla gestione assistenziale e
+previdenziale agricola in qualità di coltivatore diretto e se appartiene allo stesso nucleo familiare del titolare dell’impresa agricola a cui
+partecipa attivamente.
+Anche per il 2025, i redditi dominicali e agrari dei coltivatori diretti e degli imprenditori agricoli professionali (IAP) iscritti nella previdenza
+agricola, diversi dalle società che hanno esercitato l'opzione di cui all'articolo 1, comma 1093, della legge 27 dicembre 2006, n. 296, con-
+corrono, considerati congiuntamente, alla formazione del reddito complessivo nelle seguenti percentuali:
+a) fino a 10.000 euro, 0 per cento;
+b) oltre 10.000 euro e fino a 15.000 euro, 50 per cento;
+c) oltre 15.000 euro, 100 per cento.
+
+
+
+                                                                         24
+

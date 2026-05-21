@@ -1,0 +1,70 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+da lavoro dipendente. L’opzione è riservata ai lavoratori residenti in determinati comuni italiani situati entro 20 km dal confine svizzero, in
+presenza di specifiche condizioni. La scelta per l’imposta sostitutiva esclude la possibilità di portare in detrazione dal proprio reddito le
+imposte pagate alla Confederazione Elvetica. Per i lavoratori che optano per la misura di tassazione sostitutiva rimangono valide le di-
+sposizioni della legge di bilancio 2024 relativamente al versamento di una quota di compartecipazione al Servizio sanitario nazionale; i
+frontalieri, però, maturano una detrazione dall’imposta sostitutiva pari al 20% di quanto versato.
+Nella colonna 1 (Redditi da lavoro dipendente Svizzera) indicare l’ammontare dei redditi da lavoro dipendente percepito in Svizzera;
+Nella colonna 2 (Imposta assolta in Svizzera) indicare l’ammontare dell’imposta assolta in Svizzera;
+Nella colonna 3 (Contributo detraibile) indicare il contributo, di cui all’art.1, commi da 237 a 239 della legge n. 213 del 2023, detraibile
+dall’imposta sostitutiva nella misura del 20 per cento di quanto versato.
+
+SEZIONE II B - Opzione per l’imposta sostitutiva pensionati esteri
+Nella presente sezione devono essere riportati i dati generali relativi al regime opzionale introdotto dal 1°gennaio 2019 dall’art. 24-ter del
+Tuir per le persone fisiche, titolari dei redditi da pensione erogati da soggetti esteri, che trasferiscono in Italia la propria residenza in uno
+dei comuni appartenenti al territorio del Mezzogiorno, con popolazione non superiore ai 20.000 abitanti situati nelle regioni Sicilia, Cala-
+bria, Sardegna, Campania, Basilicata, Abruzzo, Molise e Puglia o in uno dei comuni di cui agli allegati 1, 2 e 2-bis al decreto-legge 17 ot-
+tobre 2016, n. 189, o in uno dei comuni interessati dagli eventi sismici del 6 aprile 2009, avente comunque una popolazione non superiore
+a 20.000 abitanti.
+I soggetti in possesso dei requisiti sopra esposti possono optare per l’assoggettamento dei redditi di qualunque categoria, prodotti al-
+l’estero, a un’imposta sostitutiva, calcolata in via forfettaria, con aliquota del 7 per cento per ciascuno dei periodi di imposta di validità
+dell’opzione a condizione che non siano stati fiscalmente residenti in Italia nei cinque periodi d’imposta antecedenti a quello in cui l’op-
+zione diviene efficace e che trasferiscano la residenza da Paesi con i quali sono in vigore accordi di cooperazione amministrativa.
+L’opzione per l’imposta sostitutiva è esercitata nella dichiarazione dei redditi relativa al periodo d’imposta in cui viene trasferita la resi-
+denza in Italia ed è efficace a decorrere da tale periodo d’imposta e per i primi nove periodi d’imposta successivi a quello in cui diviene
+efficace.
+
+         Per ulteriori approfondimenti si rinvia alla voce di Appendice “Opzione imposta sostitutiva pensionati esteri”.
+
+
+Rigo M51
+Nel rigo M51 barrare la colonna 1 (Opzione) se si intende esercitare l’opzione prevista dall’art. 24-ter del Tuir.
+Nella colonna 2 (1° anno di esercizio dell’opzione) va indicato l’anno di primo esercizio dell’opzione, ossia l’anno in cui il contribuente
+ha stabilito la residenza in Italia in uno dei comuni appartenenti al territorio delle regioni Sicilia, Calabria, Sardegna, Campania, Basilicata,
+Abruzzo, Molise e Puglia con popolazione non superiore a 20.000 abitanti e in uno dei Comuni con popolazione non superiore a 3.000
+abitanti compresi negli allegati 1, 2 e 2-bis al decreto-legge 17 ottobre 2016, n. 189, convertito, con modificazioni, dalla legge 15 dicembre
+2016, n. 229.
+Nella colonna 3 (Codice comune) indicare il codice del Comune dove si è trasferita la residenza.
+Nelle colonne 4 e 5 (Dichiara l’assenza della residenza in Italia ai sensi dell’art. 2 del Tuir per cinque periodi d’imposta precedenti
+l’inizio di validità dell’opzione) barrare la casella SÌ per attestare l’assenza della residenza fiscale nel territorio dello Stato italiano nei
+cinque periodi di imposta precedenti l’inizio del periodo di validità dell’opzione, ovvero la casella NO nel caso contrario.
+La colonna 6 (Revoca dell’opzione) va barrata se è esercitata la revoca da parte del soggetto. La revoca sarà efficace a partire dall’anno
+d’imposta in relazione al quale è stata effettuata in dichiarazione.
+Rigo M52 - Altra cittadinanza
+Nel rigo M52, nella colonna 1 (Codice Stato estero) e nella colonna 2 (Codice Stato estero), indicare il possesso di altra cittadinanza, in-
+dicando il codice (o i codici) del relativo Stato estero (vedere la tabella “Elenco Paesi e Territori esteri”). In caso di cittadinanza plurima occorre
+indicare i codici dei diversi Stati di cittadinanza.
+Rigo M53
+Nel rigo M53 (sezione denominata “Giurisdizione o giurisdizioni di ultima residenza fiscale”), in colonna 1 (Codice Stato estero)
+e in colonna 2 (Codice Stato estero), indicare il codice della giurisdizione o delle diverse giurisdizioni in cui il contribuente ha avuto l’ul-
+tima residenza fiscale. Nelle ipotesi in cui il contribuente, per effetto delle regole di determinazione della residenza tra i vari Paesi, possa,
+nel periodo antecedente l’esercizio dell’opzione non avere la residenza in alcuno Stato o territorio, indicare il codice della giurisdizione o
+delle diverse giurisdizioni in cui ha avuto l’ultima residenza fiscale.
+L’Agenzia delle entrate trasmette tali informazioni alle autorità fiscali delle giurisdizioni indicate come luogo di ultima residenza fiscale pri-
+ma dell’esercizio di validità dell’opzione.
+Nel caso in cui il contribuente non intenda avvalersi dell’applicazione dell’imposta sostitutiva con riferimento ai redditi prodotti in alcuni
+Stati o territori esteri, indica, nella sezione denominata “Giurisdizioni non ricomprese nell’esercizio dell’opzione”, in colonna 3 (Co-
+dice Stato estero) e in colonna 4 (Codice Stato estero), il codice dello Stato estero delle giurisdizioni per cui non esercita l’opzione. La
+facoltà di non avvalersi dell’applicazione dell’imposta sostitutiva, con riferimento ai redditi prodotti in uno o più Stati o territori esteri, può
+essere esercitata anche nelle dichiarazioni relative ai periodi di imposta successivi a quello di esercizio dell’opzione. Gli Stati o territori
+esteri per i quali il contribuente ha esercitato la facoltà di non avvalersi dell’applicazione del regime di imposta sostitutiva possono essere
+integrati da ulteriori Stati o territori nella dichiarazione dei redditi relativa a uno dei periodi d’imposta successivi a quello della presente di-
+chiarazione.
+Per i redditi prodotti in quei Paesi o territori per i quali il contribuente non ha ritenuto di esercitare l’opzione valgono le ordinarie regole di tas-
+sazione vigenti per le persone fisiche residenti in Italia con eventuale diritto al beneficio del credito d’imposta per le imposte pagate all’estero,
+se spettante. Si precisa, tuttavia, che tale credito d’imposta non è in alcun modo compensabile con l’imposta sostitutiva forfettaria.
+
+
+                                                                         124
+

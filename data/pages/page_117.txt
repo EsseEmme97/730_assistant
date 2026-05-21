@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+‘3’ redditi da fabbricati;
+‘4’ redditi da lavoro dipendente, pensione e assimilati (punto 12 Certificazione Unica 2026);
+‘5’ redditi diversi di cui al quadro D e redditi di cui al quadro M.
+Colonna 2 (Importo): indicare l’ammontare dei redditi prodotti in franchi svizzeri.
+
+14. QUADRO W - Investimenti e attività estere di natura finanziaria o patrimoniale
+SEZIONE I - Dati relativi agli investimenti e alle attività
+Il quadro W deve essere compilato dalle persone fisiche residenti in Italia che detengono investimenti all’estero e attività estere di natura
+finanziaria a titolo di proprietà o di altro diritto reale indipendentemente dalle modalità della loro acquisizione per l’adempimento degli ob-
+blighi di comunicazione previsti (cd “monitoraggio fiscale”) ed anche per le cripto-attività detenute attraverso "portafogli", "conti digitali" o
+altri sistemi di archiviazione o conservazione.
+Il quadro W va compilato anche per determinare le seguenti imposte correlate al possesso degli investimenti e attività estere:
+ Imposta sul valore degli immobili all’estero (IVIE);
+ Imposta sul valore dei prodotti finanziari dei conti correnti e dei libretti di risparmio detenuti all’estero (IVAFE);
+ Imposta sostitutiva sul valore delle cripto-attività.
+IL MONITORAGGIO FISCALE
+L’obbligo di comunicazione ai fini del monitoraggio fiscale prevede che nel quadro W sia indicata la consistenza degli investimenti
+e delle attività detenute all’estero nel periodo d’imposta; questo obbligo sussiste anche se il contribuente nel corso del periodo d’imposta
+ha totalmente disinvestito.
+L’obbligo di monitoraggio non sussiste per i depositi e conti correnti bancari costituiti all’estero il cui valore massimo complessivo raggiunto
+nel corso del periodo d’imposta non sia superiore a 15.000 euro, ma il quadro W va compilato anche in tali casi qualora sia dovuta l’IVAFE.
+Il quadro W non va compilato per le attività finanziarie e patrimoniali affidate in gestione o in amministrazione agli intermediari residenti
+e per i contratti comunque conclusi attraverso il loro intervento, qualora i flussi finanziari e i redditi derivanti da tali attività e contratti siano
+stati assoggettati a ritenuta o imposta sostitutiva dagli intermediari stessi.
+Se i prodotti finanziari o patrimoniali sono in comunione o cointestati, l’obbligo di compilazione del quadro W è a carico di ciascun soggetto
+intestatario con riferimento all’intero valore delle attività e con l’indicazione della percentuale di possesso.
+Sono tenuti agli obblighi di monitoraggio non solo i titolari delle attività detenute all’estero, ma anche coloro che ne hanno la disponibilità
+o la possibilità di movimentazione (come, ad esempio, la delega al prelievo su un conto corrente estero).
+Inoltre, sono tenute all’obbligo di monitoraggio fiscale anche le persone fisiche che, pur non essendo possessori diretti degli investimenti
+esteri e delle attività estere di natura finanziaria, siano “titolari effettivi” come definito dalla normativa antiriciclaggio.
+GLI INVESTIMENTI
+Gli investimenti sono i beni patrimoniali collocati all’estero e che sono suscettibili di produrre reddito imponibile in Italia.
+Questi beni vanno sempre indicati nel presente quadro indipendentemente dalla effettiva produzione di redditi imponibili nel periodo d’im-
+posta (ad esempio, gli immobili esteri, gli oggetti preziosi all’estero anche se custoditi in cassette di sicurezza, oppure le imbarcazioni
+iscritte nei pubblici registri esteri).
+Vanno altresì indicate le attività patrimoniali detenute per il tramite di soggetti localizzati in Paesi diversi da quelli collaborativi nonché in
+entità giuridiche italiane o estere, diverse dalle società, qualora il contribuente risulti essere “titolare effettivo”.
+Sono considerati “detenuti all’estero”, ai fini del monitoraggio, gli immobili ubicati in Italia posseduti per il tramite fiduciarie estere o di un
+soggetto interposto residente all’estero.
+LE ATTIVITÀ ESTERE DI NATURA FINANZIARIA
+Le attività estere di natura finanziaria sono quelle attività da cui derivano redditi di capitale o redditi diversi di natura finanziaria di fonte
+estera.
+Queste attività vanno sempre indicate nel presente quadro in quanto di per sé produttive di redditi di fonte estera imponibili in Italia (ad
+esempio, le attività i cui redditi sono corrisposti da soggetti non residenti, tra cui, le partecipazioni al capitale o al patrimonio di soggetti
+non residenti, le obbligazioni estere, gli investimenti e i metalli preziosi detenuti all’estero).
+
+          Per ulteriori informazioni relative ai dati da inserire nel presente quadro, si rinvia alle istruzioni concernenti il quadro
+          RW del Modello REDDITI PF 2026.
+
+MODALITÀ DICHIARATIVE
+Il contribuente dovrà compilare il quadro W per assolvere sia agli obblighi di monitoraggio fiscale che per il calcolo delle imposte dovute
+(IVIE, IVAFE e imposta sul valore delle cripto-attività). In caso sia richiesto di assolvere ai soli obblighi di monitoraggio, va barrata la co-
+lonna 16 e le caselle relative alla liquidazione delle imposte non dovranno essere compilate.
+Considerato che il quadro riguarda la rilevazione delle attività finanziarie e investimenti all’estero detenuti nel periodo d’imposta, occorre
+compilare il quadro anche se l’investimento non è più posseduto al termine del periodo d’imposta (ad esempio nel caso di un conto cor-
+rente all’estero chiuso nel corso del 2025).
+Per gli importi in valuta estera il contribuente deve indicare il controvalore in euro utilizzando il cambio indicato nel provvedimento del Di-
+rettore dell’Agenzia emanato ai fini dell’individuazione dei cambi medi mensili agli effetti delle norme contenute nei titoli I e II del Tuir.
+Gli obblighi dichiarativi non sussistono per gli immobili situati all’estero per i quali non siano intervenute variazioni nel corso del periodo
+d’imposta, fatti salvi i versamenti dovuti relativi all’IVIE. Ai soli fini della corretta determinazione dell’IVIE complessivamente dovuta, in ca-
+so di variazioni intervenute anche per un solo immobile, il quadro va compilato con l’indicazione di tutti gli immobili situati all’estero com-
+presi quelli non variati.
+
+
+                                                                         117
+

@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+La detrazione spetta nella misura del 19 per cento e alle medesime condizioni previste per la detrazione degli interessi per mutui ipotecari
+per l’acquisto di abitazione principale di cui al rigo E7 a cui si rinvia.
+Colonna 1 (Data stipula leasing): indicare la data di stipula del contratto di locazione finanziaria dell’immobile da adibire ad abitazione
+principale.
+Colonna 2 (Numero anno): indicare il numero di anno per cui si fruisce dell’agevolazione. Per l’anno d’imposta 2020 indicare il numero 5 6.
+Colonna 3 (Importo canone di leasing): indicare l’ammontare dei canoni di leasing pagati nel 2025. L’importo dei canoni di leasing non
+può superare:
+ il limite di 8.000 euro annui se alla data di stipula del contratto di leasing il contribuente aveva meno di 35 anni;
+ il limite di 4.000 euro annui se a tale data il contribuente aveva un’età uguale o superiore a 35 anni.
+Colonna 4 (Prezzo di riscatto): indicare l’importo del prezzo di riscatto pagato nel 2025 per acquistare la proprietà dell’immobile da adi-
+bire ad abitazione principale oggetto del contratto di locazione finanziaria. Il prezzo di riscatto non può superare:
+ il limite di 20.000 euro se alla data di stipula del contratto di leasing il contribuente aveva meno di 35 anni;
+ il limite di 10.000 euro se a tale data il contribuente aveva un’età uguale o superiore a 35 anni.
+
+SEZIONE II - Spese e oneri per i quali spetta la deduzione dal reddito complessivo
+In questa sezione vanno indicate:
+ le spese e gli oneri per i quali è prevista la deduzione dal reddito complessivo;
+ le somme tassate dal datore di lavoro, ma che non avrebbero dovuto essere conteggiate tra i redditi di lavoro dipendente e assimilati.
+
+          In questa sezione non vanno riportati gli oneri e le spese già considerati dal datore di lavoro nella determinazione del
+          reddito di lavoro dipendente o assimilato. L’ammontare totale di questi oneri è indicato nel punto 431 della Certifica-
+          zione Unica. Nei punti da 432 a 437 della Certificazione Unica sono fornite le informazioni di dettaglio in merito al tipo
+          di onere e al relativo ammontare già considerato dal datore di lavoro. Per quanto riguarda gli oneri deducibili certificati
+          ai punti 411 e seguenti della Certificazione Unica, vedi le istruzioni dei righi da E27 a E30.
+
+Rigo E21 - Contributi previdenziali e assistenziali
+Indicare l’importo dei contributi previdenziali e assistenziali obbligatori e volontari versati all’ente pensionistico di appartenenza. La de-
+duzione spetta anche se gli oneri sono stati sostenuti per i familiari fiscalmente a carico.
+Rientrano tra queste spese anche:
+ i contributi agricoli unificati versati all’Inps – Gestione ex Scau – per costituire la propria posizione previdenziale e assistenziale (è in-
+  deducibile la parte dei contributi che si riferisce ai lavoratori dipendenti);
+ i contributi versati per l’assicurazione obbligatoria Inail contro gli infortuni domestici (c.d. assicurazione casalinghe);
+ i contributi previdenziali e assistenziali versati facoltativamente all’ente pensionistico di appartenenza, compresi quelli per la ricongiun-
+  zione di periodi assicurativi, per il riscatto degli anni di laurea e degli anni di frequenza degli ITS Academy (sia ai fini pensionistici sia
+  ai fini della buonuscita), per la prosecuzione volontaria e per il cosiddetto “fondo casalinghe”.
+Rigo E22 - Assegno periodico corrisposto al coniuge
+Colonna 1: indicare il codice fiscale del coniuge al quale sono stati corrisposti gli assegni periodici.
+Colonna 2: indicare gli assegni periodici, compresi gli importi stabiliti a titolo di spese per il canone di locazione e spese condominiali,
+disposti dal giudice (c.d. “contributo casa”) corrisposti al coniuge, anche se residente all’estero in seguito alla separazione legale ed ef-
+fettiva o allo scioglimento o annullamento o alla cessazione degli effetti civili del matrimonio come indicato nel provvedimento dell’autorità
+giudiziaria. Nell’importo non devono essere considerati gli assegni destinati al mantenimento dei figli. Se il provvedimento non distingue
+la quota per l’assegno periodico destinata al coniuge da quella per il mantenimento dei figli, l’assegno si considera destinato al coniuge
+per metà del suo ammontare. Inoltre, non sono deducibili le somme corrisposte in un’unica soluzione al coniuge separato.
+Rigo E23 - Contributi per gli addetti ai servizi domestici e familiari: indicare i contributi previdenziali e assistenziali versati per gli ad-
+detti ai servizi domestici e all’assistenza personale o familiare (es. colf, baby-sitter e assistenti delle persone anziane), per la parte a carico
+del datore di lavoro. Non possono essere indicate le spese sostenute nel 2025 che nello stesso anno sono state rimborsate dal datore di
+lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi di beni e servizi non soggetti a tassazione - art. 51 Tuir”
+(punti da 701 a 706) della Certificazione Unica con il codice onere 3.
+L’importo massimo deducibile è di 1.549,37 euro.
+Rigo E24 - Contributi ed erogazioni a favore di istituzioni religiose: indicare le erogazioni liberali in denaro a favore delle seguenti
+istituzioni religiose:
+ Istituto centrale per il sostentamento del clero della Chiesa cattolica italiana;
+ Unione italiana delle Chiese cristiane avventiste del 7° giorno, per il sostentamento dei ministri di culto e dei missionari e specifiche
+   esigenze di culto e di evangelizzazione;
+ Ente morale Assemblee di Dio in Italia, per il sostentamento dei ministri di culto e per esigenze di culto, di cura delle anime e di ammi-
+   nistrazione ecclesiastica;
+ Chiesa Evangelica Valdese, Unione delle Chiese metodiste e valdesi per fini di culto, istruzione e beneficenza che le sono propri e per
+   gli stessi fini delle Chiese e degli enti che fanno parte dell’ordinamento valdese;
+ Unione Cristiana Evangelica Battista d’Italia per fini di culto, istruzione e beneficenza che le sono propri e per gli stessi fini delle Chiese
+   e degli enti che fanno parte dell’Unione;
+ Chiesa Evangelica Luterana in Italia e Comunità a essa collegate per fini di sostentamento dei ministri di culto e per specifiche esigenze
+   di culto e di evangelizzazione;
+
+
+                                                                       71
+

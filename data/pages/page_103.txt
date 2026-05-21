@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo F4 - Eccedenze che risultano da dichiarazioni integrative a favore presentate oltre l’anno successivo
+Il rigo è compilato dai soggetti che, nel corso del 2025, hanno presentato una o più dichiarazioni integrative a favore oltre il termine previsto
+per la presentazione della dichiarazione relativa al periodo d’imposta successivo a quello di riferimento della dichiarazione integrativa.
+L’eccedenza a credito (derivante da minor debito o da maggiore credito), non già chiesta a rimborso e risultante dalle dichiarazioni inte-
+grative a favore ultrannuali, deve essere indicata nella dichiarazione relativa al periodo d’imposta in cui è presentata la dichiarazione in-
+tegrativa a favore.
+Ad esempio, il rigo può essere utilizzato dai contribuenti che nel corso del 2025 hanno presentato una dichiarazione integrativa a favore
+per l’anno d’imposta 2020 utilizzando il modello REDDITI Persone fisiche 2021. L’eccedenza di credito, risultante da tale dichiarazione,
+non chiesta a rimborso, va indicata nel modello 730/2026 o nel modello REDDITI Persone fisiche 2026.
+Tale eccedenza concorre alla liquidazione della corrispondente imposta, a debito o a credito, risultante dalla presente dichiarazione.
+
+          L’eventuale eccedenza a credito risultante dalle dichiarazioni integrative presentate nel corso del 2025 per l’anno d’im-
+          posta 2024 va indicata nel rigo F3.
+
+          Nelle colonne 2, 3, 4, 6, 8 e 9 va indicato solo l’importo corrispondente al maggior credito o al minor debito, non già
+          chiesto a rimborso, risultante dalla dichiarazione integrativa ultrannuale.
+
+Colonna 1: indicare l’anno d’imposta (2019, 2020, 2021, 2022 e 2023) per cui nel corso del 2025 è stata presentata la dichiarazione in-
+tegrativa a favore.
+Colonna 2: riportare l’eventuale eccedenza a credito Irpef risultante dalla dichiarazione integrativa presentata nel corso del 2025 e re-
+lativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+Colonna 3: riportare l’eventuale eccedenza a credito d’imposta sostitutiva sui redditi di natura finanziaria risultante dalla dichiara-
+zione integrativa presentata nel corso del 2025 e relativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+Colonna 4: riportare l’eventuale eccedenza a credito di cedolare secca risultante dalla dichiarazione integrativa presentata nel corso
+del 2025 e relativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+Colonna 5: indicare il codice regione relativo al domicilio 1° gennaio dell’anno indicato in colonna 1. Questa indicazione è obbligatoria
+solo se sono compilate le successive colonne di questo rigo. Per il codice regione vedere in Appendice la voce “Tabella Codici Regione”.
+Colonna 6: riportare l’eventuale eccedenza a credito di addizionale regionale all’Irpef risultante dalla dichiarazione integrativa pre-
+sentata nel corso del 2025 e relativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+Colonna 7: indicare il codice Comune relativo al domicilio fiscale al 1° gennaio dell’anno indicato in colonna 1. Questa indicazione è ob-
+bligatoria solo se sono compilate le successive colonne di questo rigo. Per il codice comune vedere dopo l’Appendice l’elenco dei “Codici
+Catastali Comunali”.
+Colonna 8: riportare l’eventuale eccedenza a credito di addizionale comunale all’Irpef risultante dalla dichiarazione integrativa pre-
+sentata nel corso del 2025 e relativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+Colonna 9: riportare l’eventuale eccedenza a credito d’imposta sostitutiva sulla produttività risultante dalla dichiarazione integrativa
+presentata nel corso del 2025 e relativa al periodo d’imposta indicato in colonna 1.
+Nel caso in cui, nel corso del 2025, siano state presentate più dichiarazione integrative a favore relative a differenti periodi d’imposta oc-
+corre compilare un distinto rigo per ciascun periodo d’imposta.
+
+SEZIONE IV - Ritenute e acconti sospesi per eventi eccezionali
+Rigo F5: indicare le ritenute e gli acconti sospesi per effetto delle disposizioni emanate a seguito di eventi eccezionali.
+Colonna 1: indicare il codice dell’evento riportato in Appendice alla voce “Eventi eccezionali”, per il quale si è usufruito della sospensione
+delle ritenute e/o degli acconti che vanno indicati nelle colonne successive.
+Colonna 2: indicare le ritenute e gli acconti Irpef sospesi, risultanti dai punti 30 e 131 della Certificazione Unica 2026 (punto 331 per gli
+acconti Irpef sospesi del coniuge) e 500 per i redditi da lavori socialmente utili.
+Colonna 3: indicare l’addizionale regionale all’Irpef sospesa, risultante dal punto 31 della Certificazione Unica 2026 e 501 per i redditi da
+lavori socialmente utili.
+Colonna 4: indicare l’addizionale comunale all’Irpef sospesa (saldo e acconto), risultante dai punti 33, 34 e 132 della Certificazione Unica
+2026 (punto 332 per l’acconto dell’addizionale comunale all’Irpef sospeso del coniuge).
+Colonna 5: indicare l’imposta sostitutiva per premi di risultato sospesa, risultante ai punti 577 e 597 della Certificazione Unica 2026.
+Colonna 6: indicare l’acconto della cedolare secca sospeso, risultante dal punto 133 della Certificazione Unica 2026 (punto 333 per il
+coniuge).
+
+
+                                                                      103
+

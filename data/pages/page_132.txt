@@ -1,0 +1,72 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+SEZIONE IX - Partecipazioni rivalutate
+Nei righi T116 e T117 vanno indicati i dati relativi alla rideterminazione del valore delle partecipazioni, quote o diritti negoziate o non ne-
+goziate nei mercati regolamentati, ai sensi dell’art. 2 del decreto-legge 24 dicembre 2002, n. 282 e successive modificazioni secondo le
+disposizioni previste dall’art. 5, legge n. 448 del 2001.
+Possono essere oggetto di rivalutazione i valori delle partecipazioni, quote o diritti non negoziate nei mercati regolamentati ovvero delle
+partecipazioni quotate, possedute alla data del 1° gennaio 2025, per i quali il valore di acquisto è stato rideterminato con perizia giurata
+di stima redatta entro il 30 novembre 2025.
+Il versamento dell’imposta sostitutiva, del 18 per cento per le partecipazioni qualificate e per le partecipazioni non qualificate, andava ef-
+fettuato entro il 30 novembre 2025 in un’unica soluzione oppure rateizzato fino ad un massimo di tre rate annuali di pari importo, a de-
+correre dalla medesima data. Sull’importo delle rate successive alla prima sono dovuti gli interessi nella misura del 3 per cento annuo da
+versare contestualmente a ciascuna rata.
+Per i titoli, le quote o i diritti negoziati nei mercati regolamentati o nei sistemi multilaterali di negoziazione, posseduti alla data del 1° gen-
+naio 2025, può essere assunto, in luogo del costo o valore di acquisto, il valore normale determinato ai sensi dell’art. 9, comma 4, lett.
+a), del Tuir, con riferimento al mese di dicembre 2024, a condizione che il predetto valore sia assoggettato alla medesima imposta sosti-
+tutiva prevista per le partecipazioni non negoziate.
+I soggetti che si avvalgono della rideterminazione del valore delle partecipazioni possono scomputare dall’imposta sostitutiva dovuta l’im-
+posta eventualmente già versata in occasione di precedenti procedure di rideterminazione effettuate con riferimento alle medesime par-
+tecipazioni, sempreché non abbiano già presentato istanza di rimborso.
+In caso di versamento rateale la rata è determinata scomputando dall’imposta dovuta quanto già versato e dividendo il risultato per il nu-
+mero delle rate.
+Nel caso di versamento cumulativo dell’imposta sostitutiva con riferimento a più partecipazioni, quote o diritti va distintamente indicato il
+valore della singola partecipazione, quota o diritto, con la corrispondente imposta sostitutiva dovuta su ciascuno di essi. A tal fine, qualora
+necessario, possono essere utilizzati ulteriori moduli del quadro T. In particolare, indicare:
+ nella colonna 1 (Valore della produzione), il valore rivalutato risultante dalla perizia giurata di stima o, per i titoli, le quote o i diritti ne-
+   goziati nei mercati regolamentati o nei sistemi multilaterali di negoziazione, il valore normale;
+ nella colonna 2 (Imposta dovuta), l’imposta sostitutiva dovuta;
+ nella colonna 3 (Imposta versata) l’imposta eventualmente già versata in occasione di precedenti procedure di rideterminazione effet-
+   tuate con riferimento ai medesimi beni che può essere scomputata dall’imposta sostitutiva dovuta relativa alla nuova rideterminazione;
+ nella colonna 4 (Imposta da versare), l’imposta da versare pari all’importo della differenza tra l’imposta di colonna 2 e quella di co-
+   lonna 3; qualora il risultato sia negativo il campo non va compilato;
+ nella colonna 5 (Rateizzazione), va barrata la casella se l’importo dell’imposta sostitutiva da versare di colonna 4 è stato rateizzato;
+ nella colonna 6 (Versamento cumulativo), va barrata la casella se l’importo dell’imposta sostitutiva da versare indicata nella colonna
+   4 è parte di un versamento cumulativo.
+
+SEZIONE X - CRIPTO-ATTIVITA’: VALUTAZIONE AL VALORE NORMALE
+Nei righi T118 e T119 devono essere indicati i dati relativi alla rideterminazione del valore di ciascuna cripto-attività posseduta alla data
+del 1° gennaio 2025 per la quale può essere assunto, ai fini della determinazione delle plusvalenze e delle minusvalenze di cui alla lett.
+c-sexies) del comma 1 dell’art. 67 del TUIR, in luogo del costo o del valore di acquisto, il valore a tale data, determinato ai sensi dell’art.
+9 del TUIR, a condizione che il predetto valore sia assoggettato a un’imposta sostitutiva delle imposte sui redditi nella misura del 18 per
+cento.
+Il versamento dell’imposta sostitutiva andava effettuato entro il 30 novembre 2025, in un’unica soluzione oppure rateizzato fino ad un
+massimo di tre rate annuali di pari importo, a decorrere dalla medesima data.
+Sull’importo delle rate successive alla prima sono dovuti gli interessi nella misura del 3 per cento annuo, da versare contestualmente a
+ciascuna rata (art. 1, commi da 26 a 29 della legge 30 dicembre 2024, n. 207).
+Nel caso di versamento cumulativo dell’imposta sostitutiva con riferimento a più cripto-attività deve essere distintamente indicato il valore
+della singola cripto-attività, con la corrispondente imposta sostitutiva dovuta su ciascuna di esse.
+A tal fine, qualora necessario, possono essere utilizzati ulteriori moduli del quadro T
+Per la compilazione dei righi, indicare:
+ nella colonna 1, il valore della cripto-attività determinato ai sensi dell’art. 9 del TUIR;
+ nella colonna 2, l’imposta sostitutiva dovuta del 18 per cento calcolata sull’importo di colonna 1.
+Inoltre, la casella di colonna 3 deve essere barrata se l’importo dell’imposta sostitutiva da versare di colonna
+2 è rateizzato; mentre la casella di colonna 4 deve essere barrata se l’importo dell’imposta sostitutiva da versare di colonna 2 è parte di
+un versamento cumulativo.
+
+17. QUADRO K - Comunicazione dell’amministratore di condominio
+Il quadro K deve essere utilizzato dagli amministratori di condominio negli edifici, in carica al 31 dicembre 2025, per effettuare i seguenti
+adempimenti:
+1) comunicazione dei dati identificativi del condominio oggetto di interventi di recupero del patrimonio edilizio realizzati sulle parti comuni
+    condominiali;
+2) comunicazione annuale all’Anagrafe Tributaria dell’importo complessivo dei beni e servizi acquistati dal condominio nell’anno solare
+    e dei dati identificativi dei relativi fornitori (art. 7, comma 8-bis, del D.P.R. 29 settembre 1973, n. 605).
+Qualora sia necessario compilare più quadri in relazione ad uno stesso condominio i dati identificativi del condominio devono essere ri-
+portati su tutti i quadri.
+In presenza di più condomìni amministrati devono essere compilati distinti quadri per ciascun condominio.
+In ogni caso, tutti i quadri compilati, sia che attengano a uno o più condomìni, devono essere numerati, utilizzando il campo “Mod. N.”,
+con un’unica numerazione progressiva.
+
+
+                                                                        132
+

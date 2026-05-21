@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ nella colonna 2 l’anno in cui è stata sostenuta la spesa;
+ nella colonna 3 la spesa sostenuta;
+ nella colonna 4, se in colonna 2 è indicato l’anno 2023 e in colonna 1 è stato indicato il codice ‘3’, ‘4’ o ‘5’, indicare il codice ‘1’ se si
+   applica la percentuale di detrazione del 110 per cento, indicare il codice ‘2’, se si applica la percentuale di detrazione del 90 per cento.
+   Se in colonna 2 è indicato l’anno 2024 e in colonna 1 è stato indicato il codice ‘3’, ‘4’ o ‘5’, indicare il codice ‘1’ se si applica la percentuale
+   di detrazione del 110 per cento, indicare il codice ‘3’, se si applica la percentuale di detrazione del 70 per cento. Se in colonna 2 è indicato
+   l’anno 2025 e in colonna 1 è stato indicato il codice ‘3’, ‘4’ o ‘5’, indicare il codice ‘1’ se si applica la percentuale di detrazione del 110 per
+   cento, indicare il codice ‘4’, se si applica la percentuale di detrazione del 65 per cento;
+ nella colonna 5, se in colonna 2 è indicato l’anno 2022 e in colonna 1 è stato indicato il codice ‘3’ o il codice ‘4’ o il codice ‘5’, indicare
+   il numero della rata che il contribuente utilizza per il 2025.
+Su opzione del contribuente, per le spese sostenute nel 2022, era possibile ripartire la spesa in dieci quote annuali di pari importo a con-
+dizione che la menzionata spesa non fosse già stata indicata nel 730/2023 o nel modello REDDITI PF 2023. L’opzione si intende esercitata
+con l’indicazione del numero ‘3’ in questa colonna e dell’anno ‘2022’ nella colonna ‘2’.
+ colonna 5A, barrare la casella in caso di opzione per la ripartizione in dieci quote annuali di pari importo delle spese per l’acquisto e
+   posa in opera di strutture di ricarica dei veicoli alimentati ad energia elettrica sostenute dal 1° gennaio 2023 al 31 dicembre 2023 e in-
+   dicate con i codici ‘3’, ‘4’ o ‘5’.
+Tale facoltà poteva essere esercitata – su opzione irrevocabile del contribuente –- tramite una dichiarazione dei redditi integrativa di quella
+presentata per il periodo d’imposta 2023, da presentare entro il termine stabilito per la presentazione della dichiarazione dei redditi rela-
+tiva al periodo d’imposta 2024.
+Se dalla dichiarazione integrativa emergeva una maggiore imposta dovuta, quest’ultima era versata, senza applicazione di sanzioni e in-
+teressi, entro il termine per il versamento del saldo delle imposte sui redditi relative al periodo d’imposta 2024.
+I codici che identificano le spese per le quali spetta la detrazione del 50 per cento sono i seguenti:
+‘1’ per il riscatto di periodi non coperti da contribuzione (c.d. “pace contributiva”). Possono fruire del riscatto dei periodi non coperti
+     da contribuzione coloro che al 31 dicembre 1995 non avevano anzianità contributiva. La detrazione spetta anche ai superstiti dell’as-
+     sicurato o dai suoi parenti ed affini entro il secondo grado che hanno presentato domanda e sostenuto l’onere per conto dell’assicurato
+     stesso. La detrazione spetta sull’ammontare effettivamente versato nel corso dell’anno d’imposta ed è ripartita in 5 rate di pari importo.
+     Non può essere indicata la spesa sostenuta nel 2025 che nello stesso anno è stata fruita in sostituzione delle retribuzioni premiali e
+     indicata nel punto 582 e/o 602 della Certificazione Unica 2026.
+     Non possono essere indicate in questo rigo le somme per cui spetta la detrazione prevista per gli inoccupati (Righi da E8 a E10, codice
+     32) o per cui spetta la deduzione dal reddito complessivo (rigo E21);
+‘2’ per l’acquisto e posa in opera di strutture di ricarica dei veicoli alimentati ad energia elettrica. La detrazione spetta per le spese
+     sostenute dal 1° marzo 2019 al 31 dicembre 2021, relative all’acquisto e alla posa in opera di infrastrutture di ricarica dei veicoli ali-
+     mentati ad energia elettrica, ivi inclusi i costi iniziali per la richiesta di potenza addizionale fino ad un massimo di 7 kW, incluse le opere
+     strettamente funzionali alla realizzazione dell’intervento. Deve trattarsi di infrastrutture dotate di uno o più punti di ricarica di potenza
+     standard e non accessibili al pubblico. Le spese devono essere di ammontare non superiore a 3.000 euro e la detrazione è ripartita
+     in 10 rate di pari importo. Possono beneficiare della detrazione i contribuenti che sostengono le spese per gli interventi agevolabili, se
+     le spese sono rimaste a loro carico, e possiedono o detengono l’immobile o l’area in base ad un titolo idoneo. La detrazione si applica
+     anche alle spese documentate rimaste a carico del contribuente, per l’acquisto e la posa in opera di infrastrutture di ricarica sulle parti
+     comuni degli edifici condominiali.
+     I pagamenti sono effettuati dai contribuenti con bonifico bancario o postale ovvero con altri mezzi di pagamento tracciabili quali, ad
+     esempio, carte di debito, di credito e prepagate, assegni bancari e circolari. Tali modalità di pagamento non sono richieste per i ver-
+     samenti da effettuarsi con modalità obbligate in favore di pubbliche amministrazioni. Il contribuente è tenuto a conservare ed esibire,
+     previa richiesta degli uffici finanziari, le fatture, le ricevute fiscali, la ricevuta del bonifico e altra idonea documentazione comprovante
+     le spese effettivamente sostenute.
+I codici che identificano le spese per le quali spetta la detrazione del Superbonus sono i seguenti:
+‘3’ per l’acquisto e posa in opera di strutture di ricarica dei veicoli alimentati ad energia elettrica eseguite congiuntamente agli in-
+      terventi Superbonus. Questo codice va utilizzato esclusivamente per le spese sostenute dal 2021, riferite ai lavori iniziati dal 1° luglio
+      2020 al 31 dicembre 2020 e proseguiti negli anni successivi, congiuntamente a uno degli interventi c.d. trainanti e individuati con i
+      codici ‘30’, ‘31’, ‘32’ e ‘33’ della sezione IV. In tal caso la detrazione è ripartita in 5 quote annuali. Per le spese sostenute dal 1° gen-
+      naio 2022 al 31 dicembre 2023 la detrazione va ripartita in 4 quote annuali. Per le spese sostenute a partire dal 1° gennaio 2024 la
+      detrazione va ripartita in 10 quote annuali. Per ulteriori informazioni vedere le istruzioni alla sezione IV, dedicata alle spese per in-
+      terventi finalizzati al risparmio energetico, e le voci d’appendice “Superbonus”;
+‘4’ per l’acquisto e posa in opera di strutture di ricarica dei veicoli alimentati ad energia elettrica in edifici unifamiliari eseguite con-
+      giuntamente agli interventi Superbonus. Questo codice va utilizzato esclusivamente per le spese sostenute dal 1° gennaio 2021
+      congiuntamente a uno degli interventi c.d. trainanti e individuati con i codici ‘30’, ‘31’, ‘32’ e ‘33’ della sezione IV per gli interventi su
+      edifici unifamiliari o per le unità immobiliari situate all’interno di edifici plurifamiliari che siano funzionalmente indipendenti e dispongano
+      di uno o più accessi autonomi dall’esterno. In tal caso la detrazione è ripartita in 5 quote annuali e il limite di spesa è pari a 2.000 euro.
+      Per ulteriori informazioni vedere le istruzioni alla sezione IV, dedicata alle spese per interventi finalizzati al risparmio energetico, e le
+      voci d’appendice “Superbonus”. Per le spese sostenute dal 1° gennaio 2022 al 31 dicembre 2023 la detrazione va ripartita in 4 quote
+      annuali. Per le spese sostenute a partire dal 1° gennaio 2024 la detrazione va ripartita in 10 quote annuali;
+‘5’ per l’acquisto e posa in opera di strutture di ricarica dei veicoli alimentati ad energia elettrica in edifici plurifamiliari o condo-
+      mini eseguite congiuntamente agli interventi Superbonus. Questo codice va utilizzato esclusivamente per le spese sostenute dal
+      1° gennaio 2021 congiuntamente a uno degli interventi c.d. trainanti e individuati con i codici ‘30’, ‘31’, ‘32’ e ‘33’ della sezione IV
+
+
+                                                                         88
+

@@ -1,0 +1,68 @@
+                                   MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+In presenza di una Certificazione Unica così compilata:
+ punto 718 della CU con il codice “2”;
+ punto 724 della Cu non compilato;
+ punto 725 della CU compilato
+si configura l’ipotesi nella quale il sostituto d’imposta ha erogato la somma che non ha concorso al reddito (art. 1, comma 4, legge bilancio
+2025) risultata successivamente non spettante ma non recuperata in sede di conguaglio.
+In questo caso, il codice indicato al punto 718 deve essere riportato nel campo 5 del rigo C14, seguendo le istruzioni riportate in questo
+paragrafo, mentre l'importo indicato nel punto 725 deve essere riportato in colonna 2 del rigo F11 con codice “1” in colonna 1.
+Presenza di più Certificazioni
+1) In presenza di più modelli di Certificazione Unica non conguagliati:
+    nella colonna 1 va riportato il codice 1 se in almeno in uno dei modelli di Certificazione Unica è indicato il codice 1 nel punto 390.
+      Nella colonna 1 va invece indicato il codice 2 se in tutti i modelli di Certificazione Unica è indicato il codice 2 nel punto 390;
+    nella colonna 2 va riportata la somma degli importi indicati nel punto 391 dei modelli di Certificazione Unica non conguagliati;
+    nella colonna 3 va riportata la somma degli importi indicati nel punto 463 della Certificazione Unica se nel punto 462 è indicato il
+      codice ‘2’ o ‘15’;
+    nella colonna 4 va riportata la somma degli importi indicati nel punto 463 della Certificazione Unica se nel punto 462 è indicato il
+      codice ‘4’ o ’6’ o ‘8’ o ‘9’ o ‘13’ o ‘14’ o ‘16’ o ‘17’;
+    nella colonna 5 va riportato il codice 1 se in almeno in uno dei modelli di Certificazione Unica è indicato il codice 1 nel punto 718.
+      Nella colonna 5 va invece indicato il codice 2 se in tutti i modelli di Certificazione Unica è indicato il codice 2 nel punto 718;
+    nella colonna 6 va riportata la somma degli importi indicati nel punto 719 dei modelli di Certificazione Unica non conguagliati;
+    nella colonna 7 va riportata la somma degli importi indicati nel punto 720 dei modelli di Certificazione Unica non conguagliati;
+    nella colonna 8 riportare la somma dei giorni indicati nel punto 721 dei modelli di Certificazione Unica non conguagliati, tenendo
+      conto che quelli compresi in periodi contemporanei devono essere considerati una volta sola.
+    nella colonna 9 va riportato il codice 1 se in almeno in uno dei modelli di Certificazione Unica è indicato il codice 1 nel punto 724.
+      Nella colonna 9 va invece indicato il codice 2 se in tutti i modelli di Certificazione Unica è indicato il codice 2 nel punto 724;
+    nella colonna 10 va riportata la somma degli importi indicati nel punto 725 dei modelli di Certificazione Unica non conguagliati.
+2) In presenza di una Certificazione Unica che conguaglia tutti i precedenti modelli di Certificazione Unica, nelle colonne da 1 a
+   10 vanno riportati esclusivamente i dati indicati nella Certificazione rilasciata dal sostituto che ha effettuato il conguaglio (punti 390,
+   391, 462 e 463 e punti da 718 a 721, 724 e 725). Nelle colonne 3 e 4 vanno riportati esclusivamente i dati indicati nella Certificazione
+   rilasciata dal sostituto d’imposta che ha effettuato il conguaglio.
+3) In presenza di una Certificazione Unica che conguaglia solo alcuni modelli di Certificazione Unica, per la compilazione delle co-
+   lonne da 1 a 10 vanno seguite le istruzioni sopra fornite per i modelli di Certificazione Unica non conguagliati, tenendo presente che la
+   Certificazione Unica rilasciata dal sostituto che ha effettuato il conguaglio sostituisce i modelli di Certificazione Unica conguagliati.
+
+SEZIONE VI - Detrazione per il personale del comparto sicurezza e difesa
+Questa sezione è riservata al personale militare delle Forze armate, compreso il Corpo delle capitanerie di porto, e al personale delle
+Forze di polizia ad ordinamento civile e militare in costanza di servizio nel 2025, per il quale è prevista una riduzione dell’imposta sul red-
+dito delle persone fisiche (art. 45, comma 2, decreto legislativo 29 maggio 2017, n. 95). L’agevolazione spetta ai lavoratori che nell’anno
+2024 hanno percepito un reddito di lavoro dipendente non superiore a 30.208 euro. La riduzione d’imposta è determinata dal datore di
+lavoro sul trattamento economico accessorio erogato (punto 383 della Certificazione Unica 2026).
+Qualora la detrazione d’imposta non trovi capienza nell’imposta lorda determinata ai sensi dell’articolo 11 del Tuir, la parte eccedente può
+essere fruita in detrazione dell’imposta dovuta sulle medesime retribuzioni corrisposte nell’anno 2025 ed assoggettate all’aliquota a tas-
+sazione separata di cui all’articolo 17 del Tuir.
+Nel caso in cui il sostituto non abbia riconosciuto tale detrazione al percipiente, il contribuente può fruirne in dichiarazione se nelle anno-
+tazioni alla Certificazione Unica 2026 è presente il codice BO.
+La misura della riduzione e le modalità applicative della stessa sono individuate annualmente con decreto del Presidente del Consiglio
+dei Ministri (art. 45, comma 2, del decreto legislativo 29 maggio 2017, n. 95). Per l’anno d’imposta 2025 essa è pari a 458,50 euro (decreto
+del Presidente del Consiglio dei Ministri 24 luglio 2025, pubblicato in G.U. n. 199 del 28 agosto 2025).
+
+Rigo C15
+Nella colonna 1 (Fruita tassazione ordinaria) riportare l’importo della detrazione indicato nel punto 384 della Certificazione Unica 2026
+o, nel caso di più Certificazioni Uniche, la somma degli importi indicati nei punti 384 di tutte le Certificazioni Uniche.
+Nella colonna 2 (Non fruita tassazione ordinaria) riportare l’importo della detrazione indicato nel punto 385 della Certificazione Unica
+2026 o, nel caso di più Certificazioni Uniche, la somma degli importi indicati nel punto 385 di tutte le Certificazioni Uniche.
+Nella colonna 3 (Fruita tassazione separata) riportare l’importo della detrazione indicato nel punto 516 della Certificazione Unica 2026
+o, nel caso di più Certificazioni Uniche, la somma degli importi indicati nei punti 516 di tutte le Certificazioni Uniche.
+Chi presta l’assistenza fiscale terrà conto della detrazione in sede di liquidazione della dichiarazione.
+
+SEZIONE VII - Tassazione mance settore turistico-alberghiero e di ricezione
+Questa sezione va compilata dai lavoratori dipendenti delle strutture ricettive e degli esercizi di somministrazione di alimenti e bevande
+(per la definizione di esercizi si veda l’art. 5 della legge 25 agosto 1991, n. 287) del settore privato che hanno percepito somme a loro de-
+stinate a titolo di liberalità, anche attraverso mezzi di pagamenti elettronici e a loro riversate.
+
+
+                                                                      46
+

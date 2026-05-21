@@ -1,0 +1,67 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo M33 - Proventi derivanti da depositi in garanzia
+Nel rigo M33 va compilato per indicare i proventi derivanti da depositi a garanzia di finanziamenti percepiti nell’anno 2025, maturati fino
+al 31 dicembre 2011 di cui ai commi da 1 a 4 dell’art. 7 del decreto-legge n. 323 del 1996 anche se abrogati dal comma 25, lettera b),
+dell’art. 2 del decreto-legge n. 138 del 2011.
+In questa sezione vanno quindi indicati i proventi derivanti da depositi di denaro, di valori mobiliari e di altri titoli diversi dalle azioni e dai titoli
+similari, costituiti fuori dal territorio dello Stato, a garanzia di finanziamenti concessi a imprese residenti, qualora i proventi stessi non siano
+stati percepiti per il tramite di banche o di altri intermediari finanziari non assoggettati al prelievo alla fonte. Su detti proventi è dovuta la somma
+del 20 per cento, anche nel caso in cui gli stessi siano esenti e indipendentemente da ogni altro tipo di prelievo per essi previsto.
+Ciò premesso, nel rigo M33, indicare nella colonna 1 (Ammontare reddito), l’ammontare dei proventi derivanti dai depositi a garanzia.
+Rigo M34 - Bonus e stock option
+Ai compensi percepiti a titolo di bonus e stock options da dirigenti e collaboratori di imprese che operano nel settore finanziario, per la parte
+eccedente l’importo corrispondente alla parte fissa della retribuzione, si applica un’aliquota addizionale del 10% (art. 33 Dl n. 78/2010).
+Nel caso in cui l’addizionale non sia stata trattenuta in tutto o in parte (ad esempio per i dirigenti del settore finanziario residenti in Italia
+con datore di lavoro estero), il contribuente stesso compila questa sezione per determinare l’imposta addizionale del 10%.
+In particolare, nel rigo M34 indicare:
+ nella colonna 1 (Importo totale Bonus), l’ammontare totale erogato del bonus e delle stock option;
+ nella colonna 2 (Imponibile), l’ammontare del bonus e delle stock option che eccede la parte fissa della retribuzione;
+ nella colonna 3 (Importo trattenuto dal sostituto), la trattenuta operata dal sostituto d’imposta;
+Rigo M35 - Proventi da attività di noleggio occasionale di imbarcazioni e navi da diporto
+Il rigo M35 va compilato dalle persone fisiche titolari di imbarcazioni e navi da diporto ovvero dagli utilizzatori a titolo di locazione finan-
+ziaria che hanno effettuato, in forma occasionale, attività di noleggio della predetta unità e che si avvalgono della facoltà prevista dall’art.
+49-bis, comma 5, del decreto legislativo del 18 luglio 2005, n. 171.
+Tale disposizione consente, a richiesta del percipiente, di assoggettare a imposta sostitutiva delle imposte sui redditi e delle relative ad-
+dizionali, nella misura del 20 per cento, i proventi derivanti dall’attività di noleggio, di durata complessiva non superiore a quarantadue
+giorni, con esclusione della detraibilità o deducibilità dei costi e delle spese sostenute relative all’attività di noleggio. L’imposta sostitutiva
+è versata entro il termine stabilito per il versamento a saldo dell’imposta sul reddito delle persone fisiche.
+La compilazione della presente sezione vale come richiesta di applicazione dell’imposta sostitutiva.
+In particolare, nel rigo M35 indicare:
+ nella colonna 1 (Importo totale proventi), l’ammontare dei proventi totali derivanti dall’attività di noleggio;
+ nella colonna 2 (Spese), le spese sostenute riferite ai proventi di colonna 1; si precisa che tale importo assume rilievo solo ai
+   fini dell’acconto Irpef 2026.
+Rigo M36 - Redditi da beni sequestrati
+Il rigo M36 va compilato dal curatore giudiziario per dichiarare i beni percepiti a seguito di sequestro giudiziario dalle persone fisiche be-
+neficiarie.
+I beni sequestrati si configurano fiscalmente come un patrimonio separato assimilabile all’eredità giacente. Analogamente a quanto av-
+viene per l’eredità, anche nel caso dei beni sequestrati, se il soggetto beneficiario è una persona fisica, i redditi sono in via preliminare
+tassati con aliquota stabilita per il primo scaglione di reddito (23%), salvo conguaglio dopo la definizione della titolarità delle quote.
+Nel rigo M36 indicare in colonna 1 (Imponibile) l’imponibile;
+Il relativo versamento dovrà essere effettuato utilizzando il codice tributo 4040.
+Rigo M37 - Compensi lezioni private
+Il rigo M37 è riservato all’indicazione dell’imposta sostitutiva, con aliquota del 15 per cento, dovuta sul reddito imponibile derivante dai
+compensi dell’attività di lezioni private e ripetizioni, svolta dai docenti titolari di cattedre nelle scuole di ogni ordine e grado.
+Nella colonna 1 (Importo totale compensi) indicare il totale dei compensi derivanti dall’attività di lezioni private e ripetizioni.
+Nella colonna 2 (Eccedenza dichiarazione) riportare l’eventuale credito di imposta sostitutiva dovuta sulle lezioni private e ripetizioni
+che risulta dal rigo RX18 colonna 5 del modello Redditi PF 2025 o dal rigo 317 colonna 7 (o dal rigo 367 colonna 7 per il coniuge dichia-
+rante) del modello 730-3 2025.
+Nella colonna 3 (Eccedenza compensata mod. F24) indicare l’importo dell’eccedenza di imposta sostitutiva dovuta sulle lezioni private
+e ripetizioni eventualmente compensata utilizzando il modello F24.
+Nella colonna 4 (Acconti versati) indicare l’ammontare degli acconti di imposta sostitutiva dovuta sulle lezioni private e ripetizioni versati
+per l’anno 2025. Riportare in questa colonna l’importo indicato nel modello di pagamento F24 con i codici tributo 1854 e 1855 e l’anno 2025.
+Nella colonna 5 (Acconti sospesi) indicare l’importo degli acconti dovuti ma non ancora versati alla data di presentazione della dichia-
+razione in quanto si è goduto della sospensione dei termini sulla base di specifici provvedimenti emanati per eventi eccezionali. L’importo
+di questi acconti sarà versato dal contribuente con le modalità e nei termini che saranno previsti da un apposito decreto per la ripresa
+delle riscossioni delle somme sospese.
+La colonna 6 (Opzione tassazione ordinaria) va barrata in caso di opzione per la tassazione ordinaria.
+Si ricorda che i termini di versamento che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.
+Se il contribuente prevede una minore imposta da dichiarare nella successiva dichiarazione, può determinare gli acconti da versare sulla
+base di tale minore imposta. In tal caso indicare gli importi nella colonna 15 del rigo F6, quadro F.
+Rigo M38 - Imposta sostitutiva frontalieri su retribuzioni svizzere
+Il rigo M38 va compilato dai frontalieri svizzeri residenti in Italia, a cui non si applica il regime transitorio che consente di mantenere la
+tassazione esclusiva in Svizzera, i quali possono optare per un’imposta sostitutiva pari al 25% delle imposte pagate in Svizzera sui redditi
+
+
+                                                                           123
+

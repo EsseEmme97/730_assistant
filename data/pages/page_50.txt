@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ nella misura del 58,14 per cento se derivanti da utili prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2016 e
+  fino all’esercizio in corso al 31 dicembre 2017.
+Concorrono invece integralmente alla formazione del reddito complessivo gli utili e gli altri proventi equiparati provenienti da imprese o
+enti residenti o localizzate in Stati o Territori a fiscalità privilegiata, tranne quelli derivanti da partecipazioni di natura non qualificata in im-
+prese i cui titoli sono negoziati in mercati regolamentati.
+I contribuenti, che presentano il Mod. 730, devono compilare il quadro se hanno percepito nel 2025 redditi di capitale di fonte estera su
+cui non sono state applicate le ritenute a titolo d’imposta nei casi previsti dalla normativa italiana, oppure interessi, premi e altri proventi
+delle obbligazioni e titoli similari, pubblici e privati, per i quali non è stata applicata l’imposta sostitutiva prevista dal D.lgs. 1° aprile 1996,
+n. 239, e successive modificazioni.
+
+         In Appendice, alla voce “Utili e proventi equiparati prodotti all’estero” sono contenute le informazioni sul trattamento fiscale degli
+         utili prodotti all’estero.
+
+Rigo D1 - Utili ed altri proventi equiparati
+Nel rigo D1 indicare gli utili e gli altri proventi equiparati in qualunque forma corrisposti da società di capitali o enti commerciali, residenti
+e non residenti, riportati nella certificazione rilasciata dalla società emittente o desumibili da altra documentazione.
+In questo rigo vanno indicati anche gli utili e i proventi:
+ derivanti da contratti di associazione in partecipazione, ad esclusione di quelli in cui l’apporto dell’associato sia costituito esclusivamen-
+  te dalla prestazione di lavoro;
+ derivanti dai contratti di cointeressenza (ossia dalla partecipazione, insieme ad altre persone o aziende a un’operazione economica,
+  che implica la condivisione di utili e perdite);
+ conseguiti in caso di recesso, riduzione del capitale esuberante o liquidazione anche concorsuale di società ed enti indipendentemente
+  dal periodo di tempo intercorso tra la costituzione della società e la comunicazione del recesso, la deliberazione di riduzione del capitale
+  o l’inizio della liquidazione.
+Nella colonna 1 (tipo di reddito) indicare uno dei seguenti codici:
+‘1’ in caso di utili e di altri proventi equiparati di natura qualificata corrisposti da imprese residenti in Italia o residenti o domiciliate in Stati
+     o Territori che hanno un regime fiscale non privilegiato formatisi fino all’esercizio in corso al 31 dicembre 2007;
+‘2’ in caso di utili e di altri proventi equiparati di natura qualificata provenienti da imprese o enti residenti o localizzati in Stati o Territori
+     che hanno un regime fiscale privilegiato;
+‘3’ in caso di utili e di altri proventi equiparati di natura non qualificata provenienti da imprese o enti residenti o localizzati in Stati o Ter-
+     ritori che hanno un regime fiscale privilegiato, i cui titoli non sono negoziati in mercati regolamentati. Se è stato rilasciato parere
+     favorevole dall’Agenzia delle Entrate a seguito di interpello probatorio (proposto ai sensi del comma 3 dell’art. 47-bis del Tuir), gli utili
+     e gli altri proventi devono, invece, essere indicati nel rigo M31 della sezione II A del quadro M;
+‘4’ per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 in caso di utili e di altri proventi equiparati di natura qualificata
+     provenienti da imprese o enti residenti o localizzati in Paesi o Territori che hanno un regime fiscale privilegiato, prodotti fino all’eser-
+     cizio in corso al 31 dicembre 2007, per i quali sia stato dimostrato il rispetto, sin dal primo periodo di possesso della partecipazione,
+     della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir e sia stato rilasciato parere favorevole dall’Agenzia delle Entrate a
+     seguito di interpello probatorio (proposto ai sensi del comma 3 del medesimo articolo);
+‘5’ in caso di utili e di altri proventi equiparati corrisposti da imprese residenti in Italia oppure residenti in Stati che hanno un regime fiscale
+     non privilegiato formatisi a partire dall’esercizio successivo a quello in corso al 31 dicembre 2007 e fino all’esercizio in corso al 31 di-
+     cembre 2016;
+‘6’ per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 in caso di utili e di altri proventi equiparati di natura qualificata
+     provenienti da imprese o enti residenti o localizzati in Paesi o Territori che hanno un regime fiscale privilegiato, per i quali sia stato
+     dimostrato il rispetto, sin dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-
+     bis del Tuir e sia stato rilasciato parere favorevole dall’Agenzia delle Entrate a seguito di interpello probatorio (proposto ai sensi del
+     comma 3 del medesimo articolo), prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2007 e fino all’esercizio
+     in corso al 31 dicembre 2016;
+‘7’ in caso di utili e di altri proventi, che andrebbero indicati con il codice 2, per i quali il contribuente intenda far valere la sussistenza
+     sin dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir, per i soggetti
+     di cui all'art. 11, comma 2, della legge n. 212 del 2000 qualora non abbiano presentato l’istanza di interpello probatorio prevista dal
+     comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta favorevole, formatisi con utili prodotti
+     fino all’esercizio in corso al 31 dicembre 2007;
+‘8’ in caso di utili e di altri proventi, che andrebbero indicati con il codice 2, per i quali il contribuente intenda far valere la sussistenza
+     sin dal primo periodo di possesso della partecipazione, della condizione di cui al comma 2, lett. b, dell’art. 47-bis del Tuir, per i soggetti
+     di cui all'art. 11, comma 2, della legge n. 212 del 2000 qualora non abbiano presentato l’istanza di interpello probatorio prevista dal
+     comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta favorevole, formatisi con utili prodotti a
+     partire dall’esercizio successivo a quello in corso al 31 dicembre 2007 e fino all’esercizio in corso al 31 dicembre 2016;
+‘9’ in caso di utili e di altri proventi equiparati corrisposti da imprese residenti in Italia ovvero residenti in Stati aventi un regime fiscale
+     non privilegiato, formatisi con utili prodotti a partire dall’esercizio successivo a quello in corso al 31 dicembre 2016 e fino all’esercizio
+     in corso al 31 dicembre 2017;
+‘10’ per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000 in caso di utili e di altri proventi che andrebbero indicati con il co-
+     dice 2, ma per i quali sia stato dimostrato il rispetto, sin dal primo periodo di possesso della partecipazione, della condizione di cui
+     al comma 2, lett. b, dell’art. 47-bis del Tuir e sia stato rilasciato parere favorevole dall’Agenzia delle entrate a seguito di interpello pro-
+
+
+                                                                         50
+

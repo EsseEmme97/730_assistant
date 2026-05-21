@@ -1,0 +1,68 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Gli oneri accessori sui quali è consentito calcolare la detrazione sono le spese necessarie alla stipula del contratto di mutuo. Tra questi
+oneri sono compresi: l’intero importo delle maggiori somme corrisposte a causa delle variazioni del cambio per mutui stipulati in altra va-
+luta, la commissione spettante agli istituti per la loro attività di intermediazione, gli oneri fiscali (compresa l’imposta per l’iscrizione o la
+cancellazione di ipoteca e l’imposta sostitutiva sul capitale prestato), la cosiddetta “provvigione” per scarto rateizzato, le spese di istrut-
+toria, notarili e di perizia tecnica, la penalità per anticipata estinzione del mutuo, ecc. Le spese notarili includono sia l’onorario del notaio
+per la stipula del contratto di mutuo (con esclusione di quelle sostenute per il contratto di compravendita) sia le spese sostenute dal notaio
+per conto del cliente come, ad esempio, l’iscrizione e la cancellazione dell’ipoteca.
+Il rigo E7 e il codice 8 nei righi da E8 a E10 devono comprendere gli interessi passivi sui mutui ipotecari rispettivamente indicati nella se-
+zione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica.
+Rigo E7 - Interessi per mutui ipotecari per l’acquisto dell’abitazione principale: indicare gli interessi passivi, gli oneri accessori e le
+quote di rivalutazione dipendenti da clausole di indicizzazione per mutui ipotecari contratti per l’acquisto di immobili adibiti ad abitazione
+principale.
+Nella colonna 1 indicare:
+ il codice 7 per interessi per mutui ipotecari per acquisto abitazione principale stipulati fino al 31 dicembre 2021;
+ il codice 48 per interessi per mutui ipotecari per acquisto abitazione principale stipulati dal 1° gennaio 2022 al 31 dicembre 2024;
+ il codice 57 per interessi per mutui ipotecari per acquisto abitazione principale stipulati dal 1° gennaio 2025.
+Nella colonna 2, se in colonna 1 è presente il codice 7, indicare gli importi corrisposti nel 2025 e dovuti per contratti di mutuo stipulati
+entro il 31 dicembre 2021. L’importo indicato deve comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri de-
+traibili” (punti da 341 a 352) della Certificazione Unica con il codice onere “7”. Non possono essere indicate le spese sostenute nel 2025
+che nello stesso anno sono state rimborsate dal datore di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rim-
+borsi di beni e servizi non soggetti a tassazione – art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 7; se in
+colonna 1 è indicato il codice 48, indicare gli importi pagati nel 2025 e dovuti per contratti di mutuo stipulati a partire dal 1° gennaio 2022
+fino al 31 dicembre 2024 e l’importo degli interessi relativi ai mutui per cui, in tale periodo, è intervenuto un accollo/subentro/rinegozia-
+zione. In questi casi per data di stipula del mutuo è da intendersi la data di stipula del contratto di accollo/subentro/rinegoziazione/ del
+mutuo. L’importo indicato in colonna 2 deve comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri detraibili”
+(punti da 341 a 352) della Certificazione Unica con il codice onere “48”. Non possono essere indicate le spese sostenute nel 2025 che
+nello stesso anno sono state rimborsate dal datore di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi
+di beni e servizi non soggetti a tassazione – art. 51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 48; se in co-
+lonna 1 è presente il codice 57, indicare gli importi corrisposti nel 2025 e dovuti per contratti di mutuo stipulati dal 1° gennaio 2025 e l’im-
+porto degli interessi relativi ai mutui per cui dal 1° gennaio 2025 è intervenuto un accollo/subentro/rinegoziazione. In questi casi per data
+di stipula del mutuo è da intendersi la data di stipula del contratto di accollo/subentro/rinegoziazione/ del mutuo. L’importo indicato deve
+comprendere gli interessi passivi sui mutui ipotecari indicati nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica
+con il codice onere “57”. Non possono essere indicate le spese sostenute nel 2025 che nello stesso anno sono state rimborsate dal datore
+di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi di beni e servizi non soggetti a tassazione – art. 51
+Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 57.
+Per abitazione principale si intende quella nella quale il contribuente o i suoi familiari dimorano abitualmente. Pertanto, la detrazione
+spetta al contribuente acquirente e intestatario del contratto di mutuo, anche se l’immobile è adibito ad abitazione principale di un suo fa-
+miliare (coniuge, parenti entro il terzo grado e affini entro il secondo grado).
+In caso di separazione legale, anche il coniuge separato, finché non interviene l’annotazione della sentenza di divorzio, rientra tra i fa-
+miliari. In caso di divorzio, al coniuge che ha trasferito la propria dimora abituale spetta comunque la detrazione per la quota di compe-
+tenza, se nell’immobile hanno la propria dimora abituale i suoi familiari.
+La detrazione spetta su un importo massimo di 4.000,00 euro.
+In caso di contitolarità del contratto o di più contratti di mutuo, questo limite si riferisce all’ammontare complessivo degli interessi,
+oneri accessori e quote di rivalutazione sostenuti (per esempio i coniugi non fiscalmente a carico l’uno dell’altro cointestatari in parti uguali
+del mutuo che grava sulla abitazione principale acquistata in comproprietà possono indicare al massimo un importo di 2.000,00 euro cia-
+scuno). Se invece il mutuo è cointestato con il coniuge fiscalmente a carico, il coniuge che sostiene interamente la spesa può fruire della
+detrazione per entrambe le quote di interessi passivi.
+La detrazione spetta anche se il mutuo è stato stipulato per acquistare un’ulteriore quota di proprietà dell’unità immobiliare ed è ammessa
+anche per i contratti di mutuo stipulati con soggetti residenti nel territorio di uno Stato membro dell’Unione europea.
+La detrazione spetta a condizione che l’immobile sia adibito ad abitazione principale entro un anno dall’acquisto, e che l’acquisto
+sia avvenuto nell’anno antecedente o successivo al mutuo. Non si tiene conto delle variazioni dell’abitazione principale derivanti da rico-
+veri permanenti in istituti di ricovero o sanitari, a condizione che l’immobile non sia locato.
+Per i mutui stipulati prima del 1° gennaio 2001 la detrazione è ammessa a condizione che l’unità immobiliare sia stata adibita ad abi-
+tazione principale entro sei mesi dall’acquisto, a meno che al 1° gennaio 2001 non fosse già decorso il termine semestrale previsto dalla
+disciplina previgente. Per i soli mutui stipulati nel corso dell’anno 1993 la detrazione spetta purché l’unità immobiliare sia stata adibita ad
+abitazione principale entro l’8 giugno 1994.
+Non si tiene conto del periodo intercorrente tra la data di acquisto e quella del mutuo, se l’originario contratto di mutuo per l’acquisto del-
+l’abitazione principale viene estinto e ne viene stipulato uno nuovo, anche con una banca diversa, compresa l’ipotesi di surrogazione per
+volontà del debitore (art. 120-quater, comma 8, decreto legislativo 1° settembre 1993, n. 385). In questa ipotesi, come pure in caso di ri-
+negoziazione del mutuo (vedi in Appendice la voce “Rinegoziazione del contratto di mutuo”), il diritto alla detrazione spetta per un importo
+non superiore a quello che risulterebbe con riferimento alla quota residua di capitale del vecchio mutuo, maggiorata delle spese e degli
+oneri accessori correlati con l’estinzione del vecchio mutuo e l’accensione del nuovo.
+
+
+                                                                       62
+

@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Come si accede al 730 precompilato
+Il modello 730 precompilato viene messo a disposizione del contribuente, a partire dal 30 aprile, in un’apposita sezione del sito web del-
+l’Agenzia delle entrate www.agenziaentrate.gov.it.
+È possibile accedere al 730 precompilato utilizzando:
+ un’identità SPID – Sistema pubblico d’identità digitale;
+ CIE - Carta di identità elettronica;
+ una Carta Nazionale dei Servizi.
+In linea con quanto disposto dal Decreto Semplificazione e Innovazione digitale (DL n. 76/2020), l’Agenzia delle entrate non rilascia più
+ai cittadini le credenziali “proprietarie” (ossia rilasciate direttamente dall’Agenzia), salvo alcuni casi particolari. Per approfondimenti visita
+la pagina "Accesso ai servizi".
+Nella sezione del sito web dell’Agenzia delle entrate dedicata al 730 precompilato è possibile visualizzare:
+ il modello 730 precompilato;
+ un prospetto con l’indicazione sintetica dei redditi e delle spese presenti nel 730 precompilato e delle principali fonti utilizzate per l’ela-
+   borazione della dichiarazione (ad esempio i dati del sostituto che ha inviato la Certificazione Unica oppure i dati della banca che ha co-
+   municato gli interessi passivi sul mutuo). Se le informazioni in possesso dell’Agenzia delle entrate risultano incomplete, queste non
+   vengono inserite direttamente nella dichiarazione ma sono esposte nell’apposito prospetto per consentire al contribuente di verificarle
+   ed eventualmente indicarle nel 730 precompilato. Ad esempio, dall’Anagrafe tributaria può risultare l’atto di acquisto di un fabbricato,
+   di cui però non si conosce la destinazione (sfitto, dato in comodato, ecc.). Nello stesso prospetto sono evidenziate anche le informazioni
+   che risultano incongruenti e che quindi richiedono una verifica da parte del contribuente. Ad esempio, non vengono inseriti nel 730 pre-
+   compilato gli interessi passivi comunicati dalla banca, se il contratto di mutuo è stato stipulato almeno due anni prima ma nella dichia-
+   razione dell’anno precedente non risulta un immobile adibito ad abitazione principale per l’intero periodo d’imposta;
+ l’esito della liquidazione: il rimborso che sarà erogato dal sostituto d’imposta o dall’Agenzia delle entrate e/o le somme che saranno
+   trattenute in busta paga o che dovranno essere versate con modello F24. L’esito della liquidazione non è disponibile se manca un ele-
+   mento essenziale, quale, ad esempio, la destinazione d’uso di un immobile. Il risultato finale della dichiarazione sarà disponibile dopo
+   l’integrazione del modello 730;
+ il modello 730-3 con il dettaglio dei risultati della liquidazione.
+Il contribuente può accedere alla propria dichiarazione precompilata anche tramite il proprio sostituto che presta assistenza fiscale oppure
+tramite un Caf o un professionista abilitato. In questo caso deve consegnare al sostituto o all’intermediario un’apposita delega per l’ac-
+cesso al 730 precompilato.
+
+Quando si presenta
+Il 730 precompilato deve essere presentato entro il 30 settembre direttamente all’Agenzia delle entrate o al Caf o al professionista o al
+sostituto d’imposta.
+I termini che scadono di sabato o in un giorno festivo sono prorogati al primo giorno feriale successivo.
+
+Come si presenta
+ò  Presentazione diretta
+Se il contribuente intende presentare il 730 precompilato direttamente tramite il sito web dell’Agenzia delle entrate deve:
+ indicare i dati del sostituto d’imposta che effettuerà il conguaglio. Il modello 730 può essere presentato con la modalità senza sostituto,
+  per scelta del contribuente, sia in assenza del sostituto d'imposta, sia in presenza del sostituto. Se non è indicato il sostituto, in caso
+  di credito, l’Agenzia delle entrate provvederà a rimborsarlo, in caso di debito il pagamento potrà avvenire tramite la stessa applicazione
+  online, indicando l’Iban del conto corrente su cui effettuare l'addebito. In alternativa, sarà possibile stampare il modello F24 già pre-
+  compilato con i dati necessari e pagare con le modalità ordinarie;
+ compilare la scheda per la scelta della destinazione dell’8, del 5 e del 2 per mille dell’Irpef, anche se non esprime alcuna scelta;
+ verificare con attenzione che i dati presenti nel 730 precompilato siano corretti e completi.
+Se il 730 precompilato non richiede nessuna correzione o integrazione, il contribuente lo può accettare senza modifiche.
+Se, invece, alcuni dati del 730 precompilato risultano non corretti o incompleti, il contribuente è tenuto a modificare o integrare il modello
+730, ad esempio per aggiungere un reddito non presente. Inoltre, il contribuente può aggiungere gli oneri detraibili e deducibili non pre-
+senti nella dichiarazione precompilata, ad esempio le spese per le attività sportive praticate dai figli. In questi casi vengono elaborati e
+messi a disposizione del contribuente un nuovo modello 730 e un nuovo modello 730-3 con i risultati della liquidazione effettuata in se-
+guito alle modifiche operate dal contribuente.
+Una volta accettato o modificato, il modello 730 precompilato può essere presentato direttamente tramite il sito web dell’Agenzia delle entrate.
+Tutte le funzionalità sopra descritte, sono disponibili anche tramite la nuova modalità di compilazione semplificata, accessibile sempre
+nell’area web dedicata.
+La ricevuta di avvenuta presentazione della dichiarazione trasmessa è disponibile, previa autenticazione, nel sito web dell’Agenzia delle
+entrate, all’interno dell’area dedicata alla dichiarazione precompilata e nella sezione “Ricevute e altre comunicazioni dell’Agenzia”.
+Se, dopo aver effettuato l’invio del 730 precompilato, il contribuente si accorge di aver commesso degli errori, le rettifiche devono essere
+effettuate con le modalità descritte nel paragrafo “Rettifica del modello 730”.
+Le persone fisiche giuridicamente incapaci possono presentare la dichiarazione per il tramite dei loro rappresentanti legali (per es. tutori,
+amministratori di sostegno, genitori di minorenni). I contribuenti che hanno difficoltà o sono impossibilitati a utilizzare in autonomia il sud-
+detto servizio possono richiedere a una persona di fiducia di operare nel loro interesse.
+Le modalità di abilitazione della persona di fiducia sono descritte nell’apposita sezione del sito istituzionale dell’Agenzia delle Entrate
+www.agenziaentrate.gov.it.
+
+
+                                                                        3
+

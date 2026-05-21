@@ -1,0 +1,68 @@
+COD.                                COD.                                       COD.                                          COD.                                          COD.
+COM.    COMUNE              PROV.   COM.    COMUNE                     PROV.   COM.    COMUNE                        PROV.   COM.    COMUNE                        PROV.   COM.   COMUNE                          PROV.
+
+M138   ZACCANOPOLI           VV     M207   LARIANO                       RM    M294   BELLIZZI                         SA    M349   ALTAVALLE                         TN   M396 BORGO MANTOVANO                     MN
+M139   ZAFFERANA ETNEA       CT     M208   LAMEZIA TERME                 CZ    M295   SAN CESAREO                      RM    M350   ALTOPIANO DELLA VIGOLANA          TN   M397 ALLUVIONI PIOVERA                   AL
+M140   ZAGARISE              CZ     M209   SANT'ANNA ARRESI              SU    M297   FIUMICINO                        RM    M351   AMBLAR-DON                        TN   M398 CELLIO CON BREIA                    VC
+M141   ZAGAROLO              RM     M210   TERME VIGLIATORE              ME    M298   STATTE                           TA    M352   BORGO CHIESE                      TN   M399 TREPPO LIGOSULLO                    UD
+M143   ZAMBRONE              VV     M211   ACQUEDOLCI                    ME    M300   DUE CARRARE                      PD    M353   BORGO LARES                       TN
+                                                                                                                                                                           M400 FIUMICELLO VILLA VICENTINA          UD
+M144   ZANDOBBIO             BG     M212   LADISPOLI                     RM    M301   PADRU                            SS    M354   CASTEL IVANO                      TN
+                                                                                                                                                                           M401 BARBARANO MOSSANO                   VI
+M145   ZANE'                 VI     M213   ARDEA                         RM    M302   MONTIGLIO MONFERRATO             AT    M355   CEMBRA LISIGNAGO                  TN
+                                                                                                                                                                           M402 BORGO VENETO                        PD
+M147   ZANICA                BG     M214   BADESI                        SS    M303   RONZO-CHIENIS                    TN    M356   CONTA'                            TN
+M150   ZAVATTARELLO          PV     M253   SICIGNANO DEGLI ALBURNI       SA    M308   CAVALLINO-TREPORTI               VE    M357   MADRUZZO                          TN   M403 CORIGLIANO-ROSSANO                  CS
+M152   ZECCONE               PV     M255   MOLINA ATERNO                 AQ    M309   FONTE NUOVA                      RM    M358   PORTE DI RENDENA                  TN   M404 VALLE CANNOBINA                     VB
+M153   ZEDDIANI              OR     M256   SCANZANO JONICO               MT    M311   CAMPOLONGO TAPOGLIANO            UD    M359   PRIMIERO SAN MARTINO DI CASTROZZA TN   M405 VAL DI CHY                          TO
+M156   ZELBIO                CO     M257   PORTOPALO DI CAPO PASSERO     SR    M312   LONATO DEL GARDA                 BS    M360   SELLA GIUDICARIE                  TN   M406 BORGOCARBONARA                      MN
+M158   ZELO BUON PERSICO     LO     M258   AVIGLIANO UMBRO               TR    M313   LEDRO                            TN    M361   TRE VILLE                         TN   M407 TERRE D'ADIGE                       TN
+M161   ZEME                  PV     M259   VIDDALBA                      SS    M314   COMANO TERME                     TN    M362   VALLELAGHI                        TN   M408 BARBERINO TAVARNELLE                FI
+M162   ZENEVREDO             PV     M260   CASAPESENNA                   CE    M315   GRAVEDONA ED UNITI               CO    M363   VILLE D'ANAUNIA                   TN   M409 TRESIGNANA                          FE
+M163   ZENSON DI PIAVE       TV     M261   CASTRO                        LE    M316   MAPPANO                          TO    M364   VENTASSO                          RE   M410 RIVA DEL PO                         FE
+M165   ZERBA                 PC     M262   CELLOLE                       CE    M317   RIVIGNANO TEOR                   UD    M365   PIEVE DI BONO-PREZZO              TN
+                                                                                                                                                                           M411 SORBOLO MEZZANI                     PR
+M166   ZERBO                 PV     M263   PORTO CESAREO                 LE    M318   TRECASTELLI                      AN    M366   DIMARO FOLGARIDA                  TN
+                                                                                                                                                                           M412 SOLBIATE CON CAGNO                  CO
+M167   ZERBOLO'              PV     M264   SAN CASSIANO                  LE    M319   FABBRICHE DI VERGEMOLI           LU    M367   POLESINE ZIBELLO                  PR
+                                                                                                                                                                           M413 SASSOCORVARO AUDITORE               PU
+M168   ZERFALIU              OR     M265   VAJONT                        PN    M320   VALSAMOGGIA                      BO    M368   MONTESCUDO-MONTE COLOMBO          RN
+M169   ZERI                  MS     M266   ORDONA                        FG    M321   FIGLINE E INCISA VALDARNO        FI    M369   ALTO RENO TERME                   BO   M414 QUAREGNA CERRETO                    BI
+M170   ZERMEGHEDO            VI     M267   ZAPPONETA                     FG    M322   CASTELFRANCO PIANDISCO'          AR    M370   BORGOMEZZAVALLE                   VB   M415 VALCHIUSA                           TO
+M171   ZERO BRANCO           TV     M268   BLUFI                         PA    M323   FISCAGLIA                        FE    M371   LESSONA                           BI   M416 GATTICO-VERUNO                      NO
+M172   ZEVIO                 VR     M269   PATERNO                       PZ    M324   POGGIO TORRIANA                  RN    M372   CORTEOLONA E GENZONE              PV   M417 VALDILANA                           BI
+M173   ZIANO DI FIEMME       TN     M270   MASAINAS                      SU    M325   SISSA TRECASALI                  PR    M373   CAMPIGLIA CERVO                   BI   M418 PIADENA DRIZZONA                    CR
+M176   ZIBIDO SAN GIACOMO    MI     M271   MAZZARRONE                    CT    M326   SCARPERIA E SAN PIERO            FI    M374   VAL DI ZOLDO                      BL   M419 COLLI VERDI                         PV
+M177   ZIGNAGO               SP     M272   CIAMPINO                      RM    M327   CASCIANA TERME LARI              PI    M375   ALPAGO                            BL   M420 LU E CUCCARO MONFERRATO             AL
+M178   ZIMELLA               VR     M273   SANTA MARIA LA CARITA'        NA    M328   CRESPINA LORENZANA               PI    M376   ABETONE CUTIGLIANO                PT
+                                                                                                                                                                           M421 BORGO VALBELLUNA                    BL
+M179   ZIMONE                BI     M274   GOLFO ARANCI                  SS    M329   PRATOVECCHIO STIA                AR    M377   SAN MARCELLO PITEGLIO             PT
+                                                                                                                                                                           M422 PIEVE DEL GRAPPA                    TV
+M180   ZINASCO               PV     M275   LOIRI PORTO SAN PAOLO         SS    M330   MONTORO                          AV    M378   MONTALCINO                        SI
+                                                                                                                                                                           M423 VALBRENTA                           VI
+M182   ZOAGLI                GE     M276   SANT'ANTONIO DI GALLURA       SS    M331   VALLEFOGLIA                      PU    M379   TERRE ROVERESCHE                  PU
+M183   ZOCCA                 MO     M277   SAN FERDINANDO                RC    M333   SANT'OMOBONO TERME               BG    M380   COLLI AL METAURO                  PU   M424 VERMEZZO CON ZELO                   MI
+M184   ZOGNO                 BG     M278   VILLAPERUCCIO                 SU    M334   VAL BREMBILLA                    BG    M381   TERRE DEL RENO                    FE   M425 CADREZZATE CON OSMATE               VA
+M185   ZOLA PREDOSA          BO     M279   PRIOLO GARGALLO               SR    M335   BELLAGIO                         CO    M382   VALFORNACE                        MC   M426 COLCERESA                           VI
+M187   ZOLLINO               LE     M280   TRECASE                       NA    M336   COLVERDE                         CO    M383   ALTA VALLE INTELVI                CO   M427 LUSIANA CONCO                       VI
+M188   ZONE                  BS     M281   PETROSINO                     TP    M337   VERDERIO                         LC    M384   VAL LIONA                         VI   M428 PRESICCE-ACQUARICA                  LE
+M189   ZOPPE' DI CADORE      BL     M282   TERGU                         SS    M338   CORNALE E BASTIDA                PV    M385   CASALI DEL MANCO                  CS   M429 BORGO D'ANAUNIA                     TN
+M190   ZOPPOLA               PN     M283   MANIACE                       CT    M339   MACCAGNO CON PINO E VEDDASCA     VA    M386   ALTA VAL TIDONE                   PC   M430 NOVELLA                             TN
+M194   ZOVENCEDO             VI     M284   SANTA MARIA COGHINAS          SS    M340   BORGO VIRGILIO                   MN    M387   MONTALTO CARPASIO                 IM   M431 VILLE DI FIEMME                     TN
+M196   ZUBIENA               BI     M285   CARDEDU                       NU    M341   TREMEZZINA                       CO    M388   CASSANO SPINOLA                   AL
+                                                                                                                                                                           M432 MISILISCEMI                         TP
+M197   ZUCCARELLO            SV     M286   TORRENOVA                     ME    M342   LONGARONE                        BL    M389   ALTO SERMENZA                     VC
+                                                                                                                                                                           M433 BARDELLO CON MALGESSO E BREGANO     VA
+M199   ZUGLIANO              VI     M287   RAGALNA                       CT    M343   VALDAONE                         TN    M390   SAN GIOVANNI DI FASSA-SEN JAN     TN
+                                                                                                                                                                           M434 MORANSENGO-TONENGO                  AT
+M200   ZUGLIO                UD     M288   CASTIADAS                     SU    M344   PREDAIA                          TN    M391   RIO                               LI
+M201   ZUMAGLIA              BI     M289   MASSA DI SOMMA                NA    M345   SAN LORENZO DORSINO              TN    M392   LATERINA PERGINE VALDARNO         AR   M435 UGGIATE CON RONAGO                  CO
+M202   ZUMPANO               CS     M290   STINTINO                      SS    M346   VALVASONE ARZENE                 PN    M393   CASTELGERUNDO                     LO   M436 SOVIZZO                             VI
+M203   ZUNGOLI               AV     M291   PISCINAS                      SU    M347   SILLANO GIUNCUGNANO              LU    M394   CENTRO VALLE INTELVI              CO   M437 SETTEVILLE                          BL
+M204   ZUNGRI                VV     M292   ERULA                         SS    M348   LA VALLETTA BRIANZA              LC    M395   VALVARRONE                        LC   M438 SANTA CATERINA D'ESTE               PD
+
+
+
+
+                                                                                                - XV -
+

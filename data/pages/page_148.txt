@@ -1,0 +1,85 @@
+                                              MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+                                                                    TABELLA 1 - CALCOLO DELL’IRPEF
+                                                                               Aliquota
+                                                                           ALIQUOTA                                          Imposta
+                                                                                                                  IMPOSTA DOVUTA      dovutaINTERMEDI
+                                                                                                                                 SUI REDDITI sui redditi intermedi
+  Reddito
+  REDDITO(per  scaglioni)
+          (per scaglioni)                                                          (per scaglioni)                                 compresi  negli scaglioni
+                                                                            (per scaglioni)                            COMPRESI NEGLI SCAGLIONI
+                                        fino a euro     28.000,00                 23                                     23% sull’intero importo
+  oltre euro      28.000,00             e fino a euro 50.000,00                   35                   6.440,00    +     35% parte eccedente                  28.000,00
+                                        oltre a euro    50.000,00                 43                  14.140,00    +     43% parte eccedente                  50.000,00
+
+
+                                                          TABELLA 2 - DETRAZIONI PER CANONI DI LOCAZIONE
+
+    RIGO              CODICE                                                                         DETRAZIONE (1)
+
+                         1               300,00 euro se il reddito complessivo non supera 15.493,71 euro
+                    (colonna 1)          150,00 euro se il reddito complessivo è superiore a 15.493,71 euro ma non superiore a 30.987,41 euro
+
+                         2               495,80 euro se il reddito complessivo non supera 15.493,71 euro
+     E71
+                    (colonna 1)          247,90 euro se il reddito complessivo è superiore a 15.493,71 euro ma non superiore a 30.987,41 euro
+
+                         4               20 per cento del canone di locazione se il reddito complessivo non supera 15.493,71 euro.
+                    (colonna 1)           L'importo della detrazione non può essere inferiore a 991.60 euro e non può essere maggiore di 2.000 euro.
+
+                                         991,60 euro se il reddito complessivo non supera 15.493,71 euro
+     E72
+                                         495,80 euro se il reddito complessivo è superiore a 15.493,71 euro ma non superiore a 30.987,41 euro
+
+ (1) Nel reddito complessivo è compreso anche il reddito dei fabbricati assoggettato alla cedolare secca sulle locazioni.
+
+
+                                                         TABELLA 3 - DETRAZIONI PER CONIUGE A CARICO
+La detrazione prevista per il coniuge a carico è pari a:
+a) 800,00 euro se il reddito complessivo non supera 15.000,00 euro;
+b) 690,00 euro se il reddito complessivo è superiore a 15.000,00 euro ma non a 40.000,00 euro;
+c) 690,00 euro se il reddito complessivo è superiore a 40.000,00 euro ma non a 80.000,00 euro.
+Le detrazioni di cui ai punti a) e c) sono teoriche in quanto la detrazione effettivamente spettante diminuisce all’aumentare del reddito.
+La detrazione di cui al punto b) spetta invece in misura fissa, ma per i contribuenti con un reddito complessivo superiore a 29.000,00 euro e inferiore a
+35.200,00 euro la stessa detrazione è aumentata di un importo che varia da 10 euro a 30 euro.
+
+                             REDDITO COMPLESSIVO (1)                                                                   IMPORTO DETRAZIONE (EURO)
+                                                                                                                  800 – (110 x reddito complessivo) (2) (3)
+                              non superiore a euro 15.000
+                                                                                                                                  15.000
+                              da euro 15.001 a euro 29.000                                                                          690
+                              da euro 29.001 a euro 29.200                                                                          700
+                              da euro 29.201 a euro 34.700                                                                          710
+                              da euro 34.701 a euro 35.000                                                                          720
+                              da euro 35.001 a euro 35.100                                                                          710
+                              da euro 35.101 a euro 35.200                                                                          700
+                              da euro 35.201 a euro 40.000                                                                          690
+                                                                                                                  690 X (80.000 – reddito complessivo)
+                              da euro 40.001 a euro 80.000
+                                                                                                                                40.000
+                                    oltre euro 80.000                                                                                0
+ (1) Il reddito complessivo è al netto dell’abitazione principale e relative pertinenze. Nel reddito complessivo è compreso anche il reddito dei fabbricati assoggettato alla
+     cedolare secca sulle locazioni.
+ (2) Se il rapporto è uguale a 1, la detrazione compete nella misura di 690 euro.
+ (3) Se i rapporti sono uguali a zero, la detrazione non compete. Negli altri casi, il risultato dei predetti rapporti si assume nelle prime 4 cifre decimali.
+
+
+                                                      TABELLA 4 - DETRAZIONE ORDINARIA PER FIGLI A CARICO
+Dal mese di marzo 2022 la detrazione per i figli a carico di età inferiore a 21 anni è stata sostituita dall'Assegno Unico Universale. La detrazione di 950 euro
+spetta soltanto per i figli a carico di età pari o superiore a 21 anni ma inferiore a 30, o per i figli con disabilità accertata di età pari o superiore a 21 anni.
+Le detrazioni previste per i figli a carico sono teoriche in quanto la detrazione effettivamente spettante diminuisce all’aumentare del reddito.
+Se l’altro coniuge manca o non ha riconosciuto i figli naturali e il contribuente non è coniugato o, se coniugato, si è successivamente legalmente ed effet-
+tivamente separato, per il primo figlio si ha diritto, se più conveniente, alla detrazione prevista per il coniuge a carico (tranne che in caso di convivenza con
+il figlio del coniuge deceduto, per cui è possibile beneficiare della sola detrazione per figli a carico); pertanto, il soggetto che presta l’assistenza fiscale ri-
+conoscerà la detrazione più favorevole. Tali detrazioni sono alternative tra loro.
+
+     Figli di età inferiore a 21 anni                                                                                                0
+
+     Figli di età pari o superiore a 21 anni ma inferiore a 30,
+                                                                                                                                   950
+     o figli con disabilità accertata di età pari o superiore a 21 anni
+
+
+                                                                                        148
+

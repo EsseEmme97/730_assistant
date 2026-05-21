@@ -1,0 +1,71 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     non sono eseguiti congiuntamente ad almeno uno degli interventi di cui ai codici 30, 31, 32 e 33, fermi restando i requisiti di cui al
+     comma 3 dell’art. 119 del decreto-legge 19 maggio 2020, n. 34. Nel caso in cui l’intervento non rientri nel Superbonus, spetta la de-
+     trazione del 50% fino al 2024. A partire dal 2025, la detrazione del 50% spetta solo per le spese sostenute dai titolari del diritto di pro-
+     prietà o di un diritto reale di godimento per interventi sull'unità immobiliare adibita ad abitazione principale avendo cura di compilare
+     la colonna 7; negli altri casi la detrazione spettante è pari al 36%;
+‘21’ spese sostenute dal 1° gennaio 2022 al 31 dicembre 2025 per la realizzazione di interventi direttamente finalizzati al superamento
+     e all’eliminazione di barriere architettoniche in edifici già esistenti. La detrazione spetta nella misura del 75 % delle spese sostenute
+     nel limite di euro 50.000 per gli interventi effettuati su edifici unifamiliari o su unità immobiliari situate all’interno di edifici plurifamiliari
+     che siano funzionalmente indipendenti e dispongano di uno o più accessi autonomi dall’esterno.
+     Per le spese sostenute dal 30 dicembre 2023 la detrazione spetta per gli interventi volti all’eliminazione delle barriere architettoniche in
+     edifici già esistenti e aventi ad oggetto esclusivamente scale, rampe e l’installazione di ascensori, servoscala e piattaforme elevatrici;
+‘22’ spese sostenute dal 1° gennaio 2022 al 31 dicembre 2025 per la realizzazione di interventi direttamente finalizzati al superamento
+     e all’eliminazione di barriere architettoniche in edifici già esistenti. La detrazione spetta nella misura del 75 % delle spese sostenute
+     nel limite di euro 40.000 moltiplicati per il numero delle unità immobiliari che compongono l’edificio, per gli edifici composti da 2 a
+     8 unità immobiliari oppure euro 30.000, moltiplicati per il numero delle unità immobiliari che compongono l’edificio, per gli edifici
+     composti da più di 8 unità immobiliari.
+     Per le spese sostenute dal 30 dicembre 2023 la detrazione spetta per gli interventi volti all’eliminazione delle barriere architettoniche in
+     edifici già esistenti e aventi ad oggetto esclusivamente scale, rampe e l’installazione di ascensori, servoscala e piattaforme elevatrici.
+‘23’ spese sostenute dal 2025 per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza
+     a gas di ultima generazione (detrazione del 50%).
+Colonna 3 (Codice fiscale): la colonna va compilata solo nei seguenti casi:
+ Lavori su parti comuni condominiali
+    Per gli interventi su parti comuni di edifici residenziali, i singoli condomini devono indicare il codice fiscale del condominio e devono
+    barrare la casella di colonna 2 “Condominio” di uno dei righi da E51 a E53, senza riportare i dati catastali identificativi dell’immobile.
+    Tali dati saranno indicati dall’amministratore di condominio nel quadro K o AC della propria dichiarazione dei redditi.
+    Per gli interventi su parti comuni di un condominio minimo per cui non è stato richiesto il codice fiscale, i contribuenti, per beneficiare
+    della detrazione per gli interventi edilizi e per gli interventi di riqualificazione energetica, per la quota di spettanza, indicano il codice fi-
+    scale del condomino che ha effettuato il bonifico.
+    In tal caso, il contribuente esibirà al CAF o agli altri intermediari abilitati, oltre alla documentazione ordinariamente richiesta per com-
+    provare il diritto alla detrazione, un’autocertificazione che attesti la natura dei lavori effettuati e indichi i dati catastali delle unità immo-
+    biliari facenti parte del condominio.
+ Interventi da parte di soggetti di cui all’articolo 5 del Tuir
+    Per gli interventi effettuati dal 14 maggio 2011 da parte di uno dei soggetti di cui all’articolo 5 del Tuir (es. società di persone), i soggetti
+    cui si imputano i redditi a norma dello stesso articolo devono indicare in questa colonna il codice fiscale della società o ente e devono
+    riportare i dati catastali identificativi dell’immobile nella sezione III-B del quadro E.
+ Acquisto o assegnazione di immobili ristrutturati
+    Per l’acquisto o l’assegnazione di unità immobiliari che fanno parte di edifici ristrutturati deve essere indicato il codice fiscale dell’im-
+    presa di costruzione o ristrutturazione o della cooperativa che ha effettuato i lavori.
+Colonna 4 (Interventi particolari): la colonna va compilata solo in presenza dei seguenti interventi particolari indicando il codice:
+‘1’ nel caso in cui le spese relative ad un singolo intervento siano state sostenute in più anni. Per calcolare il limite massimo di spe-
+      sa detraibile occorre tenere conto delle spese sostenute negli anni precedenti;
+‘4’ nel caso di spese sostenute per l’acquisto o assegnazione di immobili che fanno parte di edifici ristrutturati. La detrazione spetta
+      su un importo pari al 25 per cento del prezzo di vendita o di assegnazione dell’immobile.
+Il contribuente che non rientra nei casi precedenti non dovrà indicare alcun codice.
+Colonna 5 (Acquisto, eredità o donazione): indicare il codice:
+‘4’ se il contribuente nell’anno 2025 ha ereditato, acquistato o ricevuto in donazione l’immobile da una persona che aveva rateizzato la
+      spesa, sostenuta in anni precedenti.
+Colonna 6 (Maggiorazione sisma): barrare la casella se in colonna 2 sono indicati i codici da 5 a 9 e si possiedono le condizioni per
+fruire dell’aumento del limite di spesa del 50 per cento.
+Colonna 7 (Percentuale): la casella va compilata se in colonna 2 sono indicati i codici da 5 a 9, 16, 17, 18 e 20 e le spese per i relativi interventi
+sono state sostenute a partire dal 2021 e si hanno i requisiti per fruire della detrazione del Superbonus, in particolare indicare:
+‘1’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 110 per cento;
+‘2’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 65 per cento; se in colonna 1 (anno) è stato indicato
+     2023 sarà applicata la percentuale di detrazione del 90 per cento; se in colonna 1 (anno) è stato indicato 2024 sarà applicata la per-
+     centuale di detrazione del 70 per cento.
+Dal 2025, se in colonna 2 sono indicati i codici da 5 a 11, 19 e 20, oppure se la colonna 2 non è compilata, indicare:
+‘3’ se ricorrono le condizioni per l’applicazione della percentuale di detrazione del 50 per cento, spettante ai titolari del diritto di proprie-
+     tà o di un diritto reale di godimento per gli interventi effettuati sull'unità immobiliare adibita ad abitazione principale.
+Se in colonna 2 sono indicati i codici 10 e 11, se le spese per i relativi interventi sono state sostenute a partire dal 2021 e fino al 30 giugno
+2022 e si hanno i requisiti per fruire del Superbonus (vedi istruzioni ai codici 10 e 11), la casella può essere compilata con il solo codice ‘1’.
+Colonna 8 (Numero rata): indicare il numero della rata che il contribuente utilizza per il 2025. Per le spese sostenute nel 2025 va indicato
+il numero ‘1’.
+Su opzione del contribuente, per le spese relative al Superbonus, sostenute nel 2022, era possibile ripartire la spesa in dieci quote annuali
+di pari importo a condizione che la menzionata spesa non fosse già stata indicata nel 730/2023 o nel modello REDDITI PF 2023. L’op-
+zione si intende esercitata con l’indicazione del numero ‘3’ in questa colonna e dell’anno ‘2022’ nella colonna ‘1’.
+
+
+                                                                          85
+

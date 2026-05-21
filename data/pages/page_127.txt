@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Nel rigo T3 (Eccedenza minusvalenze anni precedenti), vanno riportate le minusvalenze indicate nel rigo T101 e nel rigo T102 del qua-
+dro T del Modello 730 2025 o nel rigo RT101 e nel rigo RT102 del quadro RT del Modello Redditi 2025 Persone fisiche, da portare in com-
+pensazione con le plusvalenze indicate nella presente Sezione che non sono state compensate con le plusvalenze della sezione II.
+Nel rigo T4 (Eccedenza delle minusvalenze certificate dagli intermediari), devono essere indicate le eccedenze di minusvalenze cer-
+tificate dagli intermediari (indicate in colonna 2) anche se relative ad anni precedenti ma non oltre il quarto, che vengono indicate in co-
+lonna 1 (di cui anni precedenti).
+Nel rigo T5 (Eccedenza d’imposta sostitutiva risultante dalla precedente dichiarazione non compensata), indicare l’eccedenza
+d’imposta sostitutiva risultante dalla precedente dichiarazione fino a concorrenza dell’importo della plusvalenza risultante dalla Sez. II,
+che non è stata utilizzata in compensazione. A tal fine si tiene conto delle eccedenze dell’imposta sostitutiva riportate nel rigo RX20, co-
+lonna 5 del quadro RX del Modello Redditi 2025 Persone fisiche o nel rigo 321 colonna 7 (o nel rigo 371 colonna 7 per il coniuge dichia-
+rante) del modello 730-3 2025, al netto dell’importo già compensato, utilizzando il modello F24.
+Nel rigo T6 (Plusvalenze da cessione di partecipazioni in paesi a regime fiscale privilegiato) indicare l’ammontare delle plusvalenze
+di cui alla lett. c-bis) del comma 1 dell’art. 67 del Tuir, realizzate mediante la cessione di partecipazioni al capitale o al patrimonio, titoli e
+strumenti finanziari di cui all’art. 44, comma 2, lett. a), del Tuir e contratti di cui all’art. 109, comma 9, lett. b), del medesimo testo unico
+emessi o stipulati da imprese o enti residenti o localizzati in Stati o territori a regime fiscale privilegiato, individuati in base ai criteri di cui
+al comma 1 dell’articolo 47-bis del Tuir qualora il contribuente intenda far valere la sussistenza delle condizioni indicate nella lett. b) del
+comma 2 dell’art. 47-bis del Tuir (per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000, qualora non abbiano presentato
+l’istanza di interpello probatorio prevista dal comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta
+favorevole).
+
+SEZIONE II - Plusvalenze assoggettate ad imposta sostitutiva del 26%
+Questa Sezione va compilata dalle persone fisiche residenti in Italia per dichiarare le plusvalenze e gli altri redditi diversi di natura finan-
+ziaria indicati nell’art. 67, comma 1, lettere da c-bis) a c-quinquies), del Tuir, realizzate a decorrere dal 1° luglio 2014, per le quali è dovuta
+l’imposta sostitutiva nella misura del 26 per cento.
+La presente sezione va utilizzata anche per dichiarare le plusvalenze derivanti dalla cessione di partecipazioni qualificate di cui all’art.
+67, comma 1, lett. c) del Tuir nonché le plusvalenze realizzate da investitori non istituzionali attraverso la cessione a titolo oneroso di
+quote di partecipazione a fondi immobiliari, anche di diritto estero, superiori al 5 per cento del patrimonio del fondo, realizzate a decorrere
+dal 1° gennaio 2019.
+Per quanto concerne l’individuazione delle plusvalenze e gli altri proventi da indicare nella presente sezione e i criteri di determinazione
+della base imponibile si rinvia alle istruzioni della sezione I e della sezione III.
+
+         Per ulteriori approfondimenti si rinvia alla voce di Appendice “Plusvalenze: criteri di determinazione della base imponibile (art. 68 Tuir)”.
+
+
+I righi da T11 a T16 devono essere utilizzati dal contribuente per indicare i dati utili al calcolo dell’imposta sostitutiva sulle plusvalenze e
+altri redditi diversi derivanti da partecipazioni non qualificate e dal 1 gennaio 2018 dalle partecipazioni e da titoli non partecipativi, certifi-
+cati, valute, metalli preziosi, crediti pecuniari e altri strumenti finanziari, i cui corrispettivi siano stati percepiti nel corso del presente periodo
+d’imposta con riferimento a plusvalenze e altri redditi diversi di natura finanziaria realizzati a decorrere dal 1° luglio 2014.
+Nel rigo T11, colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi derivanti dalla cessione di partecipazioni non qua-
+lificate, dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi, ad eccezione delle cessioni
+aventi ad oggetto partecipazioni il cui costo sia stato rideterminato ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decre-
+to-legge n. 282 del 2002 e successive modificazioni.
+Nel rigo T11, colonna 2 (Totale dei costi o dei valori di acquisto), indicare l’importo complessivo del costo fiscalmente riconosciuto
+dei titoli, valute, metalli preziosi o rapporti. Per i metalli preziosi, in mancanza della documentazione attestante il costo di acquisto, indi-
+care il 75 per cento dell’importo del relativo corrispettivo indicato nella colonna 1 (per queste operazioni, poste in essere dal 1° gennaio
+2024, le plusvalenze sono determinate in misura pari al corrispettivo della cessione di cui alla colonna 1).
+La casella di colonna 1 (Costo rideterminato) del rigo T12 va barrata nel caso in cui un soggetto abbia provveduto alla rideterminazione
+del costo delle partecipazioni ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive
+modificazioni.
+Nella casella di colonna 2 (Costo affrancato) del rigo T12 va indicato:
+ il codice 1, nel caso in cui il contribuente si sia avvalso dell’opzione per l’affrancamento dei plusvalori di cui all’art. 2, comma 29, del
+    decreto-legge n. 138 del 2011;
+ il codice 2, nel caso in cui il contribuente si sia avvalso dell’opzione per l’affrancamento dei plusvalori di cui all’art. 3, comma 15, del
+    decreto legge n. 66 del 2014;
+ il codice 3, nel caso in cui il contribuente si sia avvalso di entrambe le suddette opzioni.
+Nel rigo T12, colonna 3 (Corrispettivo), indicare l’importo del corrispettivo derivante dalla singola cessione di partecipazioni non qua-
+lificate, dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi e nel rigo T12, colonna 4
+(Costo o valore di acquisto rideterminato o affrancato), il relativo costo fiscalmente riconosciuto.
+
+          Nel caso di più cessioni per le quali il contribuente abbia provveduto alla rideterminazione o affrancamento, deve es-
+          sere compilato un rigo per ogni singola cessione.
+
+
+
+                                                                         127
+

@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Si ricorda che nel caso di rideterminazione del valore d’acquisto di partecipazioni, in società non quotate, qualificate e non qua-
+lificate, effettuata con perizia giurata di stima, l’assunzione del valore “rideterminato” – in luogo del costo del valore d’acquisto
+– non consente il realizzo di minusvalenze. Inoltre, in occasione di cessioni delle partecipazioni rivalutate, il confronto tra il cor-
+rispettivo di vendita e il valore di perizia non può dar luogo a minusvalenze fiscalmente rilevanti. Ciò vale anche nell’ipotesi di
+rideterminazione parziale del costo della partecipazione.
+Nel rigo T13 (Eccedenza minusvalenze anni precedenti), vanno riportate le minusvalenze indicate nel rigo T101 e nel rigo T102 del
+quadro T del Modello 730 2025 o nel rigo RT102 e nel rigo RT101, queste ultime per una quota pari al 76,92 per cento del loro ammontare,
+del quadro RT del Modello Redditi 2025 Persone fisiche, che non sono state compensate con le plusvalenze della sezione I, da portare
+in compensazione con le plusvalenze indicate nella presente sezione.
+Nel rigo T14 (Eccedenza delle minusvalenze certificate dagli intermediari), devono essere indicate le eccedenze di minusvalenze
+certificate dagli intermediari, indicate in colonna 2, anche se relative ad anni precedenti ma non oltre il quarto indicate in colonna 1 (di
+cui anni precedenti). Si precisa che qualora dette minusvalenze siano state realizzate in un regime di tassazione al 12,50 per cento, le
+stesse sono deducibili per una quota pari al 48,08 per cento del loro ammontare, mentre se sono state realizzate in un regime di tassa-
+zione al 20 per cento, le stesse sono deducibili per una quota pari al 76,92 per cento del loro ammontare.
+Nel rigo T15 (Eccedenza d’imposta sostitutiva risultante dalla precedente dichiarazione non compensata), indicare l’eccedenza
+d’imposta sostitutiva risultante dalla precedente dichiarazione fino a concorrenza dell’importo dell’imposta sostitutiva che non è stata uti-
+lizzata in compensazione nella sezione I. A tal fine si tiene conto delle eccedenze dell’imposta sostitutiva riportate nel rigo RX20, colonna
+5 del quadro RX del Modello Redditi 2025 Persone fisiche o nel rigo 321 colonna 7 (o nel rigo 371 colonna 7 per il coniuge dichiarante)
+del modello 730-3 2025, al netto dell’importo già compensato, utilizzando il modello F24.
+Nel rigo T16 (Plusvalenze da cessione di partecipazioni in paesi a regime fiscale privilegiato) indicare l’ammontare delle plusvalenze
+di cui alla lett. c-bis) del comma 1 dell’art. 67 del Tuir, realizzate mediante la cessione di partecipazioni al capitale o al patrimonio, titoli e
+strumenti finanziari di cui all’art. 44, comma 2, lett. a), del Tuir e contratti di cui all’art. 109, comma 9, lett. b), del medesimo testo unico
+emessi o stipulati da imprese o enti residenti o localizzati in Stati o territori a regime fiscale privilegiato, individuati in base ai criteri di cui al
+comma 1 dell’articolo 47-bis del Tuir qualora il contribuente intenda far valere la sussistenza delle condizioni indicate nella lett. b) del comma
+2 dell’art. 47-bis del Tuir (per i soggetti di cui all'art. 11, comma 2, della legge n. 212 del 2000, qualora non abbiano presentato l’istanza di
+interpello probatorio prevista dal comma 3 del medesimo articolo ovvero, avendola presentata, non abbiano ricevuto risposta favorevole).
+
+SEZIONE III - Plusvalenze derivanti dalla cessione di partecipazioni qualificate
+La presente Sezione va compilata dalle persone fisiche residenti in Italia e dai soggetti non residenti per dichiarare le plusvalenze realiz-
+zate mediante cessione a titolo oneroso di partecipazioni qualificate di cui all’art. 67, comma 1, lettera c), del Tuir, nonché le plusvalenze
+realizzate da investitori non istituzionali attraverso la cessione a titolo oneroso di quote di partecipazione a fondi immobiliari anche di di-
+ritto estero, superiori al 5 per cento del patrimonio del fondo.
+Le plusvalenze derivanti da cessioni a titolo oneroso subiscono un diverso trattamento fiscale a seconda del periodo in cui la cessione
+è stata effettuata; infatti quelle poste in essere antecedentemente all’1 gennaio 2009, concorrono alla formazione del reddito comples-
+sivo nella misura del 40 per cento del loro ammontare, mentre le plusvalenze derivanti da cessioni a titolo oneroso poste in essere a
+decorrere dal 1° gennaio 2009 fino al 31 dicembre 2017 concorrono alla formazione del reddito complessivo nella misura del 49,72 per
+cento del loro ammontare. Le plusvalenze poste in essere a decorrere dal 1° gennaio 2018 fino al 31 dicembre 2018 concorrono alla
+formazione del reddito imponibile per il 58,14 per cento del loro ammontare.
+Le plusvalenze poste in essere a decorrere dal 1° gennaio 2019 vanno indicate nella sezione II in quanto assoggettate a imposta sosti-
+tutiva nella misura del 26 per cento.
+Qualora la sezione non fosse sufficiente per indicare tutte le plusvalenze, il contribuente dovrà utilizzare un ulteriore modulo.
+
+         Per ulteriori approfondimenti si rinvia alla voce di Appendice “Plusvalenze derivanti da partecipazioni qualificate”.
+
+
+I righi da T21 a T30 devono essere utilizzati per il calcolo del reddito imponibile relativo alle plusvalenze derivanti dalla cessione di par-
+tecipazioni qualificate i cui corrispettivi sono stati percepiti nel corso del presente periodo d’imposta, distinguendo tra quelli derivanti dalle
+cessioni antecedenti al 1° gennaio 2009, da quelli posti in essere dal 1° gennaio 2009 al 31 dicembre 2017 ed infine da quelli posti in es-
+sere dal 1° gennaio al 31 dicembre 2018.
+
+CESSIONI ANTECEDENTI AL 1° GENNAIO 2009
+Nel rigo T21 colonna 1 (Totale dei corrispettivi), indicare il totale dei corrispettivi delle cessioni di partecipazioni qualificate poste in es-
+sere antecedentemente al 1° gennaio 2009 ad eccezione delle cessioni aventi ad oggetto partecipazioni il cui costo sia stato ridetermi-
+nato ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-legge n. 282 del 2002 e successive modificazioni, e in colonna
+2 (Totale dei costi o dei valori di acquisto) il relativo costo di acquisto.
+Nel rigo T22, colonna 1 (Corrispettivo), indicare l’importo del corrispettivo derivante dalla singola cessione di partecipazioni qualificate,
+dalla cessione o rimborso di titoli, valute, metalli preziosi, nonché differenziali positivi e altri proventi nel caso in cui un soggetto abbia
+provveduto alla rideterminazione del costo delle partecipazioni ai sensi dell’art. 5 della legge n. 448 del 2001 e dell’art. 2 del decreto-
+legge n. 282 del 2002 e successive modificazioni e nel rigo T22, colonna 2 (Costo o valore di acquisto rideterminato), il relativo costo
+fiscalmente riconosciuto.
+Nel rigo T23 colonna 1 (Eccedenza minusvalenze anni precedenti) possono essere riportate le minusvalenze indicate nel rigo T103
+del quadro T del Modello 730 2025 o nel rigo RT103 del quadro RT del Modello Redditi 2025 Persone fisiche, da portare in compensa-
+zione con le plusvalenze derivanti da partecipazioni qualificate della presente sezione.
+
+
+                                                                          128
+

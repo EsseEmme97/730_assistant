@@ -1,0 +1,77 @@
+                                           MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+                                                 CASI DI ESONERO CON LIMITE DI REDDITO
+ È esonerato dalla presentazione della dichiarazione il contribuente che possiede esclusivamente i redditi indicati nella prima colonna,
+ nei limiti di reddito previsti nella seconda colonna, se si sono verificate le condizioni descritte nella terza colonna.
+ L’esonero non si applica se il contribuente deve restituire, in tutto o in parte, il trattamento integrativo e/o la somma che non concorre alla formazione
+ del reddito complessivo.
+                                                                           LIMITE DI REDDITO
+                     TIPO DI REDDITO                                                                                       CONDIZIONI
+                                                                                  (uguale o inferiore a)
+Terreni e/o fabbricati (comprese abitazione principale e sue pertinenze(*))                  500
+Lavoro dipendente o assimilato + altre tipologie di reddito (**)                            8.500                 Periodo di lavoro non inferiore a 365 giorni
+                                                                                                                  Periodo di pensione non inferiore a 365 giorni.
+                                                                                                                  Le detrazioni per coniuge e familiari a carico sono
+Pensione + altre tipologie di reddito (**)                                                  8.500                 spettanti e non sono dovute le addizionali regionale
+                                                                                                                  e comunale. Se il sostituto d’imposta ha operato le
+Pensione + terreni + abitazione principale e sue pertinenze (*)                      7.500 (pensione)             ritenute il contribuente può recuperare il credito pre-
+(box, cantina, ecc.)                                                                  185,92 (terreni)            sentando la dichiarazione.
+Assegno periodico corrisposto dal coniuge + altre tipologie di reddito (**)                 8.500
+È escluso l’assegno periodico destinato al mantenimento dei figli
+Redditi assimilati a quelli di lavoro dipendente e altri redditi per i quali
+la detrazione prevista non è rapportata al periodo di lavoro.
+Esempi: compensi percepiti per l’attività libero professionale intramuraria del             5.500
+personale dipendente dal Servizio sanitario nazionale, redditi da attività com-
+merciali occasionali, redditi da attività di lavoro autonomo occasionale
+Compensi derivanti esclusivamente da attività in bande musicali                          30.658,28
+e filodrammatiche che perseguono finalità dilettantistiche
+
+                                                                                                                  a) Derivanti esclusivamente da attività sportive nel
+                                                                                                                     settore del dilettantismo
+Compensi da attività sportive                                                              15.000
+                                                                                                                  b) Derivanti esclusivamente da attività nel settore
+                                                                                                                     del professionismo svolte da sportivi under 23
+
+Compensi degli addetti al controllo e alla disciplina delle corse ippiche                  15.000
+(*) Abitazione principale e pertinenze per le quali non è dovuta l’Imu.
+(**) Il reddito complessivo deve essere calcolato senza tener conto del reddito derivante dall’abitazione principale e dalle sue pertinenze.
+
+
+                                                      CONDIZIONE GENERALE DI ESONERO
+
+ In generale è esonerato dalla presentazione della dichiarazione il contribuente, non obbligato alla tenuta delle scritture contabili,
+ che possiede redditi per i quali è dovuta un’imposta non superiore ad euro 10,33 come illustrato nello schema seguente:
+ Contribuenti non obbligati alla tenuta delle scritture contabili che si trovano nella seguente condizione:
+                                            imposta lorda (*)                                                       –
+                                            detrazioni per carichi di famiglia                                      –
+                                            detrazioni per redditi di lavoro dipendente, pensione e/o altri redditi –
+                                            ritenute                                                                =
+                                            importo non superiore a euro 10,33
+ (*) L’imposta lorda è calcolata sul reddito complessivo al netto della deduzione per l’abitazione principale e relative pertinenze.
+
+
+
+6. Chi deve presentare il Modello REDDITI Persone fisiche
+
+
+ Devono presentare il modello REDDITI Persone fisiche 2026 e non possono utilizzare il modello 730 precompilato o ordinario i contribuenti che
+ si trovano in una delle seguenti situazioni:
+  nel 2025 hanno percepito:
+    – redditi derivanti da produzione di “agroenergie” che non si considerano produttive di reddito agrario;
+    – redditi d’impresa, anche in forma di partecipazione;
+    – redditi di lavoro autonomo per i quali è richiesta la partita IVA;
+    – redditi di lavoro autonomo a cui, ai fini delle imposte sui redditi, si applica l’art. 50 del Tuir (soci delle cooperative artigiane);
+    – redditi “diversi” non compresi tra quelli indicati nel quadro D, righi D4 e D5;
+    – redditi provenienti da “trust”, in qualità di beneficiario;
+  nel 2025 e/o nel 2026 non sono residenti in Italia (vedi in Appendice la voce “Condizioni per essere considerati residenti”);
+  devono presentare anche una delle seguenti dichiarazioni: IVA, IRAP, Mod. 770 (sostituti d’imposta);
+  utilizzano crediti d’imposta per redditi prodotti all’estero diversi da quelli di cui al rigo G4;
+  devono compilare il prospetto degli aiuti di Stato, ad eccezione degli agricoltori in regime di esonero che sono beneficiari unicamente di crediti
+    d'imposta da utilizzare esclusivamente in compensazione nel Mod. F24;
+  coloro che hanno destinato a locazione breve più di 4 appartamenti, poiché l’attività si considera svolta in forma imprenditoriale.
+
+
+
+
+                                                                                    7
+

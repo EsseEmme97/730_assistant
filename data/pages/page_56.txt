@@ -1,0 +1,90 @@
+                                              MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ i premi di assicurazione sostenuti in dipendenza di contratti stipulati fino al 31 dicembre 2024;
+ le rate delle spese detraibili ai sensi dell’articolo 16-bis del Tuir o di altre disposizioni normative sostenute fino al 31 dicembre 2024.
+
+            Si precisa, in ogni caso, che rimane ferma la disposizione per la quale la detrazione d’imposta varia per i titolari di reddito
+            complessivo superiore a 120.000 euro. Ne consegue che il contribuente con un reddito complessivo superiore a 75.000
+            euro, ma non superiore a 120.000 euro, determina l’ammontare massimo degli oneri e delle spese ammessi in detrazione
+            e beneficia delle detrazioni per l’intero importo. Qualora, invece, il reddito complessivo percepito nell’anno di riferimento
+            sia superiore a 120.000 euro, il contribuente, dopo aver determinato l’ammontare massimo degli oneri e delle spese am-
+            messi in detrazione, beneficia delle detrazioni (vedere la tabella “Spese per le quali la detrazione varia per i titolari di red-
+            dito complessivo superiore a 120.000 euro” nella sezione I del quadro E) per la parte corrispondente al rapporto tra l’im-
+            porto di 240.000 euro, diminuito del reddito complessivo, e 120.000 euro.
+
+            Per ulteriori approfondimenti si rinvia alla circolare n. 6/E del 29 maggio 2025.
+
+
+Barrare la casella “RIORDINO DELLE DETRAZIONI NON AUTOMATIZZATO” presente nell’intestazione del Quadro E se il contribuente
+sceglie di individuare autonomamente gli oneri e le spese da imputare nel conteggio ai fini del calcolo della detrazione, fermo restando gli
+specifici limiti previsti da ciascuna norma agevolativa e sulla base dell’ammontare massimo determinato.
+Nella nuova tabella che segue sono riportati gli oneri e le spese detraibili coinvolti dal riordino delle detrazioni.
+
+
+                 ELENCO DEGLI ONERI E DELLE SPESE DETRAIBILI ALLE QUALI SI APPLICA IL RIORDINO DELLE DETRAZIONI
+                            PER I CONTRIBUENTI CON REDDITO COMPLESSIVO SUPERIORE A 75.000 EURO
+ CODICE /                                                                                    CODICE /
+                                    DESCRIZIONE                                 RIGO                                                DESCRIZIONE                                    RIGO
+  ANNO                                                                                        ANNO
+             Interessi per mutui ipotecari per acquisto abitazione                                          Erogazioni liberali al fondo per l’ammortamento di titoli
+   57                                                                             E7               35                                                                           da E8 a E10
+             principale stipulati dal 1° gennaio 2025                                                       di Stato
+                                                                                                            Spese sostenute per l’acquisto di abbonamenti ai servizi
+   12        Spese d’istruzione                                               da E8 a E10          40                                                                                ”
+                                                                                                            di trasporto pubblico locale, regionale e interregionale
+
+   13        Spese universitarie                                                  ”                44       Spese per minori o maggiorenni con DSA                                   ”
+                                                                                                            Premi per assicurazioni sulla vita e contro gli infortuni
+   14        Spese funebri                                                        ”                51                                                                                ”
+                                                                                                            per contratti stipulati dal 1° gennaio 2025
+                                                                                                            Premi per assicurazioni per tutela delle persone con necessità
+   16        Attività sportive dei ragazzi                                        ”                52                                                                                ”
+                                                                                                            di sostegno intensivo per contratti stipulati dal 1° gennaio 2025
+                                                                                                            Premi per assicurazioni per rischio di non autosufficienza
+   17        Intermediazioni immobiliare                                          ”                53                                                                                ”
+                                                                                                            per contratti stipulati dal 1° gennaio 2025
+             Spese per canoni di locazione sostenute da studenti                                            Premi per assicurazioni per il rischio di eventi calamitosi
+   18                                                                             ”                54                                                                                ”
+             universitari fuori sede                                                                        per contratti stipulati dal 1° gennaio 2025
+             Erogazioni liberali alle società ed associazioni sportive                                      Interessi per mutui ipotecari per costruzione abitazione
+   21                                                                             ”                55                                                                                ”
+             dilettantistiche                                                                               principale stipulati dal 1° gennaio 2025
+                                                                                                            Interessi per prestiti o mutui agrari stipulati
+   22        Contributi associativi alle società di mutuo soccorso                ”                56                                                                                ”
+                                                                                                            dal 1° gennaio 2025
+             Erogazioni liberali a favore della società di cultura                                          Erogazioni liberali a favore delle ONLUS e delle popolazioni
+   24                                                                             ”                61                                                                                ”
+             Biennale di Venezia                                                                            colpite da calamità pubbliche o eventi straordinari
+
+   25        Spese relative a beni soggetti a regime vincolistico                 ”                62       Erogazioni liberali a favore dei partiti politici                        ”
+                                                                                                            Erogazioni liberali in denaro o natura a favore
+   26        Erogazioni liberali per attività culturali ed artistiche             ”                71                                                                                ”
+                                                                                                            delle ONLUS, APS e ETS
+                                                                                                            Erogazioni liberali in denaro o natura a favore
+   27        Erogazioni liberali a favore di enti operanti nello spettacolo       ”                76                                                                                ”
+                                                                                                            delle organizzazioni di volontariato (OV) e degli ETS
+             Erogazioni liberali a favore di fondazioni operanti                                            Premi per rischio eventi calamitosi per assicurazioni stipulate
+   28                                                                             ”                81       contestualmente alla cessione del credito d’imposta relativo agli        ”
+             nel settore musicale                                                                           interventi sisma bonus al 110% ad un’impresa di assicurazione
+   29        Spese veterinarie                                                    ”                98       Altre spese detraibili incluse nel riordino delle detrazioni             ”
+             Spese sostenute per servizi di interpretariato                                                 Spese per gli interventi di recupero del patrimonio
+   30                                                                             ”          anno 2025                                                                          da E41 a E43
+             dai soggetti riconosciuti sordi                                                                edilizio, per le misure antisismiche e per il superbonus
+             Erogazioni liberali a favore degli istituti scolastici                                          Spese per l’installazione infrastrutture di ricarica dei
+   31                                                                             ”          anno 2025                                                                              E56
+             di ogni ordine e grado                                                                         veicoli elettrici.
+             Spese relative ai contributi versati per il riscatto                            anno 2025 Spese per l’arredo degli immobili ristrutturati
+   32                                                                             ”                                                                                                 E57
+             degli anni di laurea dei familiari a carico                                         (rata 1)
+
+   33        Spese per asili nido                                                 ”          anno 2025 Spese per interventi finalizzati al risparmio energetico                 da E61 a E62
+
+                                                                                                            Donazioni effettuate all’ente ospedaliero “Ospedali
+                                                                                                    2                                                                               E83
+                                                                                                            Galliera” di Genova
+
+
+
+
+                                                                                            56
+

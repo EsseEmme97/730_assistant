@@ -1,0 +1,72 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+       l’immobile in parte utilizzato come abitazione principale e in parte concesso in locazione a canone “concordato” con opzione per
+         il regime della cedolare secca, situato in uno dei comuni per i quali è stato deliberato lo stato di emergenza o sono stati in-
+         teressati dagli eventi sismici del 2016 (vedi istruzioni al codice ‘8’).
+         In questo caso devono essere compilate le caselle di colonna 11 “Cedolare secca” e di colonna 13 “Altri dati”. Chi presta l’assi-
+         stenza fiscale calcolerà sul reddito imponibile l’imposta sostitutiva con l’aliquota agevolata del 10 per cento;
+‘14’ immobile situato nella regione Abruzzo, dato in locazione a persone residenti o con dimora abituale nei territori colpiti dal sisma del
+     6 aprile 2009, le cui abitazioni principali sono state distrutte o dichiarate inagibili, secondo quanto previsto dall’art. 5 dell’ordinanza
+     ministeriale n. 3813 del 29 settembre 2009. Va compilata la sezione II del quadro B.
+      Nel caso di applicazione della tassazione ordinaria chi presta l’assistenza fiscale calcolerà la riduzione del 30 per cento del reddito.
+      Nel caso di opzione per il regime della cedolare secca va indicato il relativo codice in colonna 11 “Cedolare secca”, chi presta l’as-
+      sistenza fiscale calcolerà sul reddito imponibile la corrispondente imposta sostitutiva.
+      Il codice 14 dovrà essere utilizzato anche qualora l’immobile, nel corso del periodo d’imposta, in parte è tenuto a disposizione e
+      in parte concesso in locazione ai soggetti sopra indicati;
+‘15’ immobile situato nella regione Abruzzo dato in comodato a persone residenti o con dimora abituale nei territori colpiti dal sisma del
+     6 aprile 2009, le cui abitazioni principali sono state distrutte o dichiarate inagibili, secondo quanto previsto dall’art. 5 dell’ordinanza
+     ministeriale n. 3813 del 29 settembre 2009;
+‘16’ reddito dei fabbricati attribuito da società semplice imponibile ai fini Irpef (fabbricati locati o con esenzione Imu). Il reddito va riportato
+      nella colonna 1, senza indicare giorni e percentuale di possesso;
+‘17’ reddito dei fabbricati attribuito da società semplice non imponibile ai fini Irpef (fabbricati non locati senza esenzione Imu). Il reddito
+     va riportato nella colonna 1, senza indicare giorni e percentuale di possesso.
+Colonna 3 (Periodo di possesso): indicare per quanti giorni è stato posseduto l’immobile (365 per l’intero anno). Se vengono utilizzati
+più righi per indicare le diverse situazioni relative al singolo fabbricato, la somma dei giorni presenti nei singoli righi non può essere su-
+periore a 365. Il reddito dei fabbricati di nuova costruzione va dichiarato a partire dalla data in cui il fabbricato è diventato idoneo all’uso
+cui è destinato o è stato comunque utilizzato dal possessore.
+Se l’immobile è stato parzialmente locato, i giorni in cui si è verificata la contemporanea locazione di porzioni dell’immobile vanno contati
+una sola volta.
+
+ESEMPIO
+  Sono stipulati più contratti di locazione breve di porzioni di unità abitative:
+  porzione A, contratto di durata 1° agosto – 16 agosto 2025
+  porzione B, contratto di durata 10 agosto – 20 agosto 2025
+  Il totale dei giorni da indicare nella colonna 3 è 20.
+Se il periodo di locazione è a cavallo di due anni (ad esempio dal 24 dicembre 2024 al 7 gennaio 2025), riportare solo i giorni del periodo
+di locazione relativo al 2025.
+
+ESEMPIO
+  Il 30 ottobre 2025 è stipulato un contratto di locazione breve con periodo di soggiorno dal 24 dicembre 2025 al 7 gennaio 2026.
+  Nella colonna 3 va indicato il numero 8 corrispondente al numero di giorni che va dal 24 al 31 dicembre 2025.
+
+Colonna 4 (Percentuale di possesso): indicare la quota di possesso espressa in percentuale (100 se per intero).
+Colonna 5 (Codice canone): da compilare se tutto o parte dell’immobile è dato in locazione.
+Indicare uno dei seguenti codici corrispondenti alla percentuale del canone che viene riportata nella colonna 6 “Canone di locazione”:
+‘1’ 95% del canone nel caso di applicazione della tassazione ordinaria;
+‘2’ 75% del canone nel caso di applicazione della tassazione ordinaria, se il fabbricato è situato nella città di Venezia centro e nelle isole
+     della Giudecca, Murano e Burano;
+‘3’ 100% del canone nel caso di opzione per il regime della cedolare secca;
+‘4’ 65% del canone, nel caso di applicazione della tassazione ordinaria, se l’immobile è riconosciuto di interesse storico o artistico, in
+     base al decreto legislativo 22 gennaio 2004, n. 42.
+Colonna 6 (Canone di locazione): da compilare se tutto o parte dell’immobile è dato in locazione.
+Riportare il 95% del canone annuo che risulta dal contratto di locazione se nella colonna 5 (Codice canone) è stato indicato il codice 1,
+il 75% del canone se nella colonna 5 è stato indicato il codice 2, il 100% del canone se nella colonna 5 è stato indicato il codice 3, il 65%
+del canone se nella colonna 5 è stato indicato il codice 4.
+
+          Se il fabbricato è concesso in locazione solo per una parte dell’anno, il canone annuo va indicato in proporzione ai
+          giorni (colonna 3) di durata della locazione.
+
+In caso di comproprietà il canone va indicato per intero indipendentemente dalla quota di possesso.
+L’ammontare del canone da indicare in questa colonna è determinato calcolando l’eventuale rivalutazione automatica sulla base dell’in-
+dice Istat e della maggiorazione spettante in caso di sublocazione. La somma va diminuita delle spese di condominio, luce, acqua, gas,
+portiere, ascensore, riscaldamento e simili, se comprese nel canone.
+
+Se il canone è riferito ad un contratto di locazione breve per cui si è optato per la cedolare secca, l’ammontare da indicare in questa co-
+lonna è pari al 100% del corrispettivo lordo, pertanto la somma non va diminuita delle spese sostenute dal locatore e delle somme adde-
+bitate a titolo forfettario al locatario per prestazioni accessorie.
+La somma va diminuita delle spese per servizi accessori solo se sono sostenute direttamente dal conduttore o sono a questi riaddebitate
+dal locatore sulla base dei consumi effettivamente sostenuti.
+
+
+                                                                        30
+

@@ -1,0 +1,68 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+ il reddito d’impresa o di lavoro autonomo assoggettato ad imposta sostitutiva in applicazione del regime fiscale di vantaggio per l’im-
+  prenditoria giovanile e lavoratori in mobilità (art. 27, commi 1 e 2, del D.L. 6 luglio 2011, n. 98);
+ il reddito d’impresa o di lavoro autonomo assoggettato ad imposta sostitutiva in applicazione del regime forfetario per gli esercenti at-
+  tività d’impresa, arti o professioni (art. 1, commi da 54 a 89, legge 23 dicembre 2014, n. 190).
+ le mance elargite dai clienti ai lavoratori del settore privato, impiegati nelle strutture ricettive e negli esercizi di somministrazione di ali-
+  menti e bevande, assoggettate a imposta sostitutiva.
+Ai fini della fruizione delle detrazioni per carichi di famiglia, sono considerati a carico:
+ il coniuge non legalmente ed effettivamente separato;
+ i figli (compresi i figli adottivi, affidati o affiliati e i figli conviventi del coniuge deceduto) di età pari o superiore a 21 anni, ma inferiore a
+  30 anni, nonché figli di età pari o superiore a 30 anni con disabilità accertata ai sensi dell’articolo 3 della legge 5 febbraio 1992, n. 104.
+  Per i figli con disabilità di età pari o superiore a 21 anni le detrazioni fiscali di cui al citato articolo 12 sono cumulabili con l’Assegno
+  Unico Universale eventualmente percepito;
+ gli ascendenti (ad esempio i genitori) a condizione che convivano con il contribuente.
+Le detrazioni per carichi di famiglia non spettano ai contribuenti che non sono cittadini italiani o di uno Stato membro dell'Unione europea
+o di uno Stato aderente all'Accordo sullo Spazio economico europeo in relazione ai familiari residenti all'estero (art. 12, comma 2-bis, Tuir).
+Dal 2025 non possono fruire delle detrazioni per familiari fiscalmente a carico anche se conviventi con il contribuente o se ricevano dallo
+stesso assegni alimentari non risultanti da provvedimenti dell’Autorità giudiziaria:
+ il coniuge legalmente ed effettivamente separato;
+ i discendenti dei figli;
+ i generi e le nuore;
+ il suocero e la suocera;
+ i fratelli e le sorelle (anche unilaterali).
+Tuttavia, il contribuente può fruire delle detrazioni e delle deduzioni spettanti per gli oneri e per le spese sostenuti per gli altri familiari di
+cui sopra, conviventi o che percepiscono assegni alimentari, pur non spettando la detrazione per carichi di famiglia.
+Se nel corso del 2025 è cambiata la situazione di un familiare, bisogna compilare un rigo per ogni situazione.
+Le detrazioni per carichi di famiglia variano in base al reddito, quindi chi presta l’assistenza fiscale dovrà calcolare l’ammontare delle
+detrazioni effettivamente spettanti tenendo conto di quanto previsto dall’art. 12 del Tuir.
+A seconda della situazione reddituale del contribuente le detrazioni per carichi di famiglia possono spettare per intero, solo in parte o non
+spettare (vedere in Appendice la “tabella 3” – detrazioni per coniuge a carico, la “tabella 4” – detrazione ordinaria per figli a carico, la “ta-
+bella 5” – detrazioni per ascendenti a carico).
+Dal 1° marzo 2022 le detrazioni per i figli a carico di cui all’art. 12 del Tuir di età inferiore a 21 anni sono state sostituite dall’assegno unico
+che è erogato dall’INPS a seguito di apposita richiesta.
+Nel caso in cui non si avesse diritto alla detrazione per i figli a carico, ad esempio perché il primo figlio è nato a maggio 2025, non viene
+meno la necessità di indicare i dati dei figli nel prospetto dei familiari a carico poiché questi dati sono necessari per riconoscere le altre
+agevolazioni previste per i figli a carico.
+
+         Per ulteriori approfondimenti si rinvia alle circolari n. 4/E del 18 febbraio 2022 e n. 4/E del 16 maggio 2025.
+
+
+Come compilare il rigo relativo al coniuge
+Nel rigo 1 indicare i dati relativi al coniuge. Le parole “coniuge”, “coniugi” o termini equivalenti si intendono riferiti anche ad ognuna delle
+parti dell’unione civile tra persone dello stesso sesso (art. 1, comma 20, della legge n. 76 del 2016).
+Colonna 1: barrare la casella ‘C’.
+Colonna 5 (codice fiscale): indicare il codice fiscale del coniuge.
+Il codice fiscale del coniuge deve essere indicato anche se non è fiscalmente a carico.
+Colonna 6 (n. mesi a carico): utilizzare questa casella solo se il coniuge è stato a carico. Indicare ‘12’ se il coniuge è stato a carico per
+tutto il 2025. In caso di matrimonio, decesso, separazione legale ed effettiva, scioglimento o annullamento del matrimonio o cessazione
+dei suoi effetti civili nel corso del 2025, riportare il numero dei mesi per i quali il coniuge è stato a carico. Per esempio, in caso di matri-
+monio celebrato a giugno del 2025, la detrazione spetta per sette mesi, pertanto, nella casella indicare ‘7’.
+Come compilare i righi relativi ai familiari a carico
+Righi da 2 a 5 (I dati relativi al primo figlio devono essere indicati nel rigo 2)
+Colonna 1: barrare la casella ‘F1’ se il familiare indicato è il primo figlio a carico (vale a dire quello di età anagrafica maggiore tra quelli
+a carico) e la casella ‘F’ per i figli successivi al primo (vedere in Appendice la voce “Familiari a carico - Casi particolari di compilazione
+della casella F1”).
+I dati dei figli devono essere indicati nel prospetto dei familiari a carico anche nel caso in cui non si avesse diritto alla detrazione per figli
+a carico (per esempio i figli di età inferiore a 21 anni o di età pari o superiore a 30 anni, in assenza di disabilità)
+Colonna 2: barrare la casella ‘G’ se si tratta dei soli ascendenti conviventi (ad esempio i genitori).
+Colonna 3: barrare la casella ‘D’ se si tratta di un figlio con disabilità. Se viene barrata questa casella non è necessario barrare anche la
+casella ‘F’. Si precisa che è considerata persona con disabilità quella riconosciuta tale ai sensi dell’art. 3 della legge 5 febbraio 1992, n. 104.
+Colonna 4: barrare la casella ‘P’ se si tratta di altri familiari , che convivono con il contribuente o percepiscono assegni alimentari non risul-
+tanti da provvedimenti dell'autorità giudiziaria, diversi dal coniuge non legalmente ed effettivamente separato, dai figli (compresi quelli nati
+fuori del matrimonio riconosciuti, quelli adottivi, affiliati o affidati, e quelli conviventi del coniuge deceduto) e dagli ascendenti.
+
+
+                                                                         19
+

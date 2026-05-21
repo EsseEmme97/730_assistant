@@ -1,0 +1,69 @@
+                                     MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Colonna 8A (Opzione 2023)
+Barrare la casella in caso di opzione per la ripartizione in dieci quote annuali di pari importo delle spese Superbonus sostenute dal 1°
+gennaio 2023 al 31 dicembre 2023.
+Tale facoltà poteva essere esercitata – su opzione irrevocabile del contribuente – tramite una dichiarazione dei redditi integrativa di quella
+presentata per il periodo d’imposta 2023, da presentare entro il termine stabilito per la presentazione della dichiarazione dei redditi rela-
+tiva al periodo d’imposta 2024.
+Se dalla dichiarazione integrativa emergeva una maggiore imposta dovuta, quest’ultima era versata, senza applicazione di sanzioni e in-
+teressi, entro il termine per il versamento del saldo delle imposte sui redditi relative al periodo d’imposta 2024.
+Colonna 9 (Importo spesa): indicare l’intero importo delle spese sostenute nell’anno riportato in colonna 1. Nel caso di acquisto di im-
+mobili ricostruiti (codice ‘10’ o codice ‘11’ in colonna 2), l’importo da indicare è pari al prezzo della singola unità immobiliare, risultante
+nell’atto pubblico di compravendita. Nel caso di acquisto o assegnazione di immobili ristrutturati (codice ‘4’ in colonna 4), l’importo da in-
+dicare è pari al 25 per cento del prezzo di acquisto. Nel caso di spese sostenute per lavori che proseguono in più anni (codice ‘1’in colonna
+4), se le spese sostenute nel 2025 riguardano la prosecuzione di un intervento iniziato in anni precedenti, su una singola unità immobiliare
+posseduta da un unico proprietario, l’importo da indicare nella colonna 9 non può essere superiore alla differenza tra 96.000 euro e quanto
+speso negli anni pregressi dal contribuente, in relazione allo stesso intervento. Per gli acquisti o le assegnazioni di immobili facenti parte
+di edifici ristrutturati e per la realizzazione di box o posti auto pertinenziali, effettuati fino al 2017, se si intende fruire anche della detrazione
+del 50 per cento dell’IVA pagata al costruttore (rigo E59), dall’importo delle spese sostenute va sottratto l’importo del 50 per cento dell’IVA
+pagata.
+Colonna 10 (N. d’ordine immobile): per le spese sostenute nel 2025 devono essere compilate questa colonna e la successiva sezione
+III-B, relativa ai dati identificativi dell’immobile oggetto dei lavori.
+Nella presente colonna 10 va indicato un numero progressivo per identificare l’immobile oggetto degli interventi di ristrutturazione. Ripor-
+tare lo stesso numero anche nella colonna 1 della seguente sezione III-B.
+Se sono stati effettuati più interventi sullo stesso immobile e quindi sono stati compilati più righi della sezione III-A, va riportato lo stesso numero
+d’ordine identificativo nella colonna 10 di tutti i righi compilati per il medesimo immobile e va compilato un unico rigo nella sezione III-B.
+Gli interventi su parti comuni condominiali devono comunque essere individuati con uno specifico numero progressivo.
+
+Esempi di compilazione
+
+Esempio 1             Spese di ristrutturazione sostenute nel 2024: 30.000,00 euro;
+                      spese di ristrutturazione sostenute nel 2025, in prosecuzione del medesimo intervento: 10.000,00 euro.
+                      L’importo da indicare in colonna 9 è di 10.000,00 euro.
+
+Esempio 2             Spese di ristrutturazione sostenute nel 2023: 30.000,00 euro;
+                      spese di ristrutturazione sostenute nel 2024, in prosecuzione del medesimo intervento: 10.000,00 euro;
+                      spese di ristrutturazione sostenute nel 2025, in prosecuzione del medesimo intervento: 60.000,00 euro.
+
+                     In questo caso, essendo stato superato il limite massimo di 96.000,00 euro, l’importo da indicare in colonna 9 è
+                     di 56.000,00 euro, dato dalla seguente operazione:
+                     96.000,00 (limite massimo) – 40.000,00 (somma complessiva sostenuta negli anni 2023 e 2024).
+
+SEZIONE III B - Dati catastali identificativi degli immobili e altri dati per fruire della detrazione
+Per gli interventi di recupero del patrimonio edilizio iniziati a partire dal 2011, nella dichiarazione dei redditi vanno indicati i dati catastali
+identificativi degli immobili e gli altri dati necessari per fruire della detrazione.
+La presente sezione deve essere compilata per le spese sostenute nel 2025. Per le spese sostenute dal 2016 al 2024 non è obbligatorio
+indicare nuovamente i dati identificativi degli immobili, se questi sono già stati riportati nelle dichiarazioni dei redditi presentate con rife-
+rimento a tali anni d’imposta.
+Se i righi disponibili nel modello non sono sufficienti occorre compilare dei moduli aggiuntivi secondo le istruzioni fornite nel paragrafo
+“Modelli aggiuntivi”, parte II, capitolo 7.
+Oltre alla presente sezione deve essere compilata anche la colonna 10 della precedente sezione III-A.
+
+Righi E51 e E52 - Dati catastali identificativi dell’immobile
+Colonna 1 (N. d’ordine immobile): riportare il numero progressivo, che identifica l’immobile oggetto degli interventi di ristrutturazione,
+indicato nella colonna 10 della Sezione III A del quadro E. Nel caso in cui siano stati effettuati più interventi con riferimento allo stesso im-
+mobile e quindi siano stati compilati più righi della Sezione III-A indicando lo stesso numero d’ordine nella colonna 10, nella presente se-
+zione deve essere compilato un solo rigo.
+Colonna 2 (Condominio): la casella deve essere barrata nel caso di interventi effettuati su parti comuni condominiali. I singoli condomini,
+barrando questa casella, dichiarano che la spesa riportata nella sezione III-A del quadro E si riferisce ad interventi effettuati su parti co-
+muni condominiali. In questo caso nella colonna 3 della sezione III-A va riportato il codice fiscale del condominio o del condomino che ha
+effettuato il bonifico se si tratta del così detto “condominio minimo” per cui non è stato richiesto il codice fiscale. Non devono essere com-
+pilate le successive colonne dei righi E51 e E52, relative ai dati catastali dell’immobile, in quanto tali dati saranno indicati dall’amministra-
+tore di condominio, ove nominato, nel quadro K (o AC se utilizza il Mod. REDDITI 2026) della propria dichiarazione dei redditi.
+Colonna 3 (Codice Comune): indicare il codice catastale del comune dove è situata l’unità immobiliare. Il codice Comune può essere
+a seconda dei casi di quattro o cinque caratteri come indicato nel documento catastale.
+
+
+                                                                          86
+

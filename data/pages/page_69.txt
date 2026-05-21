@@ -1,0 +1,71 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+     premi relativi alle assicurazioni sulla vita e contro gli infortuni indicati nella sezione “Oneri detraibili” (punti da 341 a 352) della
+     Certificazione Unica con i codici onere 36 e 51;
+‘39’ per i premi relativi alle assicurazioni aventi per oggetto il rischio di non autosufficienza nel compimento degli atti della vita
+     quotidiana per contratti stipulati fino al 31 dicembre 2024. I premi sostenuti in dipendenza di contratti stipulati dal 1° gennaio 2025
+     vanno indicati con il codice ‘53’. La detrazione riguarda i premi per le assicurazioni aventi per oggetto il rischio di non autosufficienza
+     nel compimento degli atti della vita quotidiana. La detrazione spetta a condizione che l’impresa di assicurazione non possa recedere
+     dal contratto. Con decreto del Ministero delle finanze, sentito l’Istituto per la vigilanza sulle assicurazioni private (ISVAP), sono sta-
+     bilite le caratteristiche alle quali devono rispondere i contratti che assicurano il rischio di non autosufficienza.
+     L’importo non deve complessivamente superare 1.291,14 euro, al netto dei premi per le assicurazioni aventi per oggetto il rischio di
+     morte o di invalidità permanente (codici 36 e 51) e dei premi per le assicurazioni finalizzate alla tutela delle persone con necessità
+     di sostegno intensivo (codici 38 e 52), e deve comprendere anche i premi di assicurazione indicati nella sezione “Oneri detraibili”
+     (punti da 341 a 352) della Certificazione Unica con i codici onere 39 e 53;
+‘40’ per le spese sostenute per l’acquisto degli abbonamenti ai servizi di trasporto pubblico locale, regionale e interregionale.
+     La detrazione spetta per le spese sostenute sia per i familiari fiscalmente a carico sia per il contribuente stesso per un importo com-
+     plessivo non superiore a 250 euro.
+     L’importo deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il
+     codice onere 40. Non possono essere indicate le spese sostenute nel 2025 che nello stesso anno sono state rimborsate dal datore
+     di lavoro in sostituzione delle retribuzioni premiali e indicate nella sezione “Rimborsi di beni e servizi non soggetti a tassazione – art.
+     51 Tuir” (punti da 701 a 706) della Certificazione Unica con il codice onere 40;
+‘43’ per i premi relativi alle assicurazioni aventi per oggetto il rischio di eventi calamitosi stipulate a decorrere dal 1° gennaio 2018
+     fino al 31 dicembre 2024 e relative a unità immobiliari ad uso abitativo. I premi sostenuti in dipendenza di contratti stipulati dal 1°
+     gennaio 2025 vanno indicati con il codice ‘54’.
+     L’importo deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con i
+     codici onere 43 e 54;
+‘44’ per le spese sostenute in favore dei minori o di maggiorenni con disturbo specifico dell’apprendimento (DSA). La detrazione
+     spetta fino al completamento della scuola secondaria di secondo grado, per l’acquisto di strumenti compensativi e di sussidi tecnici
+     informatici di cui alla legge 8 ottobre 2010, n. 170, necessari all’apprendimento, nonché per l’uso di strumenti compensativi che fa-
+     voriscano la comunicazione verbale e che assicurino ritmi graduali di apprendimento delle lingue straniere.
+     La detrazione spetta per le spese sostenute sia per i familiari fiscalmente a carico sia per il contribuente stesso.
+     L’importo deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il
+     codice onere 44;
+‘45’ per le spese sostenute per l’iscrizione annuale e l’abbonamento di ragazzi di età compresa tra 5 e 18 anni a conservatori
+      di musica, a istituzioni di alta formazione artistica, musicale e coreutica (AFAM) legalmente riconosciute ai sensi della legge
+      21 dicembre 1999, n. 508, a scuole di musica iscritte nei registri regionali nonché a cori, bande e scuole di musica riconosciuti
+      da una pubblica amministrazione, per lo studio e la pratica della musica.
+     Il contribuente può fruire della detrazione, fino ad un importo non superiore per ciascun ragazzo a 1.000 euro, solo se il reddito com-
+     plessivo non supera i 36.000 euro. Nel limite di reddito deve essere computato anche il reddito dei fabbricati assoggettato alla ce-
+     dolare secca sulle locazioni.
+     La detrazione spetta anche se le spese sono state sostenute per i familiari fiscalmente a carico (ad esempio i figli). La detrazione
+     può essere ripartita tra gli aventi diritto (ad esempio i genitori). In questo caso sul documento di spesa va indicata la quota detratta
+     da ognuno di essi. La spesa complessiva non può comunque superare 1.000 euro per ciascun ragazzo.
+     Se la spesa riguarda più di un ragazzo, occorre compilare più righi da E8 a E10 riportando in ognuno di essi il codice 45 e la spesa
+     sostenuta con riferimento a ciascun ragazzo.
+     Per fruire della detrazione il contribuente deve effettuare il pagamento con versamento postale o bancario, ovvero con carte di debito,
+     carte di credito, carte prepagate, assegni bancari e circolari.
+     L’importo deve comprendere le spese indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il
+     codice onere 45;
+‘98’ per le altre spese per le quali spetta la detrazione d’imposta del 19 per cento, incluse nel riordino delle detrazioni. L’importo
+     deve comprendere le somme indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il codice
+     onere 98.
+‘99’ per le altre spese per le quali spetta la detrazione d’imposta del 19 per cento, non incluse nel riordino delle detrazioni. L’importo deve
+     comprendere le somme indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con il codice onere 99.
+
+I codici, da indicare nei righi da E8 a E10, che identificano le spese per le quali spetta la detrazione del 26 per cento sono i seguenti:
+61’ per le erogazioni liberali in denaro per un importo non superiore a 30.000 euro annui a favore delle organizzazioni non lucra-
+     tive di utilità sociale (ONLUS), delle iniziative umanitarie, religiose o laiche, gestite da fondazioni, associazioni, comitati ed enti
+     individuati con decreto del Presidente del Consiglio dei ministri, nei Paesi non appartenenti all’Organizzazione per la cooperazione
+     e lo sviluppo economico (OCSE).
+     Sono ricomprese nel codice ‘61’ le erogazioni liberali in denaro a favore delle popolazioni colpite da calamità pubbliche o da
+     altri eventi straordinari, anche se avvenuti in altri Stati.
+     Le erogazioni devono essere effettuate con versamento postale o bancario, o con carte di debito, carte di credito, carte prepagate,
+     assegni bancari e circolari. Per le erogazioni liberali effettuate tramite carta di credito è sufficiente la tenuta e l’esibizione, in caso di
+     eventuale richiesta dell’amministrazione finanziaria, dell’estratto conto della società che gestisce la carta.
+     L’importo deve comprendere le erogazioni indicate nella sezione “Oneri detraibili” (punti da 341 a 352) della Certificazione Unica con
+     il codice onere 61 e con il codice onere 20.
+
+
+                                                                       69
+

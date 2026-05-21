@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Modalità di arrotondamento
+Gli importi da indicare nella dichiarazione devono essere arrotondati all’unità di euro per eccesso se la frazione decimale è uguale o su-
+periore a cinquanta centesimi di euro oppure per difetto se inferiore a questo limite (ad esempio 65,50 diventa 66; 65,51 diventa 66; 65,49
+diventa 65).
+Sul modello sono prestampati due zeri finali in corrispondenza degli spazi nei quali vanno indicati gli importi.
+Conversione delle valute estere dei Paesi non aderenti all’euro
+In tutti i casi in cui è necessario convertire in euro redditi, spese e oneri originariamente espressi in valuta estera deve essere utilizzato
+il cambio indicativo di riferimento del giorno in cui gli stessi sono stati percepiti o sostenuti o quello del giorno precedente più prossimo.
+Se in quei giorni il cambio non è stato fissato, va utilizzato il cambio medio del mese. I cambi del giorno delle principali valute sono pub-
+blicati nella Gazzetta Ufficiale. I numeri arretrati della Gazzetta possono essere richiesti alle Librerie dello Stato o alle loro corrispondenti.
+Per conoscere il cambio in vigore in un determinato giorno si può consultare il sito Internet della Banca d’Italia, all’indirizzo:
+https://www.bancaditalia.it/compiti/operazioni-cambi/cambi/index.html.
+Modelli aggiuntivi
+Se lo spazio disponibile nel modello non è sufficiente per i dati che è necessario inserire, occorrerà riempire altri moduli, numerandoli pro-
+gressivamente nell’apposita casella posta in alto a destra indicando sempre il codice fiscale nell’apposito spazio. Il numero complessivo
+dei modelli compilati per ciascun contribuente va riportato nella casella posta nel riquadro “Firma dichiarazione” della prima facciata del
+Modello base compilato.
+Ad esempio, se nel quadro E (Sez. III) devono essere indicati i dati relativi a più di tre interventi di recupero del patrimonio edilizio, può
+essere utilizzato un ulteriore modulo del quadro E, riportando in alto a destra il codice fiscale e il numero “2” nella casella “Mod. N.”. Infine,
+nella casella “N. modelli compilati” va riportato il numero “2”, per evidenziare che oltre al Modello base è stato compilato anche il secondo
+modulo del quadro E.
+Proventi sostitutivi e interessi
+I proventi sostitutivi di redditi (ad esempio la cassa integrazione, l’indennità di disoccupazione, la mobilità, l’indennità di maternità, ecc.)
+e gli interessi moratori e per dilazioni di pagamento devono essere dichiarati utilizzando gli stessi quadri nei quali vanno dichiarati i redditi
+che sostituiscono o i crediti a cui si riferiscono (vedi in Appendice la voce “Proventi sostitutivi e interessi”).
+Fondo patrimoniale
+Il fondo patrimoniale (artt. 167 - 171 c.c.) è un complesso di beni, appartenenti ad un terzo o ad entrambi i coniugi o ad uno solo di essi,
+destinati al soddisfacimento dei bisogni e degli interessi della famiglia.
+I redditi dei beni che formano oggetto del fondo patrimoniale sono imputati per metà del loro ammontare a ciascuno dei coniugi (art. 4,
+comma 1, lett. b) del Tuir.
+Usufrutto legale
+I genitori devono includere nella propria dichiarazione anche i redditi dei figli minori sui quali hanno l’usufrutto legale. I genitori esercenti
+la potestà hanno in comune l’usufrutto dei beni del figlio minore. Tuttavia, non sono soggetti ad usufrutto legale:
+ i beni acquistati dal figlio con i proventi del proprio lavoro;
+ i beni lasciati o donati al figlio per intraprendere una carriera, un’arte o una professione;
+ i beni lasciati o donati con la condizione che i genitori esercenti la potestà o uno di essi non ne abbiano l’usufrutto (la condizione però,
+   non ha effetto per i beni spettanti al figlio a titolo di legittima);
+ i beni pervenuti al figlio per eredità, legato o donazione e accettati nell’interesse del figlio contro la volontà dei genitori esercenti la po-
+   testà (se uno solo di essi era favorevole all’accettazione, l’usufrutto legale spetta esclusivamente a questi);
+ le pensioni di reversibilità da chiunque corrisposte.
+I redditi dei figli minori non soggetti ad usufrutto legale devono, invece, essere dichiarati a nome di ciascun figlio da uno dei genitori (se
+la potestà è esercitata da uno solo dei genitori la dichiarazione deve essere presentata da quest’ultimo).
+Amministratori di condominio
+Gli amministratori di condominio che si avvalgono dell’assistenza fiscale, presentano la comunicazione dell’amministratore di condominio
+o compilando il quadro K del modello 730 o presentando, oltre il modello 730, il quadro AC del Mod. REDDITI Persone fisiche 2026 re-
+lativo all’elenco dei fornitori del condominio, insieme al frontespizio dello stesso Mod. REDDITI Persone fisiche 2026 nei modi e nei ter-
+mini previsti per la presentazione di questo modello.
+Gli amministratori di condominio devono riportare nel quadro K (ovvero nel quadro AC del modello REDDITI) anche i dati catastali degli
+immobili oggetto di interventi di recupero del patrimonio edilizio realizzati sulle parti comuni condominiali.
+Dichiarazione presentata dagli eredi
+Per le persone decedute dal 1° gennaio 2025 al 30 settembre 2026, la dichiarazione dei redditi relativa all’anno d’imposta 2025 può es-
+sere presentata utilizzando il modello 730/2026.
+In tal caso il modello 730 va presentato al Caf o professionista abilitato o presentato telematicamente all’Agenzia delle entrate. Non può
+essere consegnato né al sostituto d’imposta della persona fisica deceduta né al sostituto d’imposta dell’erede.
+Per le persone decedute successivamente al 30 settembre 2026, la dichiarazione dei redditi per l’anno d’imposta 2025 può essere pre-
+sentata utilizzando esclusivamente il modello REDDITI PF entro i termini indicati nel paragrafo “Termini di presentazione della dichiara-
+zione da parte degli eredi” del capitolo “Informazioni preliminari” del modello REDDITI PF 2026.
+Se la persona deceduta aveva presentato il Modello 730/2025 dal quale risultava un credito successivamente non rimborsato dal sostituto
+d’imposta, l’erede può far valere tale credito nella dichiarazione presentata per conto del deceduto indicandolo nel rigo F3.
+Per le informazioni sulle modalità di compilazione, vedere le istruzioni fornite al capitolo “Informazioni relative al contribuente”.
+Termini di versamento da parte degli eredi
+Per le persone decedute nel 2025 o i soggetti deceduti entro il 28 febbraio 2026 i versamenti devono essere effettuati dagli eredi nei ter-
+mini ordinari. Per le persone decedute successivamente, i termini sono prorogati di sei mesi e scadono quindi il 31 dicembre 2026.
+
+
+                                                                       16
+

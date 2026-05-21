@@ -1,0 +1,69 @@
+                                      MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+Rigo M6 - Emolumenti arretrati di lavoro dipendente anni precedenti
+Nel rigo M6 indicare nella colonna 1 (Reddito) l’importo degli emolumenti arretrati di lavoro dipendente.
+Si ricorda che per i redditi indicati in questa sezione l’Agenzia delle Entrate provvede a richiedere l’imposta dovuta senza applicazione degli
+interessi e delle sanzioni (ovvero a operare i rimborsi spettanti) e ad applicare la tassazione ordinaria se più favorevole per il contribuente.
+Si ricorda che l’imposta risultante va versata utilizzando nella delega di pagamento (modello F24) il codice tributo 4200.
+L’acconto non va versato nel caso di emolumenti arretrati di lavoro dipendente soggetti a pignoramento presso terzi per i quali sono state
+già operate le ritenute da parte del terzo erogatore. In tal caso, nel rigo M81 in colonna 1 va indicato il riferimento al rigo M6, in colonna
+2 il numero del modulo progressivo compilato ed in colonna 4 l’ammontare delle ritenute da scomputare dall’acconto dovuto.
+Rigo M7 - Indennità e anticipazioni per cessazione rapporti
+Nel rigo M7, indicare le indennità, nonché gli acconti e le anticipazioni, percepite per la cessazione dei rapporti di collaborazione coordi-
+nata e continuativa o per lavori a progetto assoggettabili a tassazione separata e cioè quelle indennità per le quali il diritto alla percezione
+risulta da atto di data certa anteriore all’inizio del rapporto, comprese le somme ed i valori comunque percepiti, al netto delle spese legali
+sostenute, anche se a titolo risarcitorio o nel contesto di procedure esecutive, a seguito di provvedimenti dell’autorità giudiziaria o di tran-
+sazioni relativi alla risoluzione del rapporto di collaborazione coordinata e continuativa, riportando:
+ nella colonna 1 (Anno), l’anno in cui è sorto il diritto alla percezione ovvero, in caso di anticipazioni, l’anno 2025;
+ nella colonna 2 (Reddito nell’anno), l’importo delle somme percepite nell’anno;
+ nella colonna 3 (Reddito totale), l’ammontare complessivo dell’importo maturato.
+Si ricorda che l’imposta risultante va versata utilizzando nella delega di pagamento (modello F24) il codice tributo 4200.
+
+SEZIONE II A - Redditi soggetti a imposta sostitutiva
+Rigo M31 - Redditi di capitale soggetti ad imposizione sostitutiva
+Nel rigo M31 indicare i redditi di capitale di fonte estera, diversi da quelli che concorrono a formare il reddito complessivo del contribuente
+(che vanno dichiarati nel quadro D), percepiti direttamente dal contribuente senza l’intervento di intermediari residenti. Tali redditi sono
+soggetti ad imposizione sostitutiva nella stessa misura della ritenuta alla fonte a titolo di imposta applicata in Italia sui redditi della stessa
+natura (art. 18 del Tuir).
+Il contribuente ha la facoltà di non avvalersi del regime di imposizione sostitutiva e in tal caso compete il credito d’imposta per le imposte
+pagate all’estero.
+Per gli utili e gli altri proventi assimilati di natura qualificata e non qualificata provenienti da società residenti in Paesi o territori a fiscalità
+privilegiata i cui titoli non sono negoziati in mercati regolamentati, vedere istruzioni quadro D.
+Inoltre, nel rigo M31 vanno indicati i proventi di cui al comma 1 dell’art. 26-quinquies del D.P.R. n. 600 del 1973 percepiti, senza applica-
+zione della ritenuta, al di fuori dell’esercizio d’impresa commerciale; in tal caso, tali proventi sono assoggettati ad imposizione sostitutiva
+delle imposte sui redditi con la stessa aliquota della ritenuta a titolo d’imposta. In questa sezione vanno altresì indicati i proventi di cui alla
+lett. g) dell’art. 44, comma 1, del Tuir derivanti dalla partecipazione ad organismi di investimento collettivo in valori mobiliari di diritto estero
+conformi alla direttiva comunitaria 2009/65/CE istituiti negli Stati membri dell’Unione europea e negli Stati aderenti all’Accordo sullo spa-
+zio economico europeo (SEE) ai quali non sia stata applicata la ritenuta del 20 per cento.
+Ciò premesso, nel rigo M31, indicare:
+ nella colonna 1 (Tipo), la lettera corrispondente al tipo di reddito secondo l’elencazione riportata in APPENDICE alla voce “Redditi di ca-
+  pitale di fonte estera soggetti ad imposta sostitutiva”. Nel caso dei proventi derivanti dalla partecipazione ad organismi di investimento
+  collettivo del risparmio istituiti in Italia (diversi dagli OICR immobiliari) e a quelli istituiti in Lussemburgo, limitatamente alle quote o azioni
+  collocate nel territorio dello Stato, percepiti senza applicazione della ritenuta, al di fuori dell’esercizio d’impresa commerciale, indicare
+  la lettera J “proventi, compresa la differenza tra il valore di riscatto o di cessione delle quote o azioni ed il valore di sottoscrizione o ac-
+  quisto, derivanti dalla partecipazione ad organismi di investimento collettivo in valori mobiliari istituiti in Italia, diversi dagli OICR immo-
+  biliari, e a quelli istituiti in Lussemburgo, percepiti da persone fisiche senza applicazione della ritenuta a titolo d’imposta”;
+ nella colonna 2 (Codice Stato estero), il codice dello Stato estero in cui il reddito è stato prodotto (vedere in Appendice la tabella
+  “Elenco Paesi e Territori esteri”). Nel caso di redditi derivanti dalla partecipazione agli OICR istituiti in Italia e a quelli istituiti in Lussem-
+  burgo non è necessario compilare questa colonna;
+ nella colonna 3 (Ammontare reddito), l’ammontare del reddito, al lordo di eventuali ritenute subìte nello Stato estero in cui il reddito
+  è stato prodotto;
+ nella colonna 4 (Aliquota %), l’aliquota applicabile;
+ nella colonna 5 (Credito IVCA), il credito IVCA.
+La colonna 6 (Proventi particolari) va barrata se trattasi dei proventi di cui al comma 1 dell’art. 26-quinquies del D.P.R. n. 600 del 1973.
+La colonna 7 (Opzione tassazione ordinaria), va barrata in caso di opzione per la tassazione ordinaria. In tal caso, per i proventi deri-
+vanti dalla partecipazione ad organismi di investimento collettivo in valori mobiliari di diritto estero compete il credito per le imposte even-
+tualmente pagate all’estero.
+Rigo M32 - Proventi delle obbligazioni non assoggettati a imposta sostitutiva
+In tale rigo indicare gli interessi, i premi e gli altri proventi delle obbligazioni e titoli similari, pubblici e privati, ai quali non sia stata applicata
+l’imposta sostitutiva prevista dal decreto legislativo 1° aprile 1996, n. 239. In tal caso i suddetti proventi vanno dichiarati per la parte ma-
+turata nel periodo di possesso e incassata, in modo esplicito o implicito, nel periodo d’imposta. Per effetto delle disposizioni dell’art. 4,
+comma 2, del citato decreto legislativo 239 del 1996, per tali redditi non è ammessa l’opzione per la tassazione ordinaria.
+Ciò premesso, indicare:
+ nella colonna 1 (Ammontare reddito), l’ammontare del reddito che non è stato assoggettato ad imposta sostitutiva o a ritenuta a titolo
+   d’imposta;
+ nella colonna 2 (Aliquota %), l’aliquota a cui assoggettare l’ammontare del reddito indicato nella colonna 1.
+
+
+                                                                           122
+

@@ -1,0 +1,69 @@
+                                    MODELLO 730 / 2026  ISTRUZIONI PER LA COMPILAZIONE
+
+‘11’ se in dichiarazione si opta per la tassazione ordinaria delle somme percepite sotto forma di rendita integrativa temporanea anticipata
+       (RITA). In tal caso nella colonna 1 dei righi da C1 a C3 va indicato il codice 2 e nella colonna 3 riportare l’importo indicato nelle an-
+       notazioni alla Certificazione Unica 2026 con il codice AX. Nella colonna 1 del rigo C5 indicare il numero dei giorni riportato nelle an-
+       notazioni alla Certificazione Unica 2026 con il codice AX e nella colonna 2 del rigo C9 riportare l’importo della ritenuta a titolo d’im-
+       posta sostitutiva indicato nelle annotazioni alla Certificazione Unica 2026 con il codice AX;
+‘12’ se il beneficio di cui al codice ‘9’ è stato riconosciuto dal datore di lavoro. In tal caso il punto 462 della Certificazione Unica 2026 è
+      compilato con il codice ‘9’;
+‘13’ se si è trasferita la residenza in Italia prima del 30 aprile 2019 e, pur avendo esercitato l’opzione di cui al provvedimento del Direttore
+      dell’Agenzia delle entrate del 3 marzo 2021 (come rettificato con l’errata corrige del 24 giugno 2021), si fruisce in dichiarazione della
+      detassazione nella misura del 50%, nonché se si è trasferita la residenza in Italia dopo il 30 aprile 2019 e, pur avendo esercitato
+      l’opzione di cui all’art. 16, comma 3-bis del D.lgs. n. 147 del 2015, si fruisce in dichiarazione della detassazione nella misura del 50%;
+‘14’ se si è trasferita la residenza in Italia prima del 30 aprile 2019 e, pur avendo esercitato l’opzione di cui al provvedimento del Direttore
+      dell’Agenzia delle entrate del 3 marzo 2021 (come rettificato con l’errata corrige del 24 giugno 2021), si fruisce in dichiarazione della
+      detassazione nella misura del 90%, nonché se si è trasferita la residenza dopo il 30 aprile 2019 e, pur avendo esercitato l’opzione
+      di cui all’art. 16, comma 3-bis del D.lgs. n. 147 del 2015, si fruisce in dichiarazione della detassazione nella misura del 90%;
+‘15’ se si è già trasferita la residenza in Italia prima del 2020 e alla data del 31 dicembre 2019 si risulta beneficiario del regime previsto
+      per il rientro dei docenti e ricercatori e, pur avendo esercitato l’opzione di cui al provvedimento del Direttore dell’Agenzia delle entrate
+      del 31 marzo 2022, si fruisce in dichiarazione della detassazione nella misura del 90%.
+‘16’ se si fruisce in dichiarazione del nuovo regime agevolativo previsto per i lavoratori impatriati (art. 5, commi 1, 2 e 3 del decreto
+      legislativo 27 dicembre 2023, n. 209), che consente di far concorrere, alla formazione del reddito complessivo, il reddito da lavoro
+      dipendente, ovvero il reddito assimilato a quello di lavoro dipendente prodotto in Italia, entro il limite annuo di 600.000 euro limita-
+      tamente al 50% del loro ammontare.
+‘17’ se si fruisce in dichiarazione del nuovo regime agevolativo previsto per i lavoratori impatriati (art. 5, commi 4 del decreto legisla-
+      tivo 27 dicembre 2023, n. 209), che consente di far concorrere, alla formazione del reddito complessivo, il reddito di lavoro dipen-
+      dente, ovvero il reddito assimilato a quello di lavoro dipendente prodotto in Italia, entro il limite annuo di 600.000 euro limitatamente
+      al 40% del loro ammontare.
+Nei casi ordinari il beneficio di cui ai codici da 13 a 17 è riconosciuto direttamente dal datore di lavoro. Pertanto, la presente casella va
+compilata esclusivamente nell’ipotesi in cui il datore di lavoro non abbia potuto riconoscere l’agevolazione e il contribuente intenda fruirne,
+in presenza dei requisiti previsti dalla legge, direttamente nella presente dichiarazione dei redditi. In tale caso il reddito di lavoro dipen-
+dente va indicato nei righi da C1 a C3 già nella misura ridotta.
+Nelle Annotazioni della Certificazione Unica 2026, è indicata la quota non imponibile, se il sostituto non ha operato l’abbattimento. L’am-
+montare di tali redditi è indicato con il codice:
+ CT per i lavoratori impatriati prima del 30 aprile 2019, che hanno effettuato l’opzione per la riduzione del reddito da lavoro dipendente
+   nella misura del 50% per ulteriori 5 periodi d’imposta (provvedimento del Direttore dell’Agenzia delle entrate del 3 marzo 2021, come
+   rettificato con l’errata corrige del 24 giugno 2021), nonché per i lavoratori impatriati che hanno trasferito la residenza in Italia dopo il 30
+   aprile 2019 e, pur avendo esercitato l’opzione di cui all’art. 16, comma 3-bis del D.lgs. n. 147 del 2015, fruiscono della riduzione del
+   reddito da lavoro dipendente nella misura del 50%;
+ CU per i lavoratori impatriati prima del 30 aprile 2019, che hanno effettuato l’opzione per la riduzione del reddito da lavoro dipendente
+   nella misura del 90% per ulteriori 5 periodi d’imposta (provvedimento del Direttore dell’Agenzia delle entrate del 3 marzo 2021, come
+   rettificato con l’errata corrige del 24 giugno 2021), nonché per i lavoratori impatriati che hanno trasferito la residenza in Italia dopo il 30
+   aprile 2019 e, pur avendo esercitato l’opzione di cui all’art. 16, comma 3-bis del D.lgs. n. 147 del 2015, fruiscono della riduzione del
+   reddito da lavoro dipendente nella misura del 90%;
+ CV per i docenti e ricercatori rientrati prima del 2020, che hanno effettuato l’opzione per la proroga del periodo di fruizione della ridu-
+   zione del reddito da lavoro dipendente nella misura del 90% (provvedimento del Direttore dell’Agenzia delle entrate del 31 marzo 2022);
+ GA per i lavoratori impatriati che trasferiscono la residenza fiscale in Italia a decorrere dal 2024 e intendono fruire della riduzione del
+   reddito di lavoro dipendente e assimilati nella misura del 50 per cento (codice 16);
+ GB per i lavoratori impatriati che trasferiscono la residenza fiscale in Italia a decorrere dal 2024 e intendono fruire della riduzione del
+   reddito di lavoro dipendente e assimilati nella misura del 60 per cento (codice 17).
+Casella “Stato estero”
+Se è stata compilata la casella “Casi particolari” con i codici da 2 a 9, e da 12 a 17 occorre indicare in questa casella il codice dello Stato
+estero in cui si era residenti fino al rientro o trasferimento in Italia. Il codice è rilevabile dalla tabella n. 10 presente in Appendice.
+Coloro che fruiscono in dichiarazione dell’agevolazione prevista per i docenti e ricercatori, possono indicare Stati appartenenti all’Unio-
+ne Europea e Stati non appartenenti all’Unione europea, con i quali sia in vigore una convenzione per evitare le doppie imposizioni in ma-
+teria di imposte sul reddito ovvero un accordo sullo scambio di informazioni in materia fiscale.
+Righi da C1 a C3 - Redditi di lavoro dipendente e assimilati
+Colonna 1 (Tipo): indicare uno dei seguenti codici che identifica il reddito (la compilazione di questa colonna è obbligatoria):
+‘1’ redditi di pensione;
+‘2’ redditi di lavoro dipendente o assimilati, nonché trattamenti pensionistici integrativi (ad es. quelli corrisposti dai fondi pensione pre-
+    visti dal D. Lgs. n. 252 del 2005);
+‘3’ compensi percepiti per lavori socialmente utili in regime agevolato.
+    Compensi per lavori socialmente utili
+    Nel caso di compensi percepiti per lavori socialmente utili da chi ha raggiunto l’età prevista dalla vigente legislazione per la pensione
+    di vecchiaia, si applica un regime fiscale agevolato in presenza delle condizioni previste dalla specifica normativa.
+
+
+                                                                       37
+

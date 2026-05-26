@@ -6,7 +6,7 @@ type SearchResult = {
 }
 
 export default async function searchThroughFile (pattern:string): Promise<SearchResult[]> {
-	const result= await $`rg ${pattern} ./data/pages`.lines();
+	const result = await $`rg ${pattern} ./data/pages`.nothrow().lines();
 	const output: SearchResult[] = [];
 	for await (const line of result) {
 		const [file, ...rest] = line.split(":");
@@ -14,5 +14,3 @@ export default async function searchThroughFile (pattern:string): Promise<Search
 	}
 	return output;
 }
-
-console.log(await searchThroughFile("detrazioni"))

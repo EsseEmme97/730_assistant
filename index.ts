@@ -1,13 +1,65 @@
 import ollama, { type Message } from "ollama";
+import { $ } from "bun";
+import Database from "bun:sqlite";
 import tools from "./tools/tools";
 import getIndex from "./tools/getIndex";
 import readFile from "./tools/readFile";
 import searchThroughFile from "./tools/searchThroughFile";
 
-const chatModel = "gpt-oss:120b-cloud";
 const maxToolSteps = 8;
+const db = new Database("./data/db.sqlite");
+
+db.exec(`
+CREATE TABLE IF NOT EXISTS ollama_configuration (
+  id INTEGER PRIMARY KEY,
+  model TEXT NOT NULL,
+  created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+  is_configured INTEGER DEFAULT 1
+);
+`);
 
 type ToolCall = NonNullable<Message["tool_calls"]>[number];
+
+async function getAvailableModels(): Promise<string[]> {
+  try {
+    const output = await $`ollama list`.text();
+    return output
+      .split("\n")
+      .slice(1)
+      .map((line) => line.trim().split(/\s+/)[0])
+      .filter((model): model is string => Boolean(model));
+  } catch {
+    return [];
+  }
+}
+
+function getConfiguredModel(): string | null {
+  const statement = db.query("SELECT model FROM ollama_configuration ORDER BY created_at DESC LIMIT 1");
+  const result = statement.get() as { model: string } | null;
+  return result?.model ?? null;
+}
+
+async function resolveChatModel(): Promise<string> {
+  const availableModels = await getAvailableModels();
+  if (!availableModels.length) {
+    throw new Error(
+      "Nessun modello Ollama disponibile. Verifica installazione e scarica un modello (es: ollama pull llama3.2:3b).",
+    );
+  }
+
+  const configuredModel = getConfiguredModel();
+  if (configuredModel && availableModels.includes(configuredModel)) {
+    return configuredModel;
+  }
+
+  const fallbackModel = availableModels[0];
+  if (!fallbackModel) {
+    throw new Error("Nessun modello utilizzabile trovato in Ollama.");
+  }
+  db.run("DELETE FROM ollama_configuration");
+  db.run("INSERT INTO ollama_configuration (id, model, is_configured) VALUES (?, ?, ?)", [1, fallbackModel, 1]);
+  return fallbackModel;
+}
 
 function parseArguments(rawArgs: unknown): Record<string, unknown> {
   if (!rawArgs) return {};
@@ -53,6 +105,7 @@ async function executeToolCall(call: ToolCall): Promise<string> {
 }
 
 async function chatWithAgent(userMessage: string): Promise<string> {
+  const chatModel = await resolveChatModel();
   const messages: Message[] = [
     {
       role: "system",

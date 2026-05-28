@@ -3,14 +3,102 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<title>RAG 730 Assistant</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./styles.css">
 	<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 	<script type="module" src="./js/main.js"></script>
 </head>
-<body>
-	<div id="app">
-		<input type="text" v-model="message" placeholder="Type something...">
-		
-	</div>
+<body id="app">
+	<div class="bg-pattern"></div>
+	<main class="shell">
+		<header class="hero">
+			<p class="eyebrow">RAG 730</p>
+			<h1>Configura Ollama e avvia l'assistente fiscale locale</h1>
+			<p class="subtitle">Verifica installazione, scegli il modello locale, salva la configurazione su SQLite e chatta subito.</p>
+		</header>
+
+		<section class="card" aria-labelledby="setup-title">
+			<div class="card-head">
+				<h2 id="setup-title">Setup Ollama</h2>
+				<span class="badge" :class="ollamaInstalled ? 'ok' : 'warn'">
+					{{ ollamaInstalled ? 'Installato' : 'Non installato' }}
+				</span>
+			</div>
+
+			<div class="actions-row">
+				<button class="btn btn-primary" @click="checkVersion" :disabled="isChecking">
+					{{ isChecking ? 'Verifica in corso...' : 'Verifica Ollama' }}
+				</button>
+				<button class="btn btn-soft" @click="refreshAll" :disabled="isChecking || modelsLoading">
+					Aggiorna stato
+				</button>
+			</div>
+
+			<p class="muted" v-if="ollamaInstalled && ollamaVersion">
+				Versione rilevata: <strong>{{ ollamaVersion }}</strong>
+			</p>
+
+			<div v-if="statusMessage" class="alert" :class="ollamaInstalled ? 'alert-info' : 'alert-error'">
+				<p>{{ statusMessage }}</p>
+				<a v-if="!ollamaInstalled" :href="ollamaUrl" target="_blank" rel="noreferrer">Apri pagina ufficiale Ollama</a>
+			</div>
+
+			<div v-if="ollamaInstalled" class="model-grid">
+				<div>
+					<label for="model">Modello disponibile</label>
+					<select id="model" v-model="selectedModel" :disabled="modelsLoading || !models.length">
+						<option disabled value="">Seleziona un modello</option>
+						<option v-for="model in models" :key="model" :value="model">
+							{{ model }}
+						</option>
+					</select>
+					<p class="hint" v-if="!models.length">Nessun modello trovato. Esegui: <code>ollama pull llama3.2:3b</code></p>
+				</div>
+
+				<div>
+					<label>Configurazione attiva</label>
+					<div class="config-pill" v-if="activeConfig?.model">
+						<span>{{ activeConfig.model }}</span>
+						<small>salvato su SQLite</small>
+					</div>
+					<p class="hint" v-else>Nessuna configurazione attiva</p>
+				</div>
+			</div>
+
+			<div class="actions-row" v-if="ollamaInstalled">
+				<button class="btn btn-primary" @click="saveConfig" :disabled="!canSaveConfig">
+					{{ savingConfig ? 'Salvataggio...' : 'Salva configurazione' }}
+				</button>
+			</div>
+
+			<p v-if="configMessage" class="success-msg">{{ configMessage }}</p>
+			<p v-if="configError" class="error-msg">{{ configError }}</p>
+		</section>
+
+		<section class="card" aria-labelledby="chat-title">
+			<div class="card-head">
+				<h2 id="chat-title">Chat Assistant</h2>
+				<span class="badge" :class="canChat ? 'ok' : 'warn'">{{ canChat ? 'Pronto' : 'Setup richiesto' }}</span>
+			</div>
+			<p class="muted" v-if="!canChat">Completa la configurazione Ollama per abilitare la chat.</p>
+
+			<div class="chat-compose">
+				<textarea
+					v-model="message"
+					rows="4"
+					:disabled="!canChat || loading"
+					placeholder="Scrivi la tua domanda sul modello 730..."
+				></textarea>
+				<button class="btn btn-primary" @click="sendMessage" :disabled="!canSendMessage">
+					{{ loading ? 'Invio...' : 'Invia domanda' }}
+				</button>
+			</div>
+
+			<div class="response" v-if="response" v-html="response"></div>
+		</section>
+	</main>
 </body>
 </html>

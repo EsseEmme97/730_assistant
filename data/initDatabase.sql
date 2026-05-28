@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS ollama_configuration (
+	id INTEGER PRIMARY KEY,
+	model TEXT NOT NULL,
+	created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+	is_configured INTEGER DEFAULT 1
+);
+

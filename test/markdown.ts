@@ -1,0 +1,3 @@
+const markdownParsed= Bun.markdown.html("Per conoscere le modalità di presentazione del modello 730 consultare la sezione **«Chi può presentare il modello 730?»** all’interno del documento delle istruzioni, a pagina **6**. In sintesi, il modello 730 può essere presentato: - **online** tramite il modello pre‑compilato messo a disposizione dall’Agenzia delle Entrate; - **fisicamente** presso un **CAF** (Centro di Assistenza Fiscale) o un **professionista abilitato** (commercialista, consulente del lavoro); - **direttamente** all’Agenzia delle Entrate, consegnandolo in sede o tramite posta certificata (PEC). Per ulteriori dettagli sulle procedure operative e sui soggetti autorizzati, si rimanda alla pagina indicata.")
+
+console.log(markdownParsed);

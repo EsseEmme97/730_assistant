@@ -97,39 +97,38 @@
 			<p v-if="configError" class="error-msg">{{ configError }}</p>
 		</section>
 
-		<section class="card" aria-labelledby="chat-title">
-			<div class="card-head">
-				<h2 id="chat-title">Chat Assistant</h2>
-				<span class="badge" :class="canChat ? 'ok' : 'warn'">{{ canChat ? 'Pronto' : 'Setup richiesto' }}</span>
-			</div>
-			<p class="muted" v-if="!canChat">Completa la configurazione Ollama per abilitare la chat.</p>
-
-			<div class="chat-thread" aria-live="polite" aria-label="Cronologia conversazione">
-				<p v-if="!conversation.length" class="thread-empty">Nessun messaggio ancora. Invia la prima domanda.</p>
-				<div
-					v-for="item in conversation"
-					:key="item.id"
-					class="chat-item"
-					:class="item.role === 'user' ? 'chat-user' : 'chat-assistant'"
-				>
-					<p class="chat-role">{{ item.role === 'user' ? 'Tu' : 'Assistente' }}</p>
-					<div class="chat-bubble" v-if="item.role === 'assistant'" v-html="item.html"></div>
-					<p class="chat-bubble" v-else>{{ item.text }}</p>
-				</div>
-			</div>
-
-			<div class="chat-compose">
-				<textarea
-					v-model="message"
-					rows="4"
-					:disabled="!canChat || loading"
-					placeholder="Scrivi la tua domanda sul modello 730..."
-				></textarea>
-				<button class="btn btn-primary" @click="sendMessage" :disabled="!canSendMessage">
-					{{ loading ? 'Invio...' : 'Invia domanda' }}
-				</button>
-			</div>
-		</section>
 	</main>
+	<section class="card chat-container" aria-labelledby="chat-title">
+		<div class="card-head">
+			<h2 id="chat-title">Chat Assistant</h2>
+			<span class="badge" :class="canChat ? 'ok' : 'warn'">{{ canChat ? 'Pronto' : 'Setup richiesto' }}</span>
+		</div>
+		<p class="muted" v-if="!canChat">Completa la configurazione Ollama per abilitare la chat.</p>
+
+		<div v-if="conversation.length" class="chat-thread" aria-live="polite" aria-label="Cronologia conversazione">
+			<div
+				v-for="item in conversation"
+				:key="item.id"
+				class="chat-item"
+				:class="item.role === 'user' ? 'chat-user' : 'chat-assistant'"
+			>
+				<p class="chat-role">{{ item.role === 'user' ? 'Tu' : 'Assistente' }}</p>
+				<div class="chat-bubble" v-if="item.role === 'assistant'" v-html="item.html"></div>
+				<p class="chat-bubble" v-else>{{ item.text }}</p>
+			</div>
+		</div>
+
+		<div class="chat-compose">
+			<textarea
+				v-model="message"
+				rows="4"
+				:disabled="!canChat || loading"
+				placeholder="Scrivi la tua domanda sul modello 730..."
+			></textarea>
+			<button class="btn btn-primary" @click="sendMessage" :disabled="!canSendMessage">
+				{{ loading ? 'Invio...' : 'Invia domanda' }}
+			</button>
+		</div>
+	</section>
 </body>
 </html>

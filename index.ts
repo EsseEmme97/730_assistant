@@ -9,16 +9,12 @@ import searchThroughFile from "./tools/searchThroughFile";
 const maxToolSteps = 8;
 const db = new Database("./data/db.sqlite");
 
-db.exec(`
-CREATE TABLE IF NOT EXISTS ollama_configuration (
-  id INTEGER PRIMARY KEY,
-  model TEXT NOT NULL,
-  created_at TEXT DEFAULT CURRENT_TIMESTAMP,
-  is_configured INTEGER DEFAULT 1
-);
-`);
-
 type ToolCall = NonNullable<Message["tool_calls"]>[number];
+
+type ConversationTurn = {
+  role: "user" | "assistant";
+  content: string;
+};
 
 async function getAvailableModels(): Promise<string[]> {
   try {
@@ -104,14 +100,38 @@ async function executeToolCall(call: ToolCall): Promise<string> {
   }
 }
 
-async function chatWithAgent(userMessage: string): Promise<string> {
+function normalizeConversationHistory(history: unknown): Message[] {
+  if (!Array.isArray(history)) {
+    return [];
+  }
+
+  return history
+    .filter((item): item is ConversationTurn => {
+      if (typeof item !== "object" || item === null) return false;
+      const role = (item as { role?: unknown }).role;
+      const content = (item as { content?: unknown }).content;
+      return (
+        (role === "user" || role === "assistant") &&
+        typeof content === "string" &&
+        content.trim().length > 0
+      );
+    })
+    .map((item) => ({
+      role: item.role,
+      content: item.content,
+    }));
+}
+
+async function chatWithAgent(userMessage: string, history?: unknown): Promise<string> {
   const chatModel = await resolveChatModel();
+  const sanitizedHistory = normalizeConversationHistory(history);
   const messages: Message[] = [
     {
       role: "system",
       content:
         "Sei un assistente virtuale che aiuta gli utennti a compilare il modello 730, rispondi sempre in italiano in modo formale, chiaro e conciso. Hai a disposizione un indice del documento 'istruzioni compilazione modello 730' che contiene i principali argomenti e le corrispondenti pagine del documento, se l'utente ti chiede informazioni che si trovano nell'indice, utilizza lo strumento a tua disposizione per recuperare l'indice e rispondi all'utente indicando la pagina del documento dove può trovare l'informazione richiesta.",
     },
+    ...sanitizedHistory,
     { role: "user", content: userMessage },
   ];
 

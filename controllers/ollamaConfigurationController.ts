@@ -2,6 +2,9 @@ import { $, type BunRequest } from "bun";
 import Database from "bun:sqlite";
 const db = new Database("./data/db.sqlite");
 
+const initSqlPath = "./data/initDatabase.sql";
+
+
 db.exec(`
 CREATE TABLE IF NOT EXISTS ollama_configuration (
   id INTEGER PRIMARY KEY,
@@ -18,8 +21,33 @@ type OllamaStatus = {
   ollamaUrl: string;
 };
 
+type ProviderStatus = {
+	id: "ollama" | "ripgrep";
+	label: string;
+	installed: boolean;
+	version: string | null;
+	message: string | null;
+	installUrl: string | null;
+};
+
 class ollamaConfigurationController {
 	private static readonly ollamaUrl = "https://ollama.com/download";
+	private static readonly ripgrepUrl = "https://github.com/BurntSushi/ripgrep#installation";
+
+	private static async initializeDatabaseFromFile(): Promise<void> {
+		const sqlFile = Bun.file(initSqlPath);
+		const exists = await sqlFile.exists();
+		if (!exists) {
+			throw new Error(`File SQL di inizializzazione non trovato: ${initSqlPath}`);
+		}
+
+		const sql = (await sqlFile.text()).trim();
+		if (!sql) {
+			throw new Error("Il file SQL di inizializzazione e' vuoto");
+		}
+
+		db.exec(sql);
+	}
 
 	private static parseModels(rawOutput: string): string[] {
 		return rawOutput
@@ -48,6 +76,65 @@ class ollamaConfigurationController {
 				ollamaUrl: ollamaConfigurationController.ollamaUrl,
 			};
 		}
+	}
+
+	private static async getRipgrepStatus(): Promise<ProviderStatus> {
+		try {
+			const versionOutput = (await $`rg --version`.text()).trim();
+			const versionLine = versionOutput.split("\n")[0]?.trim() ?? "";
+			const version = versionLine.split(" ").at(-1) ?? null;
+
+			return {
+				id: "ripgrep",
+				label: "ripgrep",
+				installed: true,
+				version,
+				message: null,
+				installUrl: ollamaConfigurationController.ripgrepUrl,
+			};
+		} catch {
+			return {
+				id: "ripgrep",
+				label: "ripgrep",
+				installed: false,
+				version: null,
+				message: "ripgrep non risulta installato. Installa 'rg' per usare la ricerca nei documenti.",
+				installUrl: ollamaConfigurationController.ripgrepUrl,
+			};
+		}
+	}
+
+	public static async checkSystemProviders(): Promise<Response> {
+		const [ollamaStatus, ripgrepStatus] = await Promise.all([
+			ollamaConfigurationController.getOllamaStatus(),
+			ollamaConfigurationController.getRipgrepStatus(),
+		]);
+
+		const providers: ProviderStatus[] = [
+			{
+				id: "ollama",
+				label: "Ollama",
+				installed: ollamaStatus.installed,
+				version: ollamaStatus.version,
+				message: ollamaStatus.message,
+				installUrl: ollamaStatus.ollamaUrl,
+			},
+			ripgrepStatus,
+		];
+
+		const missingProviders = providers.filter((provider) => !provider.installed);
+		const allInstalled = missingProviders.length === 0;
+
+		return Response.json(
+			{
+				allInstalled,
+				providers,
+				message: allInstalled
+					? "Tutte le dipendenze di sistema richieste sono installate."
+					: `Dipendenze mancanti: ${missingProviders.map((provider) => provider.label).join(", ")}`,
+			},
+			{ status: allInstalled ? 200 : 503 },
+		);
 	}
 
 	private static async getInstalledModels(): Promise<{ models: string[]; message?: string }> {
@@ -100,7 +187,7 @@ class ollamaConfigurationController {
 
 	public static async getConfig(): Promise<Response> {
 		const statement = db.query("SELECT * FROM ollama_configuration ORDER BY created_at DESC LIMIT 1");
-		const result = statement.get() as {
+		let result = statement.get() as {
 			id: number;
 			model: string;
 			created_at: string;
@@ -108,7 +195,28 @@ class ollamaConfigurationController {
 		} | null;
 
 		if (!result) {
-			return Response.json({ error: "Nessuna configurazione trovata" }, { status: 404 });
+			try {
+				await ollamaConfigurationController.initializeDatabaseFromFile();
+				result = statement.get() as {
+					id: number;
+					model: string;
+					created_at: string;
+					is_configured: number | boolean;
+				} | null;
+			} catch (error) {
+				const message =
+					error instanceof Error
+						? error.message
+						: "Errore durante l'inizializzazione del database";
+				return Response.json({ error: message }, { status: 500 });
+			}
+
+			if (!result) {
+				return Response.json(
+					{ error: "Nessuna configurazione trovata", initializedFromSql: true },
+					{ status: 404 },
+				);
+			}
 		}
 
 		return Response.json({

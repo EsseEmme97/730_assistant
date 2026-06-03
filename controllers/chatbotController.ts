@@ -6,6 +6,7 @@ class ChatbotController {
     try {
       const body = (await req.json()) as Record<string, unknown>;
       const message = body?.message;
+      const history = body?.history;
 
       if (typeof message !== "string" || !message.trim()) {
         return Response.json(
@@ -14,8 +15,11 @@ class ChatbotController {
         );
       }
 
-      const answer = await chatWithAgent(message);
-      return Response.json({ response: Bun.markdown.html(answer) });
+      const answer = await chatWithAgent(message, history);
+      return Response.json({
+        response: Bun.markdown.html(answer),
+        rawResponse: answer,
+      });
     } catch (error) {
       const message = error instanceof Error ? error.message : "Errore interno";
       return Response.json({ error: message }, { status: 500 });

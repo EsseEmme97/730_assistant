@@ -23,25 +23,44 @@
 		<section class="card" aria-labelledby="setup-title">
 			<div class="card-head">
 				<h2 id="setup-title">Setup Ollama</h2>
-				<span class="badge" :class="ollamaInstalled ? 'ok' : 'warn'">
-					{{ ollamaInstalled ? 'Installato' : 'Non installato' }}
+				<span class="badge" :class="allProvidersInstalled ? 'ok' : 'warn'">
+					{{ allProvidersInstalled ? 'Sistema pronto' : 'Dipendenze mancanti' }}
 				</span>
 			</div>
 
 			<div class="actions-row">
-				<button class="btn btn-primary" @click="checkVersion" :disabled="isChecking">
-					{{ isChecking ? 'Verifica in corso...' : 'Verifica Ollama' }}
+				<button class="btn btn-primary" @click="checkProviders" :disabled="isChecking">
+					{{ isChecking ? 'Verifica in corso...' : 'Verifica dipendenze' }}
 				</button>
 				<button class="btn btn-soft" @click="refreshAll" :disabled="isChecking || modelsLoading">
 					Aggiorna stato
 				</button>
 			</div>
 
+			<div v-if="providersReady" class="providers-panel">
+				<h3>Provider richiesti dal progetto</h3>
+				<ul class="provider-list">
+					<li v-for="provider in providerChecks" :key="provider.id" class="provider-item" :class="provider.installed ? 'provider-ok' : 'provider-missing'">
+						<div>
+							<p class="provider-label">{{ provider.label }}</p>
+							<p class="provider-meta" v-if="provider.version">Versione: {{ provider.version }}</p>
+							<p class="provider-meta" v-else>Versione non rilevata</p>
+							<p class="provider-message" v-if="provider.message">{{ provider.message }}</p>
+						</div>
+						<a v-if="!provider.installed && provider.installUrl" :href="provider.installUrl" target="_blank" rel="noreferrer">Guida installazione</a>
+					</li>
+				</ul>
+			</div>
+
+			<div v-if="systemError" class="alert alert-error">
+				<p>{{ systemError }}</p>
+			</div>
+
 			<p class="muted" v-if="ollamaInstalled && ollamaVersion">
 				Versione rilevata: <strong>{{ ollamaVersion }}</strong>
 			</p>
 
-			<div v-if="statusMessage" class="alert" :class="ollamaInstalled ? 'alert-info' : 'alert-error'">
+			<div v-if="statusMessage" class="alert" :class="allProvidersInstalled ? 'alert-info' : 'alert-error'">
 				<p>{{ statusMessage }}</p>
 				<a v-if="!ollamaInstalled" :href="ollamaUrl" target="_blank" rel="noreferrer">Apri pagina ufficiale Ollama</a>
 			</div>
@@ -85,6 +104,20 @@
 			</div>
 			<p class="muted" v-if="!canChat">Completa la configurazione Ollama per abilitare la chat.</p>
 
+			<div class="chat-thread" aria-live="polite" aria-label="Cronologia conversazione">
+				<p v-if="!conversation.length" class="thread-empty">Nessun messaggio ancora. Invia la prima domanda.</p>
+				<div
+					v-for="item in conversation"
+					:key="item.id"
+					class="chat-item"
+					:class="item.role === 'user' ? 'chat-user' : 'chat-assistant'"
+				>
+					<p class="chat-role">{{ item.role === 'user' ? 'Tu' : 'Assistente' }}</p>
+					<div class="chat-bubble" v-if="item.role === 'assistant'" v-html="item.html"></div>
+					<p class="chat-bubble" v-else>{{ item.text }}</p>
+				</div>
+			</div>
+
 			<div class="chat-compose">
 				<textarea
 					v-model="message"
@@ -96,8 +129,6 @@
 					{{ loading ? 'Invio...' : 'Invia domanda' }}
 				</button>
 			</div>
-
-			<div class="response" v-if="response" v-html="response"></div>
 		</section>
 	</main>
 </body>

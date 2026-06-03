@@ -11,6 +11,7 @@ Bun.serve({
     "/api/chatbot": ChatbotController.handleRequest,
     "/api/version": ollamaConfigurationController.checkOllamaStatus,
     "/api/models": ollamaConfigurationController.getModels,
+    "/api/providers": ollamaConfigurationController.checkSystemProviders,
   },
 });
 

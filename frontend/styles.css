@@ -185,6 +185,69 @@ h1 {
   color: #991b1b;
 }
 
+.providers-panel {
+  margin: 14px 0;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.providers-panel h3 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+}
+
+.provider-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.provider-item {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.provider-item a {
+  align-self: center;
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.provider-ok {
+  border-color: #6ee7b7;
+  background: #ecfdf5;
+}
+
+.provider-missing {
+  border-color: #fecaca;
+  background: #fff7ed;
+}
+
+.provider-label {
+  margin: 0;
+  font-weight: 800;
+}
+
+.provider-meta,
+.provider-message {
+  margin: 4px 0 0;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.provider-message {
+  color: #9a3412;
+}
+
 .model-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -243,6 +306,10 @@ textarea:focus {
 .error-msg {
   color: var(--danger);
   font-weight: 700;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 10px 12px;
 }
 
 .chat-compose {
@@ -250,13 +317,69 @@ textarea:focus {
   gap: 10px;
 }
 
-.response {
-  margin-top: 14px;
+.chat-thread {
+  max-height: 380px;
+  overflow-y: auto;
   border: 1px solid #cbd5e1;
-  border-radius: 10px;
-  padding: 14px;
+  border-radius: 12px;
   background: #ffffff;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.thread-empty {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.chat-item {
+  display: grid;
+  gap: 6px;
+}
+
+.chat-user {
+  justify-items: end;
+}
+
+.chat-assistant {
+  justify-items: start;
+}
+
+.chat-role {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.chat-bubble {
+  margin: 0;
+  max-width: min(80ch, 100%);
+  border-radius: 12px;
+  padding: 10px 12px;
   line-height: 1.55;
+  border: 1px solid #cbd5e1;
+}
+
+.chat-user .chat-bubble {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+.chat-assistant .chat-bubble {
+  background: #f8fafc;
+}
+
+.chat-assistant .chat-bubble :first-child {
+  margin-top: 0;
+}
+
+.chat-assistant .chat-bubble :last-child {
+  margin-bottom: 0;
 }
 
 @media (max-width: 768px) {
